@@ -137,7 +137,7 @@ RPG.add("itapema", [
         ],
         answer: 1,
         hint: "É a lei da revisão do Plano Diretor, de dezembro de 2024.",
-        exp: "A LC 143/2024 (art. 2º) deu nova redação ao título e ao art. 1º da LC 7/2002. A LC 63/2018 alterou o art. 24 e a LC 85/2020 acrescentou itens ao art. 4º.",
+        exp: "O texto consolidado oficial da LC 7/2002 indica a redação dada pela Lei Complementar nº 143/2024 no título e no art. 1º. A LC 63/2018 alterou o art. 24 e a LC 85/2020 acrescentou itens ao art. 4º.",
         src: "autoral"
       },
       {
@@ -393,7 +393,7 @@ RPG.add("itapema", [
         ],
         answer: 1,
         hint: "A lei de revisão de 2024 os retirou.",
-        exp: "LC 7/2002, art. 27, parágrafo único (acrescido pela LC 143/2024): ficam revogados os arts. 14 e 15. Os textos originais tratavam da classificação das vias e da faixa de domínio mínima de 25 m.",
+        exp: "LC 7/2002, art. 27, parágrafo único (acrescido pela LC 143/2024): ficam revogados os arts. 14 e 15 (o texto consolidado de terceiros ainda exibe o caput do art. 14 e marca como revogados apenas o art. 15 e o § 4º do art. 14, mas o ato publicado da LC 143/2024 revoga ambos os artigos). Os textos originais tratavam da classificação das vias e da faixa de domínio mínima de 25 m.",
         src: "autoral"
       },
       {
@@ -632,6 +632,480 @@ RPG.add("itapema", [
     ]
   },
   {
+    id: "itapema-lc10-gerais",
+    name: "Parcelamento: conceitos e vedações",
+    topic: "LC 10/2002 (parcelamento do solo), arts. 1 a 13",
+    resumo: "A LC 10/2002 institui o Plano Físico Territorial e o Regulamento de Parcelamento do Solo no perímetro urbano (arts. 1 e 2). Todo projeto de arruamento, loteamento, desmembramento e condomínio fechado depende de prévia licença da Prefeitura (art. 3). Loteamento abre novas vias; desmembramento aproveita o sistema viário existente (art. 4). Só se admite parcelamento urbano em zona urbana ou de expansão (art. 5). O art. 6 veda o parcelamento em alagadiços não drenados, declividade igual ou superior a 30%, topos de morro acima da cota 100 m, entre outros.",
+    questions: [
+      {
+        id: "itapema-lc10-gerais-1",
+        q: "Segundo o art. 1º da LC 10/2002, o Regulamento de parcelamento do solo, parte integrante do Plano Diretor Físico-Territorial, estabelece normas de projeto de:",
+        options: [
+          "apenas loteamentos situados na zona rural",
+          "somente edificações multifamiliares em áreas de ocupação consolidada",
+          "loteamentos, desmembramentos, remembramentos e condomínios fechados no perímetro urbano do Município",
+          "loteamentos e desmembramentos, excluídos os condomínios fechados",
+          "exclusivamente projetos de regularização fundiária de interesse social"
+        ],
+        answer: 2,
+        hint: "Releia o rol de modalidades citado no art. 1º.",
+        exp: "LC 10/2002, art. 1º: o Regulamento estabelece normas de projeto de loteamentos, desmembramentos, remembramentos e condomínios fechados no perímetro urbano de Itapema. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-2",
+        q: "De acordo com o art. 3º da LC 10/2002, os projetos de arruamento, loteamento, desmembramento e condomínios fechados dependerão sempre de:",
+        options: [
+          "prévia licença da Prefeitura Municipal, observadas a lei e as normas federais e estaduais aplicáveis",
+          "simples comunicação à Prefeitura após o registro em cartório",
+          "autorização exclusiva do Conselho da Cidade",
+          "aprovação prévia apenas do órgão ambiental estadual",
+          "licença que pode ser dispensada quando a gleba for superior a 10 hectares"
+        ],
+        answer: 0,
+        hint: "Nada começa sem licença municipal.",
+        exp: "LC 10/2002, art. 3º: esses projetos dependem sempre de prévia licença da Prefeitura, obedecido o disposto na lei e nas normas federais e estaduais. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-3",
+        q: "Nos termos do art. 4º, § 1º, da LC 10/2002, considera-se loteamento:",
+        options: [
+          "a subdivisão de gleba em lotes com aproveitamento do sistema viário existente, sem abertura de novas vias",
+          "a reunião de dois ou mais lotes contíguos em um só",
+          "a divisão de um lote em duas partes, mantido o mesmo proprietário",
+          "a subdivisão da gleba em lotes destinados a edificação, com abertura de novas vias de circulação, de logradouros públicos, prolongamentos, modificação ou ampliação das vias existentes",
+          "a implantação de edificações em regime de condomínio sem arruamento"
+        ],
+        answer: 3,
+        hint: "O traço característico do loteamento é a abertura ou modificação de vias.",
+        exp: "LC 10/2002, art. 4º, § 1º: loteamento é a subdivisão da gleba em lotes destinados a edificação, com abertura de novas vias, logradouros, prolongamentos, modificação ou ampliação das vias existentes. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-4",
+        q: "Conforme o art. 4º, § 2º, da LC 10/2002, o desmembramento caracteriza-se pela subdivisão de gleba em lotes destinados a edificação:",
+        options: [
+          "com abertura obrigatória de novas vias públicas",
+          "com aproveitamento do sistema viário existente, sem abertura de novas vias e logradouros públicos nem prolongamento, modificação ou ampliação dos já existentes",
+          "com doação de no mínimo 35% da gleba ao Município",
+          "apenas em zona rural, para fins agrícolas",
+          "sempre acompanhada de cronograma de obras de urbanização"
+        ],
+        answer: 1,
+        hint: "Diferença para o loteamento: não há novas vias.",
+        exp: "LC 10/2002, art. 4º, § 2º: desmembramento é a subdivisão de gleba em lotes edificáveis com aproveitamento do sistema viário existente, sem abertura de novas vias nem prolongamento, modificação ou ampliação das existentes. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-5",
+        q: "O art. 4º, § 3º, da LC 10/2002 determina que o desdobro e a fusão dos lotes:",
+        options: [
+          "independem de qualquer aprovação, bastando o registro em cartório",
+          "são vedados em todo o perímetro urbano",
+          "dependem apenas de anuência dos confrontantes",
+          "são aprovados automaticamente após 30 dias do protocolo",
+          "devem ser previamente aprovados pela municipalidade"
+        ],
+        answer: 4,
+        hint: "Desdobro e fusão também passam pela Prefeitura.",
+        exp: "LC 10/2002, art. 4º, § 3º: o desdobro e a fusão dos lotes devem ser previamente aprovados pela municipalidade. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-6",
+        q: "Segundo o art. 5º da LC 10/2002, o parcelamento do solo para fins urbanos somente será admitido:",
+        options: [
+          "em qualquer zona, inclusive rural, mediante licença ambiental",
+          "em zonas urbanas ou de expansão urbana, assim definidas por lei municipal",
+          "apenas em zonas de expansão urbana, nunca na zona urbana consolidada",
+          "somente em áreas já dotadas de rede de gás canalizado",
+          "em zonas definidas por decreto do Chefe do Executivo, sem necessidade de lei"
+        ],
+        answer: 1,
+        hint: "A definição das zonas é feita por lei municipal.",
+        exp: "LC 10/2002, art. 5º: somente se admite o parcelamento para fins urbanos em zonas urbanas ou de expansão urbana, assim definidas por lei municipal. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-7",
+        q: "Entre as vedações do art. 6º da LC 10/2002, não será permitido o parcelamento do solo em terrenos com declividade igual ou superior a:",
+        options: [
+          "15%, sem qualquer ressalva",
+          "20%, salvo autorização do Estado",
+          "30%, salvo se atendidas as exigências específicas da autoridade municipal competente",
+          "25%, salvo parecer do IBAMA",
+          "40%, salvo laudo geológico particular"
+        ],
+        answer: 2,
+        hint: "É um percentual redondo, o mesmo usado em outras leis urbanísticas.",
+        exp: "LC 10/2002, art. 6º, III: veda o parcelamento em terrenos com declividade igual ou superior a 30%, salvo se atendidas as exigências específicas da autoridade municipal competente. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-8",
+        q: "O art. 6º, V, da LC 10/2002 veda o parcelamento do solo nos topos de morros, montes, montanhas e serras, acima da cota máxima de:",
+        options: [
+          "50 m (cinquenta metros)",
+          "150 m (cento e cinquenta metros)",
+          "200 m (duzentos metros)",
+          "100 m (cem metros)",
+          "300 m (trezentos metros)"
+        ],
+        answer: 3,
+        hint: "Cota de cem metros.",
+        exp: "LC 10/2002, art. 6º, V: não será permitido o parcelamento nos topos de morros, montes, montanhas e serras, acima da cota máxima de 100 m. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-9",
+        q: "De acordo com o art. 6º, I, da LC 10/2002, o parcelamento em terrenos alagadiços e sujeitos a inundações só é admitido se:",
+        options: [
+          "previamente aterrados e drenados, com acompanhamento ou por iniciativa da autoridade municipal competente",
+          "houver simples declaração do loteador de que o terreno é seco",
+          "o loteador doar o terreno ao Município",
+          "a gleba tiver menos de 1.000 m²",
+          "houver anuência dos proprietários vizinhos"
+        ],
+        answer: 0,
+        hint: "A condição é de ordem física: aterro e drenagem.",
+        exp: "LC 10/2002, art. 6º, I: não é permitido o parcelamento em terrenos alagadiços e sujeitos a inundações, salvo se previamente aterrados e drenados, com acompanhamento ou por iniciativa da autoridade municipal competente. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-gerais-10",
+        q: "O art. 13 da LC 10/2002 estabelece que as disposições da lei obrigam os arruamentos, loteamentos, desmembramentos, desdobros ou fusões realizados:",
+        options: [
+          "somente para venda de imóveis a terceiros",
+          "exceto os decorrentes de divisão judicial",
+          "apenas quando o parcelador for pessoa jurídica",
+          "exceto os decorrentes de extinção de comunhão de bens",
+          "para venda ou melhor aproveitamento de imóveis e também os efetivados em divisão amigável ou judicial, para extinção de comunhão de bens, ou a qualquer outro título"
+        ],
+        answer: 4,
+        hint: "A lei alcança também divisões amigáveis ou judiciais.",
+        exp: "LC 10/2002, art. 13: as disposições obrigam os parcelamentos feitos para venda ou melhor aproveitamento, bem como os efetivados em divisão amigável ou judicial, para extinção da comunhão de bens ou a qualquer outro título. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      }
+    ]
+  },
+  {
+    id: "itapema-lc10-vias-lotes",
+    name: "Parcelamento: vias, lotes e áreas",
+    topic: "LC 10/2002, arts. 11, 45 a 56, 77 e 86",
+    resumo: "Nos loteamentos, o lote mínimo é de 300 m² com frente de 12 m; em interesse social, 125 m² e 5 m (art. 11). As áreas públicas não podem ser inferiores a 35% da gleba, e dentro delas o art. 86 reserva no mínimo 10% para usos institucionais ou comunitários e 8% para áreas verdes. Ao longo de águas correntes exige-se faixa non aedificandi de 15 m. As calçadas têm no mínimo 1,50 m (art. 45) e as quadras no máximo 200 m (art. 46). As vias dividem-se em arteriais, coletoras, de distribuição, locais e de pedestres (art. 51).",
+    questions: [
+      {
+        id: "itapema-lc10-vias-lotes-1",
+        q: "Segundo o art. 11, II, da LC 10/2002, nos loteamentos os lotes terão, no mínimo:",
+        options: [
+          "área de 125,00 m² e frente de 5,00 m",
+          "área de 300,00 m² e frente de 12,00 m",
+          "área de 360,00 m² e frente de 12,00 m",
+          "área de 300,00 m² e frente de 15,00 m",
+          "área de 450,00 m² e frente de 15,00 m"
+        ],
+        answer: 1,
+        hint: "É o mesmo lote mínimo repetido no art. 83.",
+        exp: "LC 10/2002, art. 11, II (vide regulamentação da Lei 3.988/2020): lotes com área mínima de 300,00 m² e frente mínima de 12,00 m. O art. 83, parágrafo único e § 1º (redação da LC 105/2021), repete o lote mínimo de 300 m² e testada de 12 m. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-2",
+        q: "De acordo com o art. 11, III, da LC 10/2002, quando o loteamento se destinar à urbanização específica de interesse social, serão admitidos lotes com:",
+        options: [
+          "área mínima de 125 m² e testada mínima de 5,00 m",
+          "área mínima de 200 m² e testada mínima de 8,00 m",
+          "área mínima de 250 m² e testada mínima de 10,00 m",
+          "área mínima de 125 m² e testada mínima de 12,00 m",
+          "área mínima de 300 m² e testada mínima de 5,00 m"
+        ],
+        answer: 0,
+        hint: "O interesse social reduz área e testada.",
+        exp: "LC 10/2002, art. 11, III: em loteamento de interesse social, lotes com área mínima de 125 m² e testada mínima de 5,00 m. O art. 77, VI, classifica esse lote como de sexta categoria, exclusivo de loteamentos sociais. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-3",
+        q: "Nos termos do art. 11, § 1º, da LC 10/2002, a percentagem de áreas públicas (circulação, equipamentos urbanos e comunitários e espaços livres de uso público) não poderá ser inferior a:",
+        options: [
+          "20% da gleba, sem exceções",
+          "25% da gleba, salvo loteamentos de interesse social",
+          "35% da gleba, salvo loteamentos industriais com lotes maiores que 15.000,00 m², em que poderá ser reduzida",
+          "30% da gleba, salvo loteamentos industriais com lotes maiores que 5.000 m²",
+          "50% da gleba, em qualquer hipótese"
+        ],
+        answer: 2,
+        hint: "Mais de um terço da gleba.",
+        exp: "LC 10/2002, art. 11, § 1º: a percentagem de áreas públicas não poderá ser inferior a 35% da gleba, salvo nos loteamentos industriais cujos lotes forem maiores que 15.000,00 m², caso em que poderá ser reduzida. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-4",
+        q: "O art. 11, IV, da LC 10/2002 exige, ao longo das águas correntes, a reserva de faixa non aedificandi de:",
+        options: [
+          "5,00 m (cinco metros)",
+          "10,00 m (dez metros)",
+          "20,00 m (vinte metros)",
+          "15,00 m (quinze metros)",
+          "30,00 m (trinta metros)"
+        ],
+        answer: 3,
+        hint: "O afastamento de 5 m é o das valas de drenagem, não das águas correntes.",
+        exp: "LC 10/2002, art. 11, IV: faixa non aedificandi de 15,00 m ao longo das águas correntes; ao longo das margens das valas de drenagem, afastamento mínimo de 5,00 m para muros e construções. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-5",
+        q: "Pelo art. 86, § 1º, da LC 10/2002, dentro do percentual mínimo de 35% de áreas públicas, devem ser reservadas, no mínimo:",
+        options: [
+          "8% para usos institucionais e 10% para áreas verdes",
+          "15% para usos institucionais e 5% para áreas verdes",
+          "5% para usos institucionais e 5% para áreas verdes",
+          "20% para usos institucionais e 15% para áreas verdes",
+          "10% para usos institucionais ou comunitários e 8% para áreas verdes"
+        ],
+        answer: 4,
+        hint: "Institucional vem primeiro e é o maior percentual.",
+        exp: "LC 10/2002, art. 86, § 1º, I e II: 10% para usos institucionais ou comunitários e 8% para áreas verdes, em relação à área total do loteamento. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-6",
+        q: "O art. 45, caput, da LC 10/2002 dispõe que as calçadas terão passeios da mesma largura, não podendo ser inferiores a:",
+        options: [
+          "1,50 m (um metro e cinquenta centímetros)",
+          "1,20 m (um metro e vinte centímetros)",
+          "2,00 m (dois metros)",
+          "2,50 m (dois metros e cinquenta centímetros)",
+          "3,00 m (três metros)"
+        ],
+        answer: 0,
+        hint: "É também a largura de passeio de cada lado nos condomínios fechados (art. 40, IX).",
+        exp: "LC 10/2002, art. 45: as calçadas terão passeios da mesma largura, não inferiores a 1,50 m. O § 1º veda desníveis e rampeamentos nas calçadas, com caimento máximo de 2% do alinhamento do muro ao meio-fio. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-7",
+        q: "Segundo o art. 45, §§ 2º e 3º, da LC 10/2002, o rebaixamento do meio-fio é admitido:",
+        options: [
+          "em toda a extensão da quadra, a critério do proprietário",
+          "apenas em frente a edifícios públicos",
+          "em qualquer ponto, desde que o passeio seja rampeado",
+          "unicamente em frente aos acessos de garagens e às faixas de travessia de pedestres, restringindo-se ao meio-fio no caso das garagens, sem rebaixar ou rampear o passeio",
+          "somente nas esquinas, nunca em frente a garagens"
+        ],
+        answer: 3,
+        hint: "Na entrada de garagem, quem rebaixa é o meio-fio, não o passeio.",
+        exp: "LC 10/2002, art. 45, §§ 2º e 3º: rebaixamento do meio-fio somente em frente a acessos de garagens e faixas de travessia; para garagens, restrito ao meio-fio, sem rebaixamento ou rampeamento do passeio. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-8",
+        q: "Conforme o art. 46 da LC 10/2002, as quadras dos loteamentos não poderão ter extensão superior a:",
+        options: [
+          "100,00 m, sem exceções",
+          "200,00 m, salvo casos especiais como composição obrigada com logradouros existentes, prolongamentos ou terrenos de declividade acentuada",
+          "150,00 m, salvo em loteamentos industriais",
+          "300,00 m, salvo em condomínios fechados",
+          "500,00 m, salvo parecer do Estado"
+        ],
+        answer: 1,
+        hint: "Duzentos metros, com exceções a critério do órgão municipal.",
+        exp: "LC 10/2002, art. 46: quadras com extensão máxima de 200,00 m, salvo casos especiais (composição obrigada com logradouros existentes, seus prolongamentos e terrenos de declividade acentuada), a critério do órgão municipal competente. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-9",
+        q: "O art. 51 da LC 10/2002 classifica as vias em categorias. Qual das opções abaixo NÃO é uma dessas categorias?",
+        options: [
+          "Vias Arteriais",
+          "Vias Coletoras",
+          "Vias Expressas",
+          "Vias de Distribuição",
+          "Vias de Pedestres"
+        ],
+        answer: 2,
+        hint: "As cinco categorias vão de arterial a pedestre; procure a que não aparece no rol.",
+        exp: "LC 10/2002, art. 51, I a V: vias Arteriais, Coletoras, de Distribuição, Locais e de Pedestres. Não há categoria de via expressa. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-vias-lotes-10",
+        q: "Segundo o art. 52 da LC 10/2002, as vias Arteriais têm faixa de domínio público de, no mínimo:",
+        options: [
+          "12,00 m, com calçadas de 1,50 m",
+          "18,00 m, com calçadas de 3,00 m",
+          "20,00 m, com calçadas de 2,00 m",
+          "30,00 m, com calçadas de 4,00 m",
+          "25,00 m, com calçadas de 3,00 m"
+        ],
+        answer: 4,
+        hint: "A arterial é a maior faixa de domínio; a coletora tem 18 m.",
+        exp: "LC 10/2002, art. 52: faixa de domínio público de no mínimo 25,00 m, com calçadas de 3,00 m, conforme o Quadro de Classificação de Vias. O art. 53 fixa 18,00 m para as vias Coletoras. O art. 51, § 3º, define faixa de domínio público como a distância de muro a muro das edificações. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      }
+    ]
+  },
+  {
+    id: "itapema-lc10-aprovacao",
+    name: "Parcelamento: aprovação e garantias",
+    topic: "LC 10/2002, arts. 14, 15, 16, 22, 23, 27, 35, 35-A, 40, 41 e 87",
+    resumo: "Antes do projeto de loteamento o interessado pede à Prefeitura as diretrizes (art. 14), que valem por 2 anos (art. 15). A Prefeitura tem 30 dias para se pronunciar (art. 22) e o interessado, 15 dias para atender exigências, sob pena de arquivamento. O loteador assina Termo de Compromisso, com obras em até 2 anos, e caucionam-se no mínimo 10% dos lotes (art. 16, § 6º). O registro deve ser requerido em 60 dias (art. 27). Os condomínios fechados seguem o art. 40: até 300.000 m², taxa de ocupação de 50% em áreas planas e 10% de área de recreação.",
+    questions: [
+      {
+        id: "itapema-lc10-aprovacao-1",
+        q: "De acordo com o art. 14 da LC 10/2002, antes da elaboração do projeto de loteamento, o interessado deverá solicitar à Prefeitura Municipal:",
+        options: [
+          "que forneça esquematicamente as diretrizes a serem obedecidas: traçado dos lotes, sistema viário, espaços livres e áreas reservadas a equipamento urbano e comunitário",
+          "a emissão do alvará de construção dos futuros lotes",
+          "o registro do loteamento no cartório de imóveis",
+          "o habite-se das obras de urbanização",
+          "a aceitação definitiva das vias pelo Prefeito"
+        ],
+        answer: 0,
+        hint: "É a primeira etapa, anterior ao projeto.",
+        exp: "LC 10/2002, art. 14: antes do projeto, o interessado requer à Prefeitura as diretrizes (traçado dos lotes, sistema viário, espaços livres e áreas para equipamento urbano e comunitário), com prova de domínio, planta de situação e planta do perímetro nas escalas 1:1000 ou 1:500. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-2",
+        q: "Segundo o art. 15, § 1º, da LC 10/2002, as diretrizes expedidas pela Prefeitura vigorarão pelo prazo máximo de:",
+        options: [
+          "6 (seis) meses",
+          "1 (um) ano",
+          "2 (dois) anos",
+          "3 (três) anos",
+          "5 (cinco) anos"
+        ],
+        answer: 2,
+        hint: "É o mesmo prazo máximo do cronograma de obras.",
+        exp: "LC 10/2002, art. 15, § 1º: as diretrizes expedidas vigorarão pelo prazo máximo de 2 anos. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-3",
+        q: "Conforme o art. 16, § 6º, da LC 10/2002, a quantidade de lotes caucionados como garantia da execução das obras deverá ser, no mínimo, igual a:",
+        options: [
+          "5% do número total de lotes, em qualquer localização",
+          "20% do número total de lotes, em áreas dispersas",
+          "35% do número total de lotes",
+          "10% do número total de lotes projetados, localizados de preferência em área contínua",
+          "50% do número total de lotes"
+        ],
+        answer: 3,
+        hint: "Não confunda com os 35% de áreas públicas.",
+        exp: "LC 10/2002, art. 16, § 6º: a quantidade dos lotes caucionados deverá ser no mínimo igual a 10% do total de lotes projetados, localizados de preferência em área contínua. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-4",
+        q: "Nos termos do art. 22, § 3º, da LC 10/2002, o interessado deverá atender, no prazo de 15 dias, ao pedido de esclarecimento ou de apresentação de elementos formulado no curso do processo, salvo prorrogação por motivo justificado, sob pena de:",
+        options: [
+          "multa diária fixada pelo fiscal",
+          "aprovação tácita do projeto",
+          "embargo imediato da gleba",
+          "cassação do registro profissional",
+          "arquivamento do processo"
+        ],
+        answer: 4,
+        hint: "A consequência é processual.",
+        exp: "LC 10/2002, art. 22, § 3º: 15 dias para atender o pedido de esclarecimento, sob pena de arquivamento do processo. O § 1º dá à Prefeitura 30 dias, contados do protocolo, para se pronunciar, e o § 2º suspende essa contagem enquanto a exigência não for atendida. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-5",
+        q: "Segundo o art. 23, I, da LC 10/2002, ao aprovar a planta do loteamento o proprietário assina Termo de Compromisso obrigando-se a executar as obras de infraestrutura, sem ônus para a Prefeitura, no prazo máximo de:",
+        options: [
+          "6 (seis) meses",
+          "2 (dois) anos, conforme cronograma físico aprovado com o projeto",
+          "1 (um) ano",
+          "4 (quatro) anos",
+          "10 (dez) anos"
+        ],
+        answer: 1,
+        hint: "O art. 35 repete esse prazo ao tratar da execução pela Prefeitura.",
+        exp: "LC 10/2002, art. 23, I: obras em até 2 anos, conforme cronograma físico aprovado. Pelo art. 35, não realizadas no prazo, a Prefeitura as executa e promove ação para adjudicar ao seu patrimônio as áreas caucionadas. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-6",
+        q: "O art. 35-A da LC 10/2002 (redação da LC 111/2022) permite ao adquirente de um lote requerer consulta de viabilidade, licenciamento ambiental, aprovação de projetos, alvará de construção e habite-se desde que a loteadora já tenha implantado, na rua do imóvel, determinados equipamentos. Qual das opções NÃO consta desse rol?",
+        options: [
+          "Rede de gás canalizado",
+          "Rede de abastecimento de água",
+          "Sistema de drenagem de águas pluviais, guias, sarjetas e pavimentação",
+          "Rede de energia elétrica domiciliar e iluminação pública com as luminárias",
+          "Rede coletora de esgoto interligada a um sistema de tratamento"
+        ],
+        answer: 0,
+        hint: "O rol cobre água, drenagem, energia e esgoto, além da comprovação do art. 86.",
+        exp: "LC 10/2002, art. 35-A, alíneas a a e (acrescido pela LC 106/2021 e reescrito pela LC 111/2022): água; drenagem, guias, sarjetas e pavimentação; energia e iluminação pública; esgoto interligado a tratamento; e comprovação do art. 86. Gás canalizado não consta. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-7",
+        q: "Conforme o art. 27 da LC 10/2002, aprovado o projeto de loteamento ou desmembramento, o interessado deverá submetê-lo ao registro imobiliário no prazo de:",
+        options: [
+          "15 (quinze) dias, sob pena de multa",
+          "30 (trinta) dias, sob pena de embargo",
+          "180 (cento e oitenta) dias, sem penalidade",
+          "60 (sessenta) dias, sob pena de caducidade do ato",
+          "2 (dois) anos, sob pena de demolição"
+        ],
+        answer: 3,
+        hint: "O ato de aprovação caduca se o prazo for perdido.",
+        exp: "LC 10/2002, art. 27: registro imobiliário em 60 dias, sob pena de caducidade do ato, com os documentos exigidos conforme a Lei Federal 6.766/1979. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-8",
+        q: "De acordo com o art. 87 da LC 10/2002, as licenças para implantação de loteamentos serão válidas pelo prazo de:",
+        options: [
+          "60 (sessenta) dias, sem revalidação",
+          "1 (um) ano, sem revalidação",
+          "2 (dois) anos, revalidável uma vez",
+          "5 (cinco) anos, revalidável por igual período",
+          "6 (seis) meses, podendo a revalidação ser feita por dois períodos iguais e consecutivos"
+        ],
+        answer: 4,
+        hint: "Findos 12 meses de revalidação sem início das obras, o projeto passa por nova análise.",
+        exp: "LC 10/2002, art. 87 e parágrafo único: licença válida por 6 meses; sem revalidação nem início das obras, aprovação e licença são canceladas. Revalidação por dois períodos iguais e consecutivos; findos os 12 meses sem obras, o projeto é reanalisado conforme a legislação então vigente. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-9",
+        q: "Segundo o art. 40, II e III, da LC 10/2002, em condomínios fechados a taxa de ocupação máxima e a área mínima dos lotes são, respectivamente:",
+        options: [
+          "50% e 300 m² em qualquer terreno, inclusive morros",
+          "60% e 360 m² em áreas planas; 40% e 450 m² em morros",
+          "50% e 300 m² em áreas planas; 30% e 400 m² em terrenos situados em morros ou elevações",
+          "30% e 300 m² em áreas planas; 50% e 400 m² em morros",
+          "70% e 450 m² em áreas planas; 30% e 600 m² em morros"
+        ],
+        answer: 2,
+        hint: "O morro tem taxa menor e lote maior.",
+        exp: "LC 10/2002, art. 40, II e III: taxa de ocupação de no máximo 50% e lotes de 300 m² em áreas planas; em morros ou elevações, taxa máxima de 30% e lotes de 400 m². O inciso I limita o condomínio a 300.000,00 m² e o IV exige área de recreação de no mínimo 10% da área total, excluídas as vias internas. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-lc10-aprovacao-10",
+        q: "De acordo com o art. 41 da LC 10/2002, nas zonas urbanas consolidadas ou em loteamentos já aprovados, somente serão permitidos condomínios fechados em área igual ou superior a:",
+        options: [
+          "1.000,00 m², com testada mínima de 12,00 m",
+          "3.000,00 m², com testada mínima de 20,00 m",
+          "1.500,00 m², com testada mínima de 15,00 m",
+          "5.000,00 m², com testada mínima de 30,00 m",
+          "10.000,00 m², com testada mínima de 50,00 m"
+        ],
+        answer: 1,
+        hint: "Três mil metros quadrados e vinte metros de testada.",
+        exp: "LC 10/2002, art. 41: nas zonas urbanas consolidadas ou em loteamentos já aprovados, condomínios fechados apenas em área igual ou superior a 3.000,00 m², com testada mínima de 20,00 m. O art. 42 considera indivisíveis as frações ideais dos condomínios fechados. Dispositivo constante do texto consolidado até 08/07/2022, sem marca de revogação.",
+        src: "autoral"
+      }
+    ]
+  },
+  {
     id: "itapema-co-profissionais",
     name: "Código de Obras: profissionais e consulta",
     topic: "LC 8/2002 (Código de Obras), arts. 1 a 17-M",
@@ -836,13 +1310,13 @@ RPG.add("itapema", [
           "restauração"
         ],
         answer: 3,
-        hint: "A LC 147/2025 trouxe um tipo ligado à Lei 4.423/2023.",
-        exp: "LC 8/2002, art. 17-B (LC 60/2017, com o inciso III na redação da LC 147/2025): as obras são classificadas incluindo a regularização, ao lado de construção, reforma e demolição.",
+        hint: "O inciso III foi reescrito pela LC 147/2025, trocando o tipo antes previsto.",
+        exp: "LC 8/2002, art. 17-B: obras classificadas em I construção, II reforma e III regularização. O inciso III, que na redação da LC 60/2017 era demolição, foi reescrito pela LC 147/2025 e passou a prever regularização. Ampliação, manutenção, conservação e restauração não constam do rol.",
         src: "autoral"
       },
       {
         id: "itapema-co-itapema-legal-4",
-        q: "No Projeto Itapema Legal (art. 17-C), a planta de situação, a planta de implantação e a planta esquemática do perímetro têm, respectivamente, escala:",
+        q: "No Projeto Itapema Legal para residências unifamiliares (art. 17-C, I), a planta de situação, a planta de implantação e a planta esquemática do perímetro têm, respectivamente, escala:",
         options: [
           "1:500, 1:200 e 1:100",
           "sem escala, mínima 1:100 e mínima 1:200",
@@ -852,7 +1326,7 @@ RPG.add("itapema", [
         ],
         answer: 1,
         hint: "A de situação não tem escala.",
-        exp: "LC 8/2002, art. 17-C (versão consolidada com a LC 143/2024): planta de situação (sem escala), planta de implantação (escala mínima 1:100) e planta esquemática do perímetro (escala mínima 1:200); o esquema vertical também em escala mínima 1:200.",
+        exp: "LC 8/2002, art. 17-C, I, alíneas a a d: planta de situação (sem escala), planta de implantação (escala mínima 1:100) e planta esquemática do perímetro (escala mínima 1:200); o esquema vertical também em escala mínima 1:200.",
         src: "autoral"
       },
       {
@@ -1316,7 +1790,7 @@ RPG.add("itapema", [
       },
       {
         id: "itapema-co-dimensoes-4",
-        q: "As rampas de acesso de veículos em edifícios-garagem (art. 212, XII) não podem ultrapassar a declividade de:",
+        q: "As rampas de acesso de veículos em edifícios-garagem (art. 215, XI) não podem ultrapassar a declividade de:",
         options: [
           "15% em reta e 10% em curva",
           "20% em reta e 15% em curva",
@@ -1326,7 +1800,7 @@ RPG.add("itapema", [
         ],
         answer: 4,
         hint: "Em curva, cinco pontos a menos.",
-        exp: "LC 8/2002, art. 212, XII (e art. 215, XI), na redação da LC 143/2024: 25% em linha reta e 20% em curva; as rampas não podem iniciar sobre o recuo frontal. O art. 215, XI exige largura mínima de 3,00 m.",
+        exp: "LC 8/2002, art. 215, XI (acrescido pela LC 143/2024): 25% em linha reta e 20% em curva; as rampas não podem iniciar sobre o recuo frontal. O art. 215, XI exige largura mínima de 3,00 m.",
         src: "autoral"
       },
       {
@@ -1422,10 +1896,168 @@ RPG.add("itapema", [
     ]
   },
   {
+    id: "itapema-co-numeros",
+    name: "Código de Obras: prazos e medidas",
+    topic: "LC 8/2002, arts. 17, 18-B, 27, 36, 40, 215, 270, 283 e 284",
+    resumo: "Prazos e medidas muito cobrados do Código de Obras: alvará em 10 dias úteis (art. 17, § 4º), licenciamento válido por 3 anos (art. 27, § 1º), habite-se parcial prorrogável por até 2 anos (art. 36), rampas de garagem com 3,00 m (art. 215, XI), patamar a cada 16 degraus (art. 270, § 10), tapume com espaço livre de 1,20 m (art. 284) e demolição de obra em área pública (art. 40, § 3º).",
+    questions: [
+      {
+        id: "itapema-co-numeros-1",
+        q: "Após o encaminhamento do protocolo do projeto arquitetônico para emissão de alvará ou de renovação de alvará, a Secretaria tem, pelo art. 17, § 4º, do Código de Obras (redação da LC 165/2025), o prazo de:",
+        options: [
+          "10 (dez) dias úteis para expedir o documento",
+          "3 (três) dias úteis",
+          "5 (cinco) dias úteis",
+          "15 (quinze) dias corridos",
+          "30 (trinta) dias úteis"
+        ],
+        answer: 0,
+        hint: "A LC 152/2025 fixou 5 dias; a LC 165/2025 alterou.",
+        exp: "LC 8/2002, art. 17, § 4º, redação da LC 165/2025: 10 dias úteis (a LC 152/2025 havia fixado 5). O § 5º condiciona o prazo à inexistência de pendências. Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-2",
+        q: "O habite-se parcial concedido à parte comercial de prédio com parte comercial e residencial de uso independente (art. 36, I, c) tem validade até o prazo do projeto para o término da obra, prorrogável, na redação da LC 157/2025, por até:",
+        options: [
+          "6 (seis) meses",
+          "2 (dois) anos",
+          "1 (um) ano",
+          "3 (três) anos",
+          "5 (cinco) anos"
+        ],
+        answer: 1,
+        hint: "A LC 33/2010 previa 1 ano.",
+        exp: "LC 8/2002, art. 36, I, c: prorrogação por até 2 anos (redação da LC 157/2025; a LC 33/2010 previa 1 ano). Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-3",
+        q: "Iniciada a construção, o licenciamento da obra vale, nos termos do art. 27, § 1º, do Código de Obras (redação da LC 172/2026), por:",
+        options: [
+          "1 (um) ano",
+          "2 (dois) anos",
+          "3 (três) anos a partir da emissão, devendo depois ser renovado",
+          "5 (cinco) anos",
+          "10 (dez) anos"
+        ],
+        answer: 2,
+        hint: "A LC 97/2021 fixava 2 anos; a redação atual é maior.",
+        exp: "LC 8/2002, art. 27, § 1º: 3 anos (LC 172/2026); antes, 1 ano e depois 2 anos (LC 97/2021). Sem renovação, incidem infrações e multa por irregularidade de licenciamento. Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-4",
+        q: "Sobre as reformas dispensadas de projeto, aprovação e licença ambiental, em edificações de até 200,00 m² (art. 18-B), o § 3º determina que:",
+        options: [
+          "a ART ou o RRT são dispensados",
+          "o acompanhamento técnico é facultativo",
+          "apenas edificações com habite-se podem ser reformadas",
+          "fica vedada a execução de obras e reformas sem acompanhamento por engenheiro civil ou arquiteto, com a respectiva ART ou RRT",
+          "a reforma pode ser executada em áreas não edificáveis"
+        ],
+        answer: 3,
+        hint: "A dispensa de projeto não dispensa responsabilidade técnica.",
+        exp: "LC 8/2002, art. 18-B, § 3º. O § 6º veda reformas em edificações construídas em áreas públicas ou não edificáveis, e o art. 18-C prevê embargo, 30 dias úteis e multa de 200 UFRM no descumprimento. Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-5",
+        q: "Havendo mobiliário urbano fixo nos passeios, o espaço livre mínimo para circulação de pessoas entre o mobiliário e o tapume não pode ser inferior a (art. 284, III):",
+        options: [
+          "0,60 m",
+          "0,90 m",
+          "1,50 m",
+          "1,20 m (um metro e vinte centímetros)",
+          "2,00 m"
+        ],
+        answer: 3,
+        hint: "Mesma largura mínima das escadas de uso coletivo.",
+        exp: "LC 8/2002, art. 284, III: espaço livre mínimo de 1,20 m entre o mobiliário urbano e o tapume. O inciso IV exige altura mínima do tapume de 2,20 m. Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-6",
+        q: "Dispensa-se o tapume, nos termos do art. 283, § 2º, do Código de Obras, quando se tratar de:",
+        options: [
+          "construção ou reparos de muros ou grades com altura não superior a 3,0 m, e de pinturas ou pequenos reparos",
+          "qualquer obra em edificação de até 3 pavimentos",
+          "obras de demolição em geral",
+          "edificações acima de 2 pavimentos com afastamento frontal",
+          "obras públicas de qualquer natureza"
+        ],
+        answer: 0,
+        hint: "O art. 283 exige tapume acima de dois pavimentos.",
+        exp: "LC 8/2002, art. 283, § 2º, I e II. O § 3º (LC 143/2024) aplica o artigo a todas as obras públicas, salvo pavimentação. Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-7",
+        q: "Nas edificações destinadas a locais de reunião, as escadas de acesso às localidades elevadas devem ter largura (art. 270, § 6º, I) de:",
+        options: [
+          "0,50 m para cada 100 pessoas e nunca inferior a 1,20 m",
+          "1,00 m para cada 200 pessoas e nunca inferior a 2,00 m",
+          "1,50 m para cada 1.000 pessoas e nunca inferior a 2,50 m",
+          "2,00 m para cada 500 pessoas e nunca inferior a 3,00 m",
+          "1,20 m fixos, independentemente da lotação"
+        ],
+        answer: 1,
+        hint: "A proporção de 1,50 m por mil pessoas é a dos estádios.",
+        exp: "LC 8/2002, art. 270, § 6º, I. Nos estádios (§ 8º): 1,50 m para cada mil pessoas e nunca inferior a 2,50 m. Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-8",
+        q: "Nas escadas de uso coletivo, sempre que o número de degraus consecutivos exceder 16, o art. 270, § 10, exige intercalar um patamar com extensão mínima de:",
+        options: [
+          "0,60 m",
+          "0,80 m",
+          "1,20 m",
+          "1,00 m",
+          "1,50 m"
+        ],
+        answer: 3,
+        hint: "Um metro.",
+        exp: "LC 8/2002, art. 270, § 10: patamar intercalado de no mínimo 1,00 m quando houver mais de 16 degraus consecutivos. Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-9",
+        q: "As rampas de acesso de veículos (art. 215, XI) devem ter largura mínima de:",
+        options: [
+          "3,00 metros",
+          "2,00 metros",
+          "2,50 metros",
+          "3,50 metros",
+          "5,00 metros"
+        ],
+        answer: 0,
+        hint: "Além da largura, a rampa não pode iniciar no recuo frontal.",
+        exp: "LC 8/2002, art. 215, XI (acrescido pela LC 143/2024): declividade de até 25% em reta e 20% em curva, largura mínima de 3,00 m, sem iniciar no recuo frontal. A vaga mínima é de 2,50 m x 5,00 m (inciso V). Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-co-numeros-10",
+        q: "Se a obra, sem licenciamento, estiver sendo edificada em áreas públicas do Município, do Estado ou da União, ou o executante não comprovar a titularidade do terreno, o art. 40, § 3º, determina que:",
+        options: [
+          "será concedido prazo de 15 dias úteis para regularização",
+          "a obra será apenas embargada, sem demolição",
+          "o proprietário vizinho responderá pelo custo",
+          "a obra poderá prosseguir mediante pagamento de multa",
+          "os serviços serão imediatamente interrompidos, a edificação será demolida e o custo da demolição cobrado do responsável pela invasão"
+        ],
+        answer: 4,
+        hint: "É hipótese mais grave que a do § 2º.",
+        exp: "LC 8/2002, art. 40, § 3º. O § 2º dispensa notificação para obra sem licenciamento, com embargo imediato e multas; o § 4º, para as demais infrações, prevê notificação preliminar de 15 dias úteis (LC 169/2025). Texto consolidado da LC 8/2002 até 14/12/2026.",
+        src: "autoral"
+      }
+    ]
+  },
+  {
     id: "itapema-zoneamento-uso",
-    name: "Zoneamento e uso do solo",
-    topic: "LC 11/2002, arts. 1 a 34 (redação dada pela LC 143/2024)",
-    resumo: "A LC 11/2002 disciplina o zoneamento, o uso e a ocupação do solo. Zona Rural de Preservação (ZRP): acima da cota 100. Área non aedificandi (ZPP): círculo de raio de 50 m em torno das nascentes, cumeeiras, restinga, manguezais e encostas acima de 45 graus. Setores Especiais: criados por lei e regulamentados por decreto, ouvido o ConCidade (Saúde, Hoteleiro e Cultura Açoriana). Usos: grupos A a L (A-3 coletiva até 16 leitos). Coeficiente de aproveitamento nas torres: área privativa. ZR4: máximo de 3 pavimentos. Muros e cercas: até 3 m. Atenção: o texto foi alterado também pela LC 147/2025; confira a versão consolidada.",
+    name: "Zoneamento: zonas e categorias de uso",
+    topic: "LC 11/2002 (zoneamento), arts. 3, 4, 8, 8-A, 8-B e 10",
+    resumo: "A LC 11/2002 disciplina o zoneamento, o uso e a ocupação do solo. Zoneamento é a divisão do Município em zonas e setores conforme a destinação urbana (art. 3). O art. 8 cria as zonas residenciais ZR1 a ZR4, a ZMD1, a ZPD (expansão urbana), a ZRP (acima da cota 100), as áreas non aedificandi (ZPP) e os Setores Especiais, estes criados por lei e regulamentados por decreto, ouvido o ConCidade (art. 8-A). O art. 10 classifica os usos em grupos A a L, como A-3 (até 16 leitos) e I-1 a I-3 (300 m² e 2.000 m²).",
     questions: [
       {
         id: "itapema-zoneamento-uso-1",
@@ -1439,7 +2071,7 @@ RPG.add("itapema", [
         ],
         answer: 0,
         hint: "Altimetria: cota 100.",
-        exp: "LC 11/2002, art. 8º, IV (redação da LC 143/2024): ZRP situada acima da cota 100, coincidente com a unidade de conservação criada pelo Decreto 87/2012 (corrigido pela Lei 4.606/2024), conforme o plano de manejo.",
+        exp: "LC 11/2002, art. 8º, IV (redação da LC 143/2024): ZRP situada acima da cota 100, coincidente com a unidade de conservação criada pelo Decreto 87/2012 (corrigido pela Lei 4.606/2024), conforme o plano de manejo. Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
       {
@@ -1454,7 +2086,7 @@ RPG.add("itapema", [
         ],
         answer: 4,
         hint: "Metade de cem.",
-        exp: "LC 11/2002, art. 8º, V: ZPP destinada à preservação permanente, incluindo círculo de raio de 50,00 m em torno das nascentes, linha de cumeeira, orla com restinga, manguezais e encostas com declividade superior a 45 graus.",
+        exp: "LC 11/2002, art. 8º, V: ZPP destinada à preservação permanente, incluindo círculo de raio de 50,00 m em torno das nascentes, linha de cumeeira, orla com restinga, manguezais e encostas com declividade superior a 45 graus. Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
       {
@@ -1469,7 +2101,7 @@ RPG.add("itapema", [
         ],
         answer: 1,
         hint: "Lei cria, decreto regulamenta.",
-        exp: "LC 11/2002, art. 8º-A, parágrafo único: criados por lei e regulamentados por decreto, ouvido o ConCidade. O art. 8º-B cria os Setores Especiais de Saúde, Hoteleiro e de Cultura Açoriana.",
+        exp: "LC 11/2002, art. 8º-A, parágrafo único: criados por lei e regulamentados por decreto, ouvido o ConCidade. O art. 8º-B cria os Setores Especiais de Saúde, Hoteleiro e de Cultura Açoriana. Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
       {
@@ -1484,7 +2116,7 @@ RPG.add("itapema", [
         ],
         answer: 2,
         hint: "Acima disso a atividade passa ao grupo B-1.",
-        exp: "LC 11/2002, art. 10, I, Grupo A, A-3: capacidade máxima de 16 leitos. Com mais de 16 leitos, enquadra-se em B-1 (hotel e assemelhados).",
+        exp: "LC 11/2002, art. 10, I, Grupo A, A-3: capacidade máxima de 16 leitos. Com mais de 16 leitos, enquadra-se em B-1 (hotel e assemelhados). Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
       {
@@ -1499,7 +2131,7 @@ RPG.add("itapema", [
         ],
         answer: 0,
         hint: "Geminadas e ZR1 não combinam.",
-        exp: "LC 11/2002, art. 10, I, A-5: conjunto de duas ou mais edificações unifamiliares geminadas, proibidas na ZR1 e limitadas a 4 unidades, atendidas as dimensões mínimas e os recuos.",
+        exp: "LC 11/2002, art. 10, I, A-5: conjunto de duas ou mais edificações unifamiliares geminadas, proibidas na ZR1 e limitadas a 4 unidades, atendidas as dimensões mínimas e os recuos. Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
       {
@@ -1514,22 +2146,90 @@ RPG.add("itapema", [
         ],
         answer: 4,
         hint: "Quatro classes: perigosas, incômodas, nocivas, inofensivas.",
-        exp: "LC 11/2002, art. 10, II, 'c': nocivas, que impliquem manipulação de ingredientes líquidos ou gasosos que possam poluir a atmosfera e os cursos d'água. Perigosas: explosões, incêndios etc.; incômodas: ruídos, trepidações, tráfego; inofensivas: não causam danos.",
+        exp: "LC 11/2002, art. 10, II, 'c': nocivas, que impliquem manipulação de ingredientes líquidos ou gasosos que possam poluir a atmosfera e os cursos d'água. Perigosas: explosões, incêndios etc.; incômodas: ruídos, trepidações, tráfego; inofensivas: não causam danos. Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
+      {
+        id: "itapema-zoneamento-uso-11",
+        q: "Segundo o art. 3º da LC 11/2002, zoneamento, para efeito da lei, é:",
+        options: [
+          "a classificação das edificações segundo o número de pavimentos",
+          "a divisão da área do Município em zonas e setores de acordo com sua destinação urbana e seus usos precípuos",
+          "o relacionamento das diversas atividades em determinada zona",
+          "a divisão do solo urbano em lotes e quadras",
+          "o conjunto de índices de aproveitamento de cada lote"
+        ],
+        answer: 1,
+        hint: "Zona e setor, destinação urbana.",
+        exp: "LC 11/2002, art. 3º: zoneamento é a divisão da área do Município em zonas e setores conforme sua destinação urbana e seus usos precípuos. O art. 4º define uso do solo como o relacionamento das diversas atividades para determinada zona ou setor. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-12",
+        q: "A Zona de Produção Diversificada (ZPD) é, nos termos do art. 8º, III, da LC 11/2002, destinada a:",
+        options: [
+          "zona de preservação permanente",
+          "zona destinada apenas à atividade pesqueira artesanal",
+          "zona mista com desenvolvimento linear",
+          "zona de expansão urbana",
+          "zona rural situada acima da cota 100"
+        ],
+        answer: 3,
+        hint: "O próprio texto a descreve como destinada à expansão.",
+        exp: "LC 11/2002, art. 8º, III: Zona de Produção Diversificada - ZPD, destinada à zona de expansão urbana. O inciso II prevê a ZMD1 (desenvolvimento linear); a ZMD2 foi revogada pela LC 143/2024. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-13",
+        q: "Segundo o art. 8º, V, c, da LC 11/2002 (redação da LC 143/2024), nas valas de drenagem ou cursos d'água não naturais e não tubulados o recuo é de:",
+        options: [
+          "5,00 m (cinco metros)",
+          "1,50 m (um metro e cinquenta centímetros)",
+          "10,00 m (dez metros)",
+          "15,00 m (quinze metros)",
+          "30,00 m (trinta metros)"
+        ],
+        answer: 0,
+        hint: "Número igual ao da faixa mínima de rodovias de cada lado, prevista na alínea e.",
+        exp: "LC 11/2002, art. 8º, V, c: recuo de 5 m nas valas de drenagem ou cursos d'água não naturais e não tubulados. A alínea f (LC 115/2022) prevê recuo de 0 m para valas e cursos d'água naturais tubulados regularmente, sem poder construir sobre eles; a alínea e fixa faixa não edificável mínima de 5 m de cada lado nas rodovias. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-14",
+        q: "Na classificação do uso industrial do art. 10 da LC 11/2002 (redação da LC 181/2026), a categoria I-2 (Industrial 2, médio porte) compreende edificações industriais cuja área construída e pátios ocupem:",
+        options: [
+          "até 300,00 m²",
+          "até 1.000,00 m²",
+          "até 2.000,00 m², entendida a área construída e pátios ocupando",
+          "até 5.000,00 m²",
+          "até 10.000,00 m²"
+        ],
+        answer: 2,
+        hint: "I-1 é até 300 m²; I-3 passa do limite de I-2.",
+        exp: "LC 11/2002, art. 10, I, Grupo I (LC 181/2026): I-1 até 300,00 m²; I-2 até 2.000,00 m²; I-3 acima de 2.000,00 m². Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      }
+    ]
+  },
+  {
+    id: "itapema-zoneamento-ocupacao",
+    name: "Zoneamento: parâmetros de ocupação",
+    topic: "LC 11/2002, arts. 15-A, 15-B, 16, 19, 19-A, 23, 24 e 25-A",
+    resumo: "O coeficiente de aproveitamento é obtido multiplicando a área do terreno pelo coeficiente da zona; nas torres computa-se a área privativa (art. 15-A). O art. 15-B (LC 147/2025) fixa passeio e recuo frontal: 3 m e 6 m nas avenidas principais, 1,5 m e 4 m nas ruas. O recuo da torre é de 2,5 m até o 11º pavimento, com acréscimo de 30 cm por pavimento até 6,7 m laterais e 5,5 m de fundos (art. 19-A). Na ZR4 o gabarito é de três pavimentos (art. 16) e o muro tem no máximo 2,50 m (art. 23).",
+    questions: [
       {
         id: "itapema-zoneamento-uso-7",
         q: "O Coeficiente de Aproveitamento (CA), segundo o art. 15-A, I, da LC 11/2002, determina:",
         options: [
           "a altura máxima da edificação em metros",
-          "a área em m2 que pode ser construída no terreno, obtida multiplicando-se a área do terreno pelo coeficiente definido para cada zona",
+          "a área em m2 que pode ser construída no terreno, obtida multiplicando-se a área total in loco do terreno pelo coeficiente definido para cada zona",
           "a distância mínima entre a fachada e o meio-fio",
           "a distância mínima entre torres",
           "a área mínima do lote para parcelamento"
         ],
         answer: 1,
         hint: "Área do terreno vezes o coeficiente.",
-        exp: "LC 11/2002, art. 15-A, I (LC 143/2024): CA determina a área construível, obtida pela multiplicação da área do terreno pelo coeficiente da zona, conforme a tabela. O inciso III define o alinhamento frontal e o VI, o afastamento entre blocos.",
+        exp: "LC 11/2002, art. 15-A, I: o CA determina a área construível, obtida pela multiplicação da área do terreno pelo coeficiente da zona (tabela II). A redação dada pela LC 147/2025 passou a falar em área total in loco. O inciso III define o alinhamento frontal e o VI, o afastamento entre blocos.",
         src: "autoral"
       },
       {
@@ -1544,7 +2244,7 @@ RPG.add("itapema", [
         ],
         answer: 1,
         hint: "Só o privativo da torre conta.",
-        exp: "LC 11/2002, art. 15-A, § 1º (área privativa dos pavimentos da torre) e § 2º (não são computados embasamento, lazer, lixeiras, centrais de gás, áreas técnicas, reservatórios, dutos e áreas comuns). Unifamiliares e geminadas computam áreas cobertas, inclusive sacadas, varandas e garagens (§ 4º).",
+        exp: "LC 11/2002, art. 15-A, § 1º (área privativa dos pavimentos da torre) e § 2º (não são computados embasamento, lazer, lixeiras, centrais de gás, áreas técnicas, reservatórios, dutos e áreas comuns). Unifamiliares e geminadas computam áreas cobertas, inclusive sacadas, varandas e garagens (§ 4º). Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
       {
@@ -1559,22 +2259,270 @@ RPG.add("itapema", [
         ],
         answer: 3,
         hint: "O subsolo conta como pavimento.",
-        exp: "LC 11/2002, art. 16: gabarito máximo de três pavimentos na ZR4; o subsolo é contabilizado como pavimento (§ 4º) e nenhuma edificação pode ter mais de três pavimentos no total edificado (§ 3º).",
+        exp: "LC 11/2002, art. 16: gabarito máximo de três pavimentos na ZR4; o subsolo é contabilizado como pavimento (§ 4º) e nenhuma edificação pode ter mais de três pavimentos no total edificado (§ 3º). Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       },
       {
         id: "itapema-zoneamento-uso-10",
         q: "Nenhum muro ou cerca, em quaisquer das zonas urbanas, poderá ultrapassar a altura, em relação ao piso do pavimento térreo, de (art. 23 da LC 11/2002):",
         options: [
-          "1,50 metro",
           "2,00 metros",
           "2,50 metros",
-          "4,00 metros",
-          "3 metros"
+          "3,00 metros",
+          "1,80 metro",
+          "3,50 metros"
+        ],
+        answer: 1,
+        hint: "A LC 143/2024 chegou a fixar 3 m, mas a redação atual é outra.",
+        exp: "LC 11/2002, art. 23, redação da LC 147/2025: altura máxima de 2,50 m em relação ao piso do pavimento térreo, verificada por medição no local, com ART ou RRT de medição por profissional competente. A redação da LC 143/2024 previa 3 metros e foi superada. O parágrafo único proíbe cercas de madeira e de arame farpado na ZR1 e ZR2.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-15",
+        q: "Pelo art. 15-B da LC 11/2002 (acrescido pela LC 147/2025), na Avenida Nereu Ramos, na Avenida Governador Celso Ramos e na Avenida João Francisco Pio exigem-se:",
+        options: [
+          "passeio mínimo de 3 metros e recuo frontal mínimo de 6 metros do alinhamento do meio-fio",
+          "passeio mínimo de 2 metros e recuo frontal mínimo de 5 metros do meio-fio",
+          "passeio mínimo de 1,5 metro e recuo frontal mínimo de 4 metros do meio-fio",
+          "passeio mínimo de 3 metros e recuo frontal mínimo de 4 metros do meio-fio",
+          "passeio mínimo de 2 metros e recuo frontal mínimo de 6 metros do meio-fio"
+        ],
+        answer: 0,
+        hint: "Avenidas principais e demais avenidas têm valores diferentes.",
+        exp: "LC 11/2002, art. 15-B, tabela: Avenidas Nereu Ramos, Governador Celso Ramos e João Francisco Pio: passeio de 3 m e recuo de 6 m do meio-fio; demais avenidas: 2 m e 5 m; marginais: 2 m, recuo definido pelo DNIT; ruas em geral: 1,5 m e 4 m; servidões: 1,5 m e 3 m. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-16",
+        q: "Segundo a tabela do art. 15-B da LC 11/2002 (LC 147/2025), nas ruas em geral o passeio mínimo e o recuo frontal mínimo são, respectivamente:",
+        options: [
+          "2 m de passeio e 5 m de recuo frontal",
+          "3 m de passeio e 6 m de recuo frontal",
+          "1,5 m de passeio e 4 m de recuo frontal, contados do alinhamento do meio-fio",
+          "1,5 m de passeio e 3 m de recuo frontal",
+          "2 m de passeio e 4 m de recuo frontal"
+        ],
+        answer: 2,
+        hint: "As servidões têm recuo menor que as ruas.",
+        exp: "LC 11/2002, art. 15-B: ruas em geral, passeio mínimo de 1,5 m e recuo frontal mínimo de 4 m do alinhamento do meio-fio; servidões em geral, 1,5 m e 3 m. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-17",
+        q: "O art. 19-A da LC 11/2002 fixa recuo lateral e de fundo da torre de 2,5 m até o 11º pavimento, acrescidos de 30 cm por pavimento a partir do 11º, limitados a:",
+        options: [
+          "5,5 m para os laterais e 6,7 m para os de fundos",
+          "4,0 m para os laterais e 3,0 m para os de fundos",
+          "8,0 m para ambos",
+          "10,0 m para laterais e 6,0 m para fundos",
+          "6,7 m para os recuos laterais e 5,5 m para os de fundos"
         ],
         answer: 4,
-        hint: "É o mesmo limite que o Código de Obras usa para muros que dispensam demolição com licença.",
-        exp: "LC 11/2002, art. 23 (redação da LC 143/2024): altura máxima de 3 metros, verificada pelo geoprocessamento do Município ou por medição local com ART/RRT.",
+        hint: "Os laterais travam em valor maior que os de fundos.",
+        exp: "LC 11/2002, art. 19-A e § 1º: recuo mínimo lateral e de fundo da torre de 2,5 m até o 11º pavimento; a partir daí, mais 30 cm por pavimento, até o limite de 6,7 m nos laterais e 5,5 m nos de fundos. O § 3º dispensa recuo de fundo em lote de meio de quadra com frente para duas vias paralelas. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-18",
+        q: "Segundo o art. 19 da LC 11/2002 (redação da LC 139/2024), fica liberado o uso de 100% da área do terreno para:",
+        options: [
+          "apenas edificações residenciais unifamiliares",
+          "vagas de garagem (inclusive náuticas), áreas de lazer, edificações não residenciais, apartamentos de zelador e áreas comuns, respeitado o recuo frontal do térreo",
+          "somente áreas comerciais, vedadas as vagas de garagem",
+          "qualquer uso, inclusive o recuo frontal do pavimento térreo",
+          "exclusivamente apartamentos de zelador e hotéis"
+        ],
+        answer: 1,
+        hint: "Pense em usos de apoio e garagens, sempre com o recuo frontal do térreo respeitado.",
+        exp: "LC 11/2002, art. 19, redação da LC 139/2024: uso de 100% da área do terreno para vagas de garagem (inclusive náuticas), lazer, edificações não residenciais, apartamentos de zelador e áreas comuns, observado o art. 337-A da LC 8/2002 e respeitado o recuo frontal do térreo. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-19",
+        q: "As vagas de garagem destinadas a veículos náuticos devem ter, no mínimo, segundo o art. 25-A da LC 11/2002 (LC 101/2021):",
+        options: [
+          "2,5 m de largura, 2,5 m de altura e 5 m de comprimento",
+          "1,5 m de largura, 1,5 m de altura e 1,5 m de comprimento",
+          "2 m de largura, 2 m de altura e 5 m de comprimento",
+          "3 m de largura, 2 m de altura e 6 m de comprimento",
+          "2 m de largura, 3 m de altura e 4 m de comprimento"
+        ],
+        answer: 2,
+        hint: "Os jet skis têm metragem menor, de 1,5 m em cada dimensão.",
+        exp: "LC 11/2002, art. 25-A: vagas náuticas com 2 m de largura, 2 m de altura e 5 m de comprimento; para jet skis, 1,5 m x 1,5 m x 1,5 m. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-20",
+        q: "Para edificações do tipo galpão de uso comercial, o art. 24, § 5º, da LC 11/2002 (acrescido pela LC 175/2026) exige:",
+        options: [
+          "uma vaga de estacionamento a cada 300,00 m² de área útil fechada",
+          "uma vaga a cada 50,00 m² de área útil fechada",
+          "uma vaga a cada 100,00 m² de área útil fechada",
+          "uma vaga por unidade, sem relação com a área",
+          "dispensa de vagas em qualquer caso"
+        ],
+        answer: 0,
+        hint: "O parâmetro é de 300 m².",
+        exp: "LC 11/2002, art. 24, § 5º (LC 175/2026): uma vaga de estacionamento a cada 300,00 m² de área útil fechada nos galpões de uso comercial. O § 6º permite manter os recuos se o mezanino for ocupado exclusivamente como única unidade residencial. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      }
+    ]
+  },
+  {
+    id: "itapema-zoneamento-gerais",
+    name: "Zoneamento: disposições e penalidades",
+    topic: "LC 11/2002, arts. 6, 11, 12, 13, 28, 32, 34, 36 e 37",
+    resumo: "Toda obra depende de prévia licença da Prefeitura (art. 6). Alvarás de funcionamento são concedidos a título precário e podem ser cassados sem indenização (art. 11). É vedado construir, regularizar, reformar ou ampliar para uso proibido na zona (art. 12). O ConCidade delibera sobre casos omissos, por resolução (art. 32). As infrações geram cassação do alvará, embargo, multa e demolição (art. 37).",
+    questions: [
+      {
+        id: "itapema-zoneamento-uso-21",
+        q: "Segundo o art. 6º da LC 11/2002, os loteamentos e arruamentos, as edificações, obras e serviços, públicos ou particulares, ficam sujeitos aos critérios da lei e dependem de:",
+        options: [
+          "mera comunicação ao órgão ambiental estadual",
+          "autorização do Conselho da Cidade em todos os casos",
+          "prévia licença da Prefeitura Municipal, sujeitos aos critérios e diretrizes da lei",
+          "registro no Corpo de Bombeiros",
+          "nenhuma licença, quando executados por entidades de direito público"
+        ],
+        answer: 2,
+        hint: "Até as entidades de direito público se submetem.",
+        exp: "LC 11/2002, art. 6º: loteamentos, arruamentos, edificações, obras e serviços, públicos ou particulares, de iniciativa de quaisquer empresas ou entidades, mesmo de direito público, sujeitam-se aos critérios da lei e dependem de prévia licença da Prefeitura. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-22",
+        q: "Quanto aos alvarás de funcionamento comercial, de prestação de serviços ou industrial, o art. 11 da LC 11/2002 dispõe que:",
+        options: [
+          "são concedidos sempre em caráter experimental ou, no máximo, a título precário, podendo ser cassados se a atividade demonstrar inconvenientes, sem indenização",
+          "são definitivos após um ano de funcionamento",
+          "geram direito a indenização se cassados",
+          "dependem sempre de decisão judicial para serem cassados",
+          "são vitalícios para atividades industriais"
+        ],
+        answer: 0,
+        hint: "Caráter precário.",
+        exp: "LC 11/2002, art. 11 e parágrafo único: alvarás concedidos sempre em caráter experimental ou, no máximo, a título precário; podem ser cassados a qualquer título se a atividade demonstrar inconvenientes, sem direito a indenização. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-23",
+        q: "Entre as vedações do parágrafo único do art. 12 da LC 11/2002 (inciso I, redação da LC 147/2025), está:",
+        options: [
+          "a construção de edificações unifamiliares em qualquer zona",
+          "a instalação de equipamentos comunitários em zonas residenciais",
+          "a realização de reformas de segurança e higiene",
+          "a implantação de usos permitidos na zona",
+          "a construção, regularização, reforma ou ampliação de edificações para atividades de uso proibido na zona"
+        ],
+        answer: 4,
+        hint: "A LC 147/2025 acrescentou a palavra regularização.",
+        exp: "LC 11/2002, art. 12, parágrafo único, I (LC 147/2025): ficam vedadas a construção, regularização, reforma ou ampliação de edificações para atividades consideradas de uso proibido na zona onde se pretenda implantá-las. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-24",
+        q: "O art. 12, parágrafo único, III, da LC 11/2002 (redação da LC 143/2024) veda:",
+        options: [
+          "o acesso de pedestres às lojas pelas avenidas",
+          "o acesso a estacionamentos de veículos aos estabelecimentos comerciais ou de serviços de grande porte pelas vias públicas classificadas como avenidas",
+          "a instalação de vagas em recuo lateral",
+          "o uso de vagas náuticas",
+          "o acesso a garagens de edificações unifamiliares"
+        ],
+        answer: 1,
+        hint: "Trata de estabelecimentos de grande porte e das avenidas.",
+        exp: "LC 11/2002, art. 12, parágrafo único, III (LC 143/2024): fica vedado o acesso a estacionamentos de veículos aos estabelecimentos comerciais ou de serviços de grande porte pelas vias classificadas como avenidas. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-25",
+        q: "A transferência ou modificação de alvará de estabelecimento já em funcionamento poderá ser autorizada, ouvido o ConCidade (art. 13 da LC 11/2002), desde que:",
+        options: [
+          "o novo ramo seja sempre mais lucrativo",
+          "o proprietário do imóvel seja o mesmo há mais de 10 anos",
+          "haja aumento da área construída do estabelecimento",
+          "haja apenas modificação da razão social, o novo ramo não contrarie a lei e não ofenda direitos de vizinhança nem o interesse da coletividade",
+          "o estabelecimento esteja inscrito em zona industrial"
+        ],
+        answer: 3,
+        hint: "São três condições cumulativas, ligadas a razão social, ramo e vizinhança.",
+        exp: "LC 11/2002, art. 13, I a III (caput na redação da LC 79/2019, que trocou o antigo conselho de planejamento pelo ConCidade): apenas modificação da razão social; novo ramo não contrário à lei e regulamentos; ausência de ofensa aos direitos de vizinhança e ao interesse da coletividade. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-26",
+        q: "Quanto às edificações existentes na data da lei, o art. 28 da LC 11/2002 estabelece que será:",
+        options: [
+          "mantido o uso das atuais edificações, desde que licenciadas, vedando-se as ampliações que contrariem a lei e seus regulamentos",
+          "demolidas todas as edificações em desconformidade",
+          "regularizadas automaticamente, com ampliação livre",
+          "interditadas até a revisão do zoneamento",
+          "isentas de qualquer norma da lei"
+        ],
+        answer: 0,
+        hint: "Mantém-se o uso, mas não a ampliação irregular.",
+        exp: "LC 11/2002, art. 28: mantém-se o uso das atuais edificações licenciadas, vedadas ampliações contrárias à lei; o § 2º permite à Prefeitura determinar medidas corretivas para edificações e usos em desconformidade e inconvenientes. O § 3º foi revogado pela LC 143/2024. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-27",
+        q: "Segundo o art. 32 da LC 11/2002 (redação da LC 147/2025), compete ao Conselho da Cidade (ConCidade):",
+        options: [
+          "aprovar sozinho os projetos de grande porte",
+          "aplicar multas por infrações à lei",
+          "analisar e deliberar os casos omissos da lei, definindo por resolução",
+          "revogar dispositivos do Plano Diretor",
+          "emitir alvarás de funcionamento"
+        ],
+        answer: 2,
+        hint: "Casos omissos.",
+        exp: "LC 11/2002, art. 32, redação da LC 147/2025: compete ao ConCidade analisar e deliberar os casos omissos da lei, definindo por resolução. A redação anterior, com vários incisos para o antigo CMPU, foi superada; o art. 31 (LC 79/2019) cria o ConCidade. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-28",
+        q: "Na desapropriação, direta ou indireta, de imóveis declarados de utilidade pelo Município, o art. 34, parágrafo único, da LC 11/2002 (LC 143/2024) permite autorizar:",
+        options: [
+          "a transferência do potencial para qualquer bairro, sem limite",
+          "a isenção do imóvel remanescente de qualquer índice",
+          "a anulação da desapropriação",
+          "o pagamento obrigatório em títulos da dívida pública",
+          "a transferência do potencial construtivo para imóvel do mesmo Bairro e Zoneamento, se a área desapropriada for maior que 30% da área remanescente"
+        ],
+        answer: 4,
+        hint: "Condição ligada ao percentual de 30%.",
+        exp: "LC 11/2002, art. 34, caput e parágrafo único (LC 143/2024): pode ser acrescido ao terreno atingido o potencial construtivo da área desapropriada; se esta corresponder a mais de 30% da área remanescente, o Município pode autorizar a transferência do potencial para imóvel do mesmo Bairro e Zoneamento. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-29",
+        q: "As construções destinadas a hotel, pousada, pensão, albergue e similares, de moradia provisória, segundo o art. 36 da LC 11/2002:",
+        options: [
+          "só podem ser instaladas na ZR1",
+          "poderão ser instaladas em qualquer zona ou setor de uso, exceto em ZPP, respeitados os parâmetros construtivos vigentes",
+          "são proibidas em zonas residenciais",
+          "dependem de lei específica em cada caso",
+          "só podem ser instaladas na ZPD"
+        ],
+        answer: 1,
+        hint: "Há uma única exceção de zona.",
+        exp: "LC 11/2002, art. 36: hotel, pousada, pensão, albergue e similares, de moradia provisória, podem ser instalados em qualquer zona ou setor de uso, exceto em ZPP, respeitados os parâmetros construtivos do imóvel e do uso. Texto consolidado da LC 11/2002 até 27/08/2026.",
+        src: "autoral"
+      },
+      {
+        id: "itapema-zoneamento-uso-30",
+        q: "As infrações à LC 11/2002 darão ensejo, segundo o art. 37, a:",
+        options: [
+          "cassação do alvará de construção e/ou de uso, embargo administrativo, multas e demolição de obras, fixados em regulamento próprio",
+          "apenas advertência verbal",
+          "somente multa, sem embargo ou demolição",
+          "prisão administrativa do responsável",
+          "apenas a cassação do registro profissional"
+        ],
+        answer: 0,
+        hint: "Quatro consequências, previstas em regulamento próprio.",
+        exp: "LC 11/2002, art. 37: as infrações geram cassação do alvará de construção e/ou de uso, embargo administrativo, multas e demolição de obras, a serem fixadas em regulamento próprio. Texto consolidado da LC 11/2002 até 27/08/2026.",
         src: "autoral"
       }
     ]

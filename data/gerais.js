@@ -407,6 +407,480 @@ RPG.add("gerais", [
     ]
   },
   {
+    "id": "gerais-lom-municipio-legislativo",
+    "name": "LOM: Município e Câmara",
+    "topic": "Lei Orgânica de Itapema, arts. 1 a 35",
+    "resumo": "Poderes do Município: Legislativo e Executivo (art. 2). Símbolos: Bandeira, Brasão e Hino (art. 4). Alteração territorial exige plebiscito (art. 5, §3). A Câmara tem 13 vereadores, com mandato de 4 anos (art. 10). Sessão legislativa: 1º/2 a 15/7 e 31/7 a 22/12 (art. 19). Mesa: mandato de 2 anos (art. 20). CPI: requerimento de 2/3 (art. 21, §2). Emenda à LOM: 2/3 em dois turnos (art. 25). Veto: 15 dias úteis (art. 30).",
+    "questions": [
+      {
+        "id": "gerais-lom-municipio-legislativo-1",
+        "q": "Segundo o art. 2º da Lei Orgânica de Itapema, são poderes do Município, independentes e harmoniosos entre si:",
+        "options": [
+          "o Legislativo e o Executivo",
+          "o Legislativo, o Executivo e o Judiciário",
+          "o Executivo e o Tribunal de Contas",
+          "o Legislativo e o Ministério Público",
+          "o Executivo, o Legislativo e a Procuradoria Geral"
+        ],
+        "answer": 0,
+        "hint": "O Judiciário não é poder municipal.",
+        "exp": "Art. 2º da Lei Orgânica de Itapema: poderes do Município são o Legislativo e o Executivo.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-2",
+        "q": "São símbolos do Município de Itapema, nos termos do art. 4º da Lei Orgânica:",
+        "options": [
+          "apenas a Bandeira e o Hino",
+          "o Brasão, o Selo e a Bandeira",
+          "a Bandeira, o Brasão e o Hino Municipal",
+          "a Bandeira, o Brasão e o Lema",
+          "a Bandeira, o Hino e a Flor oficial"
+        ],
+        "answer": 2,
+        "hint": "São três, os mesmos de muitos municípios.",
+        "exp": "Art. 4º: Bandeira, Brasão e Hino Municipal.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-3",
+        "q": "Segundo o art. 5º, §3º, da Lei Orgânica de Itapema, qualquer alteração territorial do Município depende de:",
+        "options": [
+          "decreto do Prefeito",
+          "referendo posterior da Câmara",
+          "autorização do Tribunal de Contas",
+          "lei ordinária municipal, sem consulta",
+          "consulta prévia às populações diretamente interessadas, mediante plebiscito"
+        ],
+        "answer": 4,
+        "hint": "A população diretamente interessada precisa ser ouvida.",
+        "exp": "Art. 5º, §3º: alteração territorial, na forma de lei complementar, com consulta prévia às populações diretamente interessadas, mediante plebiscito.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-4",
+        "q": "Ao proprietário de solo urbano não edificado, subutilizado ou não utilizado que não promova seu adequado aproveitamento, a Lei Orgânica de Itapema (art. 8º, XIII) prevê, sucessivamente:",
+        "options": [
+          "desapropriação, IPTU progressivo e parcelamento compulsório, nessa ordem",
+          "parcelamento ou edificação compulsória, IPTU progressivo no tempo e desapropriação com pagamento em títulos da dívida pública municipal",
+          "multa diária e demolição do imóvel",
+          "IPTU progressivo e, em seguida, venda em hasta pública",
+          "apenas notificação e embargo"
+        ],
+        "answer": 1,
+        "hint": "A primeira medida é obrigar a usar o terreno.",
+        "exp": "Art. 8º, XIII, conforme o plano diretor; o resgate dos títulos ocorre em até dez anos, em parcelas anuais e sucessivas. Mesma lógica do art. 63, §4º.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-5",
+        "q": "Nos termos do art. 10 da Lei Orgânica de Itapema, a Câmara Municipal tem mandato de quatro anos e é composta, desde a Emenda nº 05/2011, por quantos vereadores?",
+        "options": [
+          "9",
+          "11",
+          "15",
+          "13",
+          "17"
+        ],
+        "answer": 3,
+        "hint": "Número ímpar entre 9 e 15.",
+        "exp": "Art. 10, §1º (mandato de quatro anos) e §4º (13 cadeiras, redação da Emenda à Lei Orgânica nº 05/2011).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-6",
+        "q": "Segundo o art. 19 da Lei Orgânica de Itapema (redação da Emenda nº 19/2026), a sessão legislativa anual da Câmara ocorre:",
+        "options": [
+          "de 1º de fevereiro a 22 de dezembro, sem interrupção",
+          "de 1º de fevereiro a 15 de julho e de 31 de julho a 22 de dezembro",
+          "de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro",
+          "de 1º de janeiro a 31 de dezembro",
+          "de 15 de fevereiro a 15 de dezembro"
+        ],
+        "answer": 1,
+        "hint": "Há um recesso curto no meio do ano.",
+        "exp": "Art. 19, caput, na redação da Emenda 19/2026. A Câmara reúne-se em sessão de instalação em 1º de janeiro após as eleições (§3º).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-7",
+        "q": "A Mesa da Câmara é composta por Presidente, Vice-Presidente, 1º e 2º Secretário, eleitos, conforme o art. 20 da Lei Orgânica de Itapema, para mandato de:",
+        "options": [
+          "quatro anos, com recondução ilimitada",
+          "um ano, com recondução automática",
+          "dois anos, com recondução livre",
+          "dois anos, vedada a recondução para o mesmo cargo na mesma legislatura",
+          "quatro anos, vedada a recondução"
+        ],
+        "answer": 3,
+        "hint": "Metade da legislatura, sem repetir o cargo.",
+        "exp": "Art. 20, caput (redação da Emenda nº 11/2016).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-8",
+        "q": "Segundo o art. 21, §2º, da Lei Orgânica de Itapema, as comissões parlamentares de inquérito são criadas mediante requerimento de:",
+        "options": [
+          "dois terços dos Vereadores que compõem a Câmara",
+          "um terço dos Vereadores",
+          "maioria simples dos presentes",
+          "indicação do Prefeito",
+          "cinco por cento do eleitorado"
+        ],
+        "answer": 0,
+        "hint": "O quórum é elevado: mais que a maioria.",
+        "exp": "Art. 21, §2º: CPIs têm poderes de investigação próprios das autoridades judiciais, para apurar fato determinado e prazo certo.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-9",
+        "q": "Pelo art. 25, §1º, da Lei Orgânica de Itapema, a proposta de emenda à Lei Orgânica é votada em dois turnos, com interstício mínimo de dez dias, e considerada aprovada se obtiver, em cada turno:",
+        "options": [
+          "maioria simples dos presentes",
+          "três quintos dos membros da Câmara",
+          "dois terços dos votos dos membros da Câmara",
+          "maioria absoluta dos membros da Câmara",
+          "unanimidade dos presentes"
+        ],
+        "answer": 2,
+        "hint": "Mesmo quórum exigido pela Constituição para aprovar a lei orgânica.",
+        "exp": "Art. 25, §1º; a emenda é promulgada pela Mesa da Câmara (§2º).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-municipio-legislativo-10",
+        "q": "Pelo art. 30 da Lei Orgânica de Itapema, o Prefeito que considerar o projeto inconstitucional ou contrário ao interesse público pode vetá-lo em quinze dias úteis, e o veto só pode ser rejeitado pelo voto de:",
+        "options": [
+          "maioria simples dos presentes",
+          "dois terços dos Vereadores",
+          "três quintos dos Vereadores",
+          "um terço dos Vereadores",
+          "maioria absoluta dos Vereadores"
+        ],
+        "answer": 4,
+        "hint": "O prazo do veto é em dias úteis.",
+        "exp": "Art. 30, §1º (15 dias úteis), §3º (silêncio é sanção) e §4º (apreciação em 30 dias, rejeição por maioria absoluta).",
+        "src": "autoral"
+      }
+    ]
+  },
+  {
+    "id": "gerais-lom-executivo-servidores",
+    "name": "LOM: Executivo e servidores",
+    "topic": "Lei Orgânica de Itapema, arts. 36 a 46 e 96 a 104",
+    "resumo": "Executivo: Prefeito auxiliado por Secretários (art. 36). Posse em 1º de janeiro; cargo vago se não assumir em 10 dias (art. 38). Ausência acima de 15 dias exige licença da Câmara (art. 41). Programa de Metas em até 90 dias após a posse (art. 42-A). Prefeito é julgado pelo Tribunal de Justiça (art. 43). Concurso vale 2 anos, prorrogável uma vez (art. 96, III). Regime dos servidores: celetista (art. 98). Informações em 15 dias (art. 104).",
+    "questions": [
+      {
+        "id": "gerais-lom-executivo-servidores-1",
+        "q": "Nos termos do art. 36 da Lei Orgânica de Itapema, o Poder Executivo é exercido pelo:",
+        "options": [
+          "Prefeito e pelo Vice-Prefeito em conjunto, sem Secretários",
+          "Prefeito, auxiliado pelos Vereadores",
+          "Prefeito Municipal, auxiliado pelos Secretários Municipais",
+          "Presidente da Câmara Municipal",
+          "Procurador Geral do Município"
+        ],
+        "answer": 2,
+        "hint": "Os auxiliares diretos do Prefeito são os Secretários.",
+        "exp": "Art. 36 da Lei Orgânica de Itapema.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-2",
+        "q": "O Prefeito e o Vice-Prefeito tomam posse em sessão da Câmara no dia 1º de janeiro seguinte à eleição. Se, decorridos dez dias da data fixada, algum deles não tiver assumido o cargo, salvo força maior aceita pela Câmara, o cargo será:",
+        "options": [
+          "mantido em aberto por mais trinta dias",
+          "transferido ao Presidente da Câmara por decreto",
+          "confirmado por ato da Mesa",
+          "declarado em licença remunerada",
+          "declarado vago"
+        ],
+        "answer": 4,
+        "hint": "Passados dez dias sem assumir, perde-se o cargo.",
+        "exp": "Art. 38 e parágrafo único.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-3",
+        "q": "Em caso de vacância dos cargos de Prefeito e Vice-Prefeito nos últimos dois anos do mandato, a Lei Orgânica de Itapema (art. 40, §1º) determina que a eleição para ambos os cargos seja feita:",
+        "options": [
+          "em noventa dias, por voto direto",
+          "em trinta dias, pela Câmara Municipal, por maioria absoluta",
+          "pelo Presidente da Câmara, sem eleição",
+          "pelo Tribunal de Justiça",
+          "em sessenta dias, por voto popular"
+        ],
+        "answer": 1,
+        "hint": "Nos dois últimos anos a eleição é indireta.",
+        "exp": "Art. 40, §1º. Nos demais casos, a eleição ocorre noventa dias depois de aberta a última vaga (caput), e os eleitos completam o período dos antecessores (§2º).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-4",
+        "q": "Sem licença da Câmara Municipal, o Prefeito e o Vice-Prefeito não podem ausentar-se do Município por período superior a:",
+        "options": [
+          "trinta dias, sob pena de multa",
+          "dez dias, sob pena de advertência",
+          "sete dias, sem sanção",
+          "quinze dias, sob pena de perderem os cargos",
+          "sessenta dias, sob pena de perda dos subsídios"
+        ],
+        "answer": 3,
+        "hint": "Prazo curto, de duas semanas.",
+        "exp": "Art. 41 da Lei Orgânica de Itapema; ver também o art. 13, IV.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-5",
+        "q": "Segundo o art. 42-A da Lei Orgânica de Itapema, o Prefeito, eleito ou reeleito, apresentará o Programa de Metas de sua gestão até:",
+        "options": [
+          "noventa dias após sua posse",
+          "trinta dias após sua posse",
+          "cento e oitenta dias após sua posse",
+          "um ano após sua posse",
+          "a abertura da sessão legislativa seguinte"
+        ],
+        "answer": 0,
+        "hint": "O programa traz prioridades, indicadores e metas.",
+        "exp": "Art. 42-A: Programa de Metas em até 90 dias da posse; divulgação semestral dos indicadores (§3º) e relatório anual da execução (§6º).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-6",
+        "q": "Os crimes que o Prefeito de Itapema praticar no exercício do mandato ou em decorrência dele, comuns ou de responsabilidade, são julgados, conforme o art. 43 da Lei Orgânica, perante:",
+        "options": [
+          "a Câmara Municipal",
+          "o Tribunal de Contas",
+          "o juiz da comarca",
+          "o Tribunal de Justiça do Estado",
+          "o Supremo Tribunal Federal"
+        ],
+        "answer": 3,
+        "hint": "É o tribunal do estado.",
+        "exp": "Art. 43; com o recebimento da denúncia, o Prefeito fica suspenso de suas funções por até 120 dias (§4º).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-7",
+        "q": "O prazo de validade do concurso público, segundo o art. 96, III, da Lei Orgânica de Itapema, é de:",
+        "options": [
+          "dois anos, prorrogável uma vez por igual período",
+          "um ano, prorrogável por mais dois",
+          "dois anos, sem prorrogação",
+          "quatro anos, prorrogável uma vez",
+          "três anos, prorrogável indefinidamente"
+        ],
+        "answer": 0,
+        "hint": "Dois anos e uma única prorrogação.",
+        "exp": "Art. 96, III. A investidura depende de aprovação prévia em concurso público (inciso II).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-8",
+        "q": "Entre as exceções à vedação de acumulação remunerada de cargos públicos, o art. 96, XIV, da Lei Orgânica de Itapema inclui a de:",
+        "options": [
+          "dois cargos de arquiteto",
+          "um cargo de professor com outro de chefia",
+          "dois cargos privativos de médico",
+          "dois cargos de fiscal",
+          "um cargo efetivo com outro em comissão"
+        ],
+        "answer": 2,
+        "hint": "O texto local lista professores, técnico ou científico e médicos.",
+        "exp": "Art. 96, XIV, alíneas a, b e c (dois cargos de professor; professor com técnico ou científico; dois privativos de médico), sempre com compatibilidade de horários. A Constituição Federal fala em profissionais de saúde.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-9",
+        "q": "O regime jurídico dos servidores da administração direta, das autarquias e das fundações públicas de Itapema é, conforme o art. 98 da Lei Orgânica:",
+        "options": [
+          "estatutário, nos termos da Lei nº 402/89",
+          "misto, estatutário e celetista, à escolha do servidor",
+          "temporário, por contratos anuais",
+          "exclusivamente comissionado",
+          "celetista, nos termos da Lei nº 402/89, vedada qualquer outra vinculação de trabalho"
+        ],
+        "answer": 4,
+        "hint": "Casa com o regime indicado no edital do concurso.",
+        "exp": "Art. 98, caput: regime celetista (CLT), conforme a Lei 402/89.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-executivo-servidores-10",
+        "q": "Segundo o art. 104 da Lei Orgânica de Itapema, os órgãos municipais devem prestar informações de interesse particular, coletivo ou geral no prazo de:",
+        "options": [
+          "cinco dias, sem prorrogação",
+          "quinze dias, sob pena de responsabilidade, ressalvado o sigilo imprescindível à segurança",
+          "vinte dias, prorrogáveis por dez",
+          "trinta dias corridos",
+          "sessenta dias"
+        ],
+        "answer": 1,
+        "hint": "A LAI federal tem prazo diferente (20 mais 10 dias).",
+        "exp": "Art. 104 da Lei Orgânica de Itapema. O direito de petição e as certidões independem do pagamento de taxas (parágrafo único).",
+        "src": "autoral"
+      }
+    ]
+  },
+  {
+    "id": "gerais-lom-financas-controle-cidade",
+    "name": "LOM: finanças, controle e cidade",
+    "topic": "Lei Orgânica de Itapema, arts. 26, 33 a 35, 56 a 63, 83 e 88",
+    "resumo": "Prazos do Prefeito: PPA até 31/7, LDO até 31/8, LOA até 31/10 (art. 56, §8º). Relatório resumido da execução orçamentária até 30 dias após cada bimestre (art. 56, §3º). Contas do Prefeito ficam 60 dias à disposição do contribuinte (art. 33, §3º); parecer prévio do Tribunal de Contas só cai por 2/3 (§6º). Iniciativa popular: 5% do eleitorado. Plano Diretor: instrumento básico da política urbana (art. 63). Manguezais, praias, costões e matas ficam sob proteção municipal (art. 88, §2º). Duodécimo da Câmara: até o dia 25 (art. 59).",
+    "questions": [
+      {
+        "id": "gerais-lom-financas-controle-cidade-1",
+        "q": "Pelo art. 56, §8º, II, da Lei Orgânica de Itapema, o Prefeito envia à Câmara o projeto do PPA até 31 de julho e o da LDO até 31 de agosto. A proposta do orçamento anual (LOA) deve ser enviada até:",
+        "options": [
+          "30 de setembro",
+          "15 de novembro",
+          "31 de dezembro",
+          "30 de novembro",
+          "31 de outubro"
+        ],
+        "answer": 4,
+        "hint": "É o último prazo da sequência, no outono.",
+        "exp": "Art. 56, §8º, II (redação da Emenda nº 1/2005).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-2",
+        "q": "Segundo o art. 56, §3º, da Lei Orgânica de Itapema, o Poder Executivo publicará o relatório resumido da execução orçamentária até:",
+        "options": [
+          "trinta dias após o encerramento de cada trimestre",
+          "trinta dias após o encerramento de cada bimestre",
+          "sessenta dias após o encerramento de cada semestre",
+          "quinze dias após o encerramento de cada mês",
+          "31 de março de cada ano"
+        ],
+        "answer": 1,
+        "hint": "Periodicidade de dois em dois meses.",
+        "exp": "Art. 56, §3º (e art. 42, XXXVII).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-3",
+        "q": "Apresentadas as contas do Prefeito, o Presidente da Câmara as porá à disposição de qualquer contribuinte, para exame e apreciação, pelo prazo de:",
+        "options": [
+          "quinze dias",
+          "trinta dias",
+          "noventa dias",
+          "sessenta dias",
+          "cento e oitenta dias"
+        ],
+        "answer": 3,
+        "hint": "Controle social: o contribuinte pode questionar a legitimidade das contas.",
+        "exp": "Art. 33, §3º, da Lei Orgânica de Itapema. As contas devem ser apresentadas até 31 de março (§1º).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-4",
+        "q": "O parecer prévio do Tribunal de Contas sobre as contas do Prefeito, segundo o art. 33, §6º, da Lei Orgânica de Itapema, só deixa de prevalecer por decisão de:",
+        "options": [
+          "dois terços dos membros da Câmara Municipal",
+          "maioria simples dos Vereadores presentes",
+          "maioria absoluta dos Vereadores",
+          "três quintos dos Vereadores",
+          "um terço dos Vereadores"
+        ],
+        "answer": 0,
+        "hint": "Mesmo quórum exigido no art. 31, §2º, da Constituição Federal.",
+        "exp": "Art. 33, §6º.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-5",
+        "q": "Pelo art. 35, §2º, da Lei Orgânica de Itapema, é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante a Comissão Permanente de Finanças da Câmara:",
+        "options": [
+          "apenas o Ministério Público",
+          "somente os Vereadores",
+          "qualquer cidadão, partido político, associação ou sindicato",
+          "somente os servidores públicos municipais",
+          "apenas eleitores com mais de sessenta anos"
+        ],
+        "answer": 2,
+        "hint": "É um instrumento de controle social aberto a todos.",
+        "exp": "Art. 35, §2º.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-6",
+        "q": "Segundo o art. 26, §2º, da Lei Orgânica de Itapema, a iniciativa popular de projeto de lei exige subscrição de, no mínimo:",
+        "options": [
+          "cinco por cento do eleitorado, distribuído por pelo menos dois bairros, com não menos de um por cento dos eleitores de cada um",
+          "um por cento do eleitorado de todos os bairros",
+          "dez por cento do eleitorado de um só bairro",
+          "cinco por cento dos moradores de um único bairro",
+          "dois por cento do eleitorado, sem distribuição por bairros"
+        ],
+        "answer": 0,
+        "hint": "Além do percentual total, há exigência de distribuição por bairros.",
+        "exp": "Art. 26, §2º; compare com o art. 29, XIII, da Constituição Federal (5% do eleitorado).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-7",
+        "q": "Segundo o art. 63, §2º, da Lei Orgânica de Itapema, a propriedade urbana cumpre a sua função social quando:",
+        "options": [
+          "é mantida desocupada para valorização futura",
+          "está registrada em nome de pessoa jurídica",
+          "atende às exigências fundamentais de ordenação urbana expressas no Plano Diretor",
+          "possui área superior a mil metros quadrados",
+          "paga o IPTU, qualquer que seja o uso"
+        ],
+        "answer": 2,
+        "hint": "A referência é o Plano Diretor.",
+        "exp": "Art. 63, §2º. O Plano Diretor, aprovado pela Câmara, é o instrumento básico da política de desenvolvimento e expansão urbana (§1º).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-8",
+        "q": "Ficam sob a proteção do Município de Itapema, nos termos do art. 88, §2º, da Lei Orgânica:",
+        "options": [
+          "apenas as praias e os rios",
+          "somente as unidades de conservação federais",
+          "as rodovias estaduais e as praias",
+          "a plataforma continental e as ilhas oceânicas",
+          "os manguezais, os terrenos de marinha, as praias, os costões e as matas do território municipal"
+        ],
+        "answer": 4,
+        "hint": "Lista inclui um elemento típico do litoral rochoso.",
+        "exp": "Art. 88, §2º: a utilização deve assegurar a preservação do meio ambiente. O caput repete o direito ao meio ambiente equilibrado (CF, art. 225).",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-9",
+        "q": "Quanto aos bens tombados pela União ou pelo Estado, o parágrafo único do art. 83 da Lei Orgânica de Itapema dispõe que merecerão idêntico tratamento ao dos bens tombados pelo Município:",
+        "options": [
+          "mediante decreto do Prefeito",
+          "mediante convênio",
+          "por simples comunicação",
+          "após aprovação em plebiscito",
+          "apenas se localizados no centro histórico"
+        ],
+        "answer": 1,
+        "hint": "Instrumento de cooperação entre entes.",
+        "exp": "Art. 83 e parágrafo único: conjuntos e sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico tombados pelo Município ficam sob sua proteção.",
+        "src": "autoral"
+      },
+      {
+        "id": "gerais-lom-financas-controle-cidade-10",
+        "q": "Os recursos correspondentes às dotações orçamentárias destinadas à Câmara Municipal (duodécimo) serão entregues, segundo o art. 59 da Lei Orgânica de Itapema, até o dia:",
+        "options": [
+          "cinco de cada mês",
+          "dez de cada mês",
+          "quinze de cada mês",
+          "vinte e cinco de cada mês",
+          "último dia útil de cada mês"
+        ],
+        "answer": 3,
+        "hint": "Atenção ao dia: a Constituição Federal usa outra data para o repasse.",
+        "exp": "Art. 59 (e art. 42, XXII).",
+        "src": "autoral"
+      }
+    ]
+  },
+  {
     "id": "gerais-federacao-poderes",
     "name": "Federação, poderes e Municípios",
     "topic": "CF/1988, arts. 1 a 3, 18, 29 a 31",
@@ -416,13 +890,13 @@ RPG.add("gerais", [
         "id": "gerais-federacao-poderes-1",
         "q": "Segundo o art. 18 da Constituição Federal, a organização político-administrativa da República Federativa do Brasil compreende:",
         "options": [
-          "a União, os Estados, o Distrito Federal e os Municípios, todos autônomos",
           "a União e os Estados, sendo os Municípios subordinados a estes",
+          "a União, os Estados, o Distrito Federal e os Municípios, todos autônomos",
           "apenas a União e os Estados",
           "a União, os Estados e as regiões metropolitanas",
           "a União e os Municípios, com os Estados como delegados"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "O Município é ente federativo.",
         "exp": "Art. 18: todos os quatro entes são autônomos nos termos da Constituição.",
         "src": "autoral"
@@ -433,11 +907,11 @@ RPG.add("gerais", [
         "options": [
           "a soberania",
           "a cidadania",
-          "a erradicação da pobreza e da marginalização",
           "a dignidade da pessoa humana",
+          "a erradicação da pobreza e da marginalização",
           "o pluralismo político"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "Um dos itens é objetivo (art. 3º), não fundamento.",
         "exp": "Os fundamentos (art. 1º) são soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. Erradicar a pobreza é objetivo (art. 3º, III).",
         "src": "autoral"
@@ -446,13 +920,13 @@ RPG.add("gerais", [
         "id": "gerais-federacao-poderes-3",
         "q": "São Poderes da União, independentes e harmônicos entre si, conforme o art. 2º da Constituição:",
         "options": [
+          "o Legislativo, o Executivo e o Judiciário",
           "o Legislativo, o Executivo e o Ministério Público",
           "o Executivo, o Judiciário e o Tribunal de Contas",
           "o Legislativo, o Judiciário e as Forças Armadas",
-          "o Executivo, o Legislativo e a Defensoria Pública",
-          "o Legislativo, o Executivo e o Judiciário"
+          "o Executivo, o Legislativo e a Defensoria Pública"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "É a clássica tripartição de Montesquieu.",
         "exp": "Art. 2º: são Poderes da União o Legislativo, o Executivo e o Judiciário.",
         "src": "autoral"
@@ -462,12 +936,12 @@ RPG.add("gerais", [
         "q": "De acordo com o art. 29 da Constituição, o Município reger-se-á por lei orgânica, que deve ser:",
         "options": [
           "votada em turno único e aprovada por maioria simples",
-          "votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal",
           "votada em três turnos e aprovada por três quintos",
+          "votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal",
           "sancionada pelo Governador do Estado",
           "aprovada por plebiscito"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "Lembre dos números: dois, dez e dois terços.",
         "exp": "Art. 29, caput: dois turnos, interstício mínimo de 10 dias, aprovação por 2/3 dos membros da Câmara.",
         "src": "autoral"
@@ -479,10 +953,10 @@ RPG.add("gerais", [
           "cinco anos, com eleição em novembro",
           "quatro anos, escolhido pela Câmara de Vereadores",
           "seis anos, permitida a reeleição ilimitada",
-          "quatro anos, com eleição no primeiro domingo de outubro do ano anterior ao término do mandato",
-          "dois anos, renovável"
+          "dois anos, renovável",
+          "quatro anos, com eleição no primeiro domingo de outubro do ano anterior ao término do mandato"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "A eleição é direta e simultânea em todo o país.",
         "exp": "Art. 29, I: eleição direta e simultânea, no primeiro domingo de outubro do ano anterior ao término do mandato de quatro anos.",
         "src": "autoral"
@@ -492,12 +966,12 @@ RPG.add("gerais", [
         "q": "Compete aos Municípios, nos termos do art. 30 da Constituição:",
         "options": [
           "legislar sobre direito civil e penal",
-          "legislar sobre assuntos de interesse local",
           "declarar guerra e celebrar a paz",
+          "legislar sobre assuntos de interesse local",
           "emitir moeda",
           "legislar sobre diretrizes e bases da educação nacional"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "Direito civil e penal são competência privativa da União.",
         "exp": "Art. 30, I: legislar sobre assuntos de interesse local; II: suplementar a legislação federal e a estadual no que couber.",
         "src": "autoral"
@@ -509,10 +983,10 @@ RPG.add("gerais", [
           "serviço postal",
           "controle do espaço aéreo",
           "serviço de polícia federal",
-          "transporte coletivo, que tem caráter essencial",
-          "serviço de telecomunicações interestaduais"
+          "serviço de telecomunicações interestaduais",
+          "transporte coletivo, que tem caráter essencial"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "É o serviço que leva a população ao trabalho todos os dias.",
         "exp": "Art. 30, V: serviços públicos de interesse local, incluído o transporte coletivo, de caráter essencial.",
         "src": "autoral"
@@ -521,13 +995,13 @@ RPG.add("gerais", [
         "id": "gerais-federacao-poderes-8",
         "q": "A Constituição determina que compete ao Município promover, no que couber, adequado ordenamento territorial mediante:",
         "options": [
-          "planejamento e controle do uso, do parcelamento e da ocupação do solo urbano",
           "autorização da União para cada loteamento",
+          "planejamento e controle do uso, do parcelamento e da ocupação do solo urbano",
           "criação de áreas indígenas urbanas",
           "delimitação das fronteiras com os municípios vizinhos",
           "transferência do planejamento ao Estado"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "Tema central para o trabalho do arquiteto.",
         "exp": "Art. 30, VIII: planejamento e controle do uso, do parcelamento e da ocupação do solo urbano.",
         "src": "autoral"
@@ -538,11 +1012,11 @@ RPG.add("gerais", [
         "options": [
           "pelo Ministério Público Federal",
           "exclusivamente pelo Prefeito",
-          "com o auxílio dos Tribunais de Contas",
           "pelo Supremo Tribunal Federal",
+          "com o auxílio dos Tribunais de Contas",
           "pela Controladoria-Geral do Município"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "Quem auxilia o Legislativo é o órgão técnico de contas.",
         "exp": "Art. 31, §1º: o controle externo é exercido pela Câmara Municipal com o auxílio dos Tribunais de Contas (no caso catarinense, o Tribunal de Contas do Estado).",
         "src": "autoral"
@@ -551,13 +1025,13 @@ RPG.add("gerais", [
         "id": "gerais-federacao-poderes-10",
         "q": "Segundo o art. 29, IV, da Constituição, a Câmara Municipal deve ter número de vereadores proporcional à população do Município, observados o mínimo de:",
         "options": [
+          "9 e o máximo de 55 vereadores",
           "5 e o máximo de 21 vereadores",
           "11 e o máximo de 33 vereadores",
           "7 e o máximo de 45 vereadores",
-          "15 e o máximo de 100 vereadores",
-          "9 e o máximo de 55 vereadores"
+          "15 e o máximo de 100 vereadores"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "O mínimo vale para os municípios até 15 mil habitantes.",
         "exp": "Art. 29, IV (EC 58/2009): mínimo de 9 e máximo de 55 vereadores, conforme a população.",
         "src": "autoral"
@@ -576,11 +1050,11 @@ RPG.add("gerais", [
         "options": [
           "a moradia",
           "o transporte",
-          "o livre exercício de qualquer culto religioso",
           "a alimentação",
+          "o livre exercício de qualquer culto religioso",
           "a proteção à maternidade e à infância"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "Um dos itens é direito individual do art. 5º.",
         "exp": "O art. 6º lista educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. A liberdade de culto está no art. 5º.",
         "src": "autoral"
@@ -589,13 +1063,13 @@ RPG.add("gerais", [
         "id": "gerais-cidadania-direitos-sociais-2",
         "q": "Pelo art. 14 da Constituição, a soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto e, nos termos da lei, mediante:",
         "options": [
+          "plebiscito, referendo e iniciativa popular",
           "decreto presidencial, medida provisória e veto",
           "súmula vinculante, habeas corpus e mandado de segurança",
           "audiência, sabatina e petição",
-          "greve geral, passeata e abaixo-assinado",
-          "plebiscito, referendo e iniciativa popular"
+          "greve geral, passeata e abaixo-assinado"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "São três instrumentos de democracia direta.",
         "exp": "Art. 14, I a III: plebiscito, referendo e iniciativa popular.",
         "src": "autoral"
@@ -605,12 +1079,12 @@ RPG.add("gerais", [
         "q": "Quanto ao alistamento eleitoral e ao voto, a Constituição estabelece que são facultativos para:",
         "options": [
           "os maiores de sessenta anos e os servidores públicos",
-          "os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos",
           "apenas os analfabetos",
+          "os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos",
           "os maiores de dezoito e menores de vinte e um anos",
           "os eleitores residentes na zona rural"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "Obrigatório: dos 18 aos 70 anos, alfabetizados.",
         "exp": "Art. 14, §1º: obrigatório para os maiores de 18 anos; facultativo para analfabetos, maiores de 70 e maiores de 16 e menores de 18.",
         "src": "autoral"
@@ -622,10 +1096,10 @@ RPG.add("gerais", [
           "um por cento do eleitorado",
           "dez por cento do eleitorado",
           "vinte por cento do eleitorado",
-          "cinco por cento do eleitorado",
-          "dois terços dos vereadores"
+          "dois terços dos vereadores",
+          "cinco por cento do eleitorado"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "Percentual de um dígito, bem maior que 1%.",
         "exp": "Art. 29, XIII, da Constituição: iniciativa popular municipal com pelo menos 5% do eleitorado.",
         "src": "autoral"
@@ -634,13 +1108,13 @@ RPG.add("gerais", [
         "id": "gerais-cidadania-direitos-sociais-5",
         "q": "NÃO é diretriz do Sistema Único de Saúde (SUS), prevista no art. 198 da Constituição:",
         "options": [
-          "cobrança de contribuição direta do usuário em cada atendimento",
           "descentralização, com direção única em cada esfera de governo",
+          "cobrança de contribuição direta do usuário em cada atendimento",
           "atendimento integral, com prioridade para as atividades preventivas",
           "participação da comunidade",
           "acesso universal e igualitário, conforme o art. 196"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "O SUS é universal e financiado por recursos públicos.",
         "exp": "Art. 198: descentralização, atendimento integral e participação da comunidade. A saúde é direito de todos e dever do Estado (art. 196).",
         "src": "autoral"
@@ -652,10 +1126,10 @@ RPG.add("gerais", [
           "no ensino superior e na pós-graduação",
           "no ensino médio e técnico",
           "somente na educação de jovens e adultos",
-          "no ensino fundamental e na educação infantil",
-          "apenas na educação especial"
+          "apenas na educação especial",
+          "no ensino fundamental e na educação infantil"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "É a educação mais próxima da criança pequena.",
         "exp": "Art. 211, §2º: Municípios, prioritariamente no ensino fundamental e na educação infantil; Estados e DF, no fundamental e no médio.",
         "src": "autoral"
@@ -664,13 +1138,13 @@ RPG.add("gerais", [
         "id": "gerais-cidadania-direitos-sociais-7",
         "q": "Segundo o Estatuto da Cidade (Lei nº 10.257/2001), a gestão democrática da cidade deve incluir, entre outros instrumentos:",
         "options": [
-          "debates, audiências e consultas públicas e conferências sobre assuntos de interesse urbano",
           "a vedação de participação de associações representativas",
+          "debates, audiências e consultas públicas e conferências sobre assuntos de interesse urbano",
           "a decisão exclusiva do Prefeito sobre o plano diretor",
           "a realização de sorteio entre moradores para aprovar projetos",
           "a dispensa de audiência pública em planos urbanos"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "Participação da população é a ideia central.",
         "exp": "Art. 43 do Estatuto da Cidade: órgãos colegiados de política urbana, debates, audiências, consultas públicas, conferências e iniciativa popular de projeto de lei.",
         "src": "autoral"
@@ -681,11 +1155,11 @@ RPG.add("gerais", [
         "options": [
           "a licitação e os contratos administrativos",
           "o acesso a informações públicas",
-          "a participação, a proteção e a defesa dos direitos do usuário dos serviços públicos",
           "a proteção de dados pessoais",
+          "a participação, a proteção e a defesa dos direitos do usuário dos serviços públicos",
           "a responsabilidade fiscal dos entes públicos"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "É o chamado Código de Defesa do Usuário do Serviço Público.",
         "exp": "A Lei 13.460/2017 trata dos direitos do usuário de serviços públicos e prevê ouvidorias e conselhos de usuários.",
         "src": "autoral"
@@ -694,13 +1168,13 @@ RPG.add("gerais", [
         "id": "gerais-cidadania-direitos-sociais-9",
         "q": "O Centro de Referência de Assistência Social (CRAS), unidade do Sistema Único de Assistência Social (SUAS), atua na proteção social:",
         "options": [
+          "básica",
           "especial de alta complexidade",
           "especial de média complexidade",
           "hospitalar",
-          "penitenciária",
-          "básica"
+          "penitenciária"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "O CREAS é que atua nos casos de violação de direitos.",
         "exp": "O CRAS é a porta de entrada do SUAS (Lei 8.742/1993, LOAS) e oferta proteção social básica, de caráter preventivo.",
         "src": "autoral"
@@ -710,12 +1184,12 @@ RPG.add("gerais", [
         "q": "Entre as etapas do ciclo de políticas públicas, a que consiste em verificar resultados e impactos para corrigir ou rever a ação do governo é:",
         "options": [
           "a formação da agenda",
-          "a avaliação",
           "a implementação",
+          "a avaliação",
           "a formulação de alternativas",
           "a tomada de decisão"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "Ocorre depois que a política já está em execução.",
         "exp": "O ciclo de políticas públicas é composto por agenda, formulação, decisão, implementação e avaliação (monitoramento de resultados e impactos).",
         "src": "autoral"
@@ -732,13 +1206,13 @@ RPG.add("gerais", [
         "id": "gerais-administracao-publica-1",
         "q": "NÃO está expressamente previsto no caput do art. 37 da Constituição Federal como princípio da administração pública:",
         "options": [
+          "razoabilidade",
           "legalidade",
           "impessoalidade",
           "publicidade",
-          "eficiência",
-          "razoabilidade"
+          "eficiência"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "A sigla LIMPE ajuda.",
         "exp": "O caput do art. 37 traz legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE). A razoabilidade é princípio implícito.",
         "src": "autoral"
@@ -748,12 +1222,12 @@ RPG.add("gerais", [
         "q": "A investidura em cargo ou emprego público depende, em regra, de:",
         "options": [
           "indicação do Prefeito",
-          "aprovação prévia em concurso público de provas ou de provas e títulos",
           "processo seletivo interno do partido",
+          "aprovação prévia em concurso público de provas ou de provas e títulos",
           "entrevista com o secretário",
           "simples inscrição em cadastro de interessados"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "Exceção: cargos em comissão de livre nomeação.",
         "exp": "Art. 37, II: aprovação prévia em concurso público, ressalvadas as nomeações para cargo em comissão de livre nomeação e exoneração.",
         "src": "autoral"
@@ -765,10 +1239,10 @@ RPG.add("gerais", [
           "exclusivamente comercial",
           "pessoal, destacando o nome do gestor",
           "sigiloso, restrito a servidores",
-          "educativo, informativo ou de orientação social, sendo vedada a promoção pessoal de autoridades",
-          "partidário"
+          "partidário",
+          "educativo, informativo ou de orientação social, sendo vedada a promoção pessoal de autoridades"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "Nomes e imagens de autoridades não podem constar.",
         "exp": "Art. 37, §1º: caráter educativo, informativo ou de orientação social, vedados nomes, símbolos ou imagens que caracterizem promoção pessoal.",
         "src": "autoral"
@@ -777,13 +1251,13 @@ RPG.add("gerais", [
         "id": "gerais-administracao-publica-4",
         "q": "Segundo o art. 37, §6º, da Constituição, as pessoas jurídicas de direito público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros. A responsabilidade do Estado é:",
         "options": [
-          "objetiva, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa",
           "subjetiva, dependendo sempre da prova da culpa da vítima",
+          "objetiva, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa",
           "inexistente quando o agente é servidor efetivo",
           "solidária com o agente, sem direito de regresso",
           "limitada ao valor de um salário mínimo"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "Independe de prova de culpa do Estado.",
         "exp": "Art. 37, §6º: responsabilidade civil objetiva do Estado, com ação regressiva contra o agente em caso de dolo ou culpa.",
         "src": "autoral"
@@ -794,11 +1268,11 @@ RPG.add("gerais", [
         "options": [
           "indicação política",
           "negociação reservada com o fornecedor de menor preço",
-          "licitação pública, ressalvados os casos especificados na legislação",
           "sorteio entre os servidores",
+          "licitação pública, ressalvados os casos especificados na legislação",
           "aprovação do Poder Judiciário"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "A atual lei geral é a Lei nº 14.133/2021.",
         "exp": "Art. 37, XXI: licitação pública que assegure igualdade de condições a todos os concorrentes, salvo exceções legais (Lei 14.133/2021).",
         "src": "autoral"
@@ -807,13 +1281,13 @@ RPG.add("gerais", [
         "id": "gerais-administracao-publica-6",
         "q": "Integra a administração pública indireta:",
         "options": [
-          "a autarquia",
           "a secretaria municipal",
+          "a autarquia",
           "o gabinete do prefeito",
           "o departamento de uma secretaria",
           "a Câmara de Vereadores"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "A indireta tem personalidade jurídica própria.",
         "exp": "Administração indireta: autarquias, fundações públicas, empresas públicas e sociedades de economia mista (Decreto-Lei 200/1967). Secretarias e gabinetes são órgãos da administração direta.",
         "src": "autoral"
@@ -824,11 +1298,11 @@ RPG.add("gerais", [
         "options": [
           "a desconcentração cria autarquias; a descentralização cria secretarias",
           "ambas significam o mesmo fenômeno",
-          "a desconcentração distribui competências dentro da mesma pessoa jurídica; a descentralização transfere atribuições a outra pessoa jurídica",
           "a desconcentração ocorre somente entre entes federativos",
+          "a desconcentração distribui competências dentro da mesma pessoa jurídica; a descentralização transfere atribuições a outra pessoa jurídica",
           "a descentralização é proibida pela Constituição"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "Uma é interna (órgãos), a outra é externa (entidades).",
         "exp": "Desconcentração: distribuição interna de competências entre órgãos. Descentralização: transferência para entidades com personalidade própria (administração indireta).",
         "src": "autoral"
@@ -837,13 +1311,13 @@ RPG.add("gerais", [
         "id": "gerais-administracao-publica-8",
         "q": "Segundo o art. 41 da Constituição, são estáveis após quanto tempo de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público?",
         "options": [
+          "três anos",
           "um ano",
           "dois anos",
           "cinco anos",
-          "dez anos",
-          "três anos"
+          "dez anos"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "Prazo fixado pela EC 19/1998.",
         "exp": "Art. 41: estabilidade após três anos de efetivo exercício, com avaliação especial de desempenho.",
         "src": "autoral"
@@ -853,12 +1327,12 @@ RPG.add("gerais", [
         "q": "Como regra, é vedada a acumulação remunerada de cargos públicos, exceto, havendo compatibilidade de horários, a de:",
         "options": [
           "dois cargos de arquiteto",
-          "dois cargos de professor",
           "um cargo de engenheiro e um de professor de qualquer área, sem exigência de compatibilidade",
+          "dois cargos de professor",
           "um cargo de chefia e um de assessoria",
           "três cargos de qualquer natureza"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "A exceção protege cargos de professor, técnicos ou científicos e profissionais de saúde.",
         "exp": "Art. 37, XVI: exceções são dois cargos de professor, um de professor com outro técnico ou científico e dois cargos privativos de profissionais de saúde com profissões regulamentadas.",
         "src": "autoral"
@@ -870,10 +1344,10 @@ RPG.add("gerais", [
           "suspensão dos direitos políticos",
           "perda da função pública",
           "indisponibilidade dos bens",
-          "detenção por até dois anos",
-          "ressarcimento ao erário"
+          "ressarcimento ao erário",
+          "detenção por até dois anos"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "A lei de improbidade tem natureza civil, não penal.",
         "exp": "Art. 37, §4º: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal cabível. A Lei 8.429/1992 foi alterada pela Lei 14.230/2021.",
         "src": "autoral"
@@ -891,12 +1365,12 @@ RPG.add("gerais", [
         "q": "A Lei de Acesso à Informação (LAI) é a Lei nº 12.527, publicada em 2011 e em vigor desde:",
         "options": [
           "janeiro de 2000",
-          "maio de 2012",
           "dezembro de 2011",
+          "maio de 2012",
           "maio de 2016",
           "janeiro de 2018"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "Houve um prazo de 180 dias após a publicação.",
         "exp": "A Lei 12.527, de 18/11/2011, entrou em vigor 180 dias depois, em 16/5/2012.",
         "src": "autoral"
@@ -908,10 +1382,10 @@ RPG.add("gerais", [
           "sigilo como regra e publicidade como exceção",
           "ambos têm o mesmo peso",
           "o sigilo prevalece em órgãos municipais",
-          "publicidade como preceito geral e sigilo como exceção",
-          "a publicidade só vale para o Poder Executivo federal"
+          "a publicidade só vale para o Poder Executivo federal",
+          "publicidade como preceito geral e sigilo como exceção"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "Regra versus exceção.",
         "exp": "Art. 3º, I, da Lei 12.527/2011: observância da publicidade como preceito geral e do sigilo como exceção.",
         "src": "autoral"
@@ -920,13 +1394,13 @@ RPG.add("gerais", [
         "id": "gerais-planejamento-transparencia-3",
         "q": "Na apresentação de pedido de acesso à informação, a LAI veda ao órgão público exigir do requerente:",
         "options": [
-          "a justificativa dos motivos da solicitação",
           "a identificação do requerente",
+          "a justificativa dos motivos da solicitação",
           "a especificação da informação requerida",
           "um meio de contato para resposta",
           "o uso de qualquer canal legítimo"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "Quem pede não precisa explicar por quê.",
         "exp": "Art. 10, §3º: são vedadas quaisquer exigências relativas aos motivos determinantes da solicitação de informações de interesse público.",
         "src": "autoral"
@@ -937,11 +1411,11 @@ RPG.add("gerais", [
         "options": [
           "5 dias, sem prorrogação",
           "10 dias, prorrogável por 5 dias",
-          "20 dias, prorrogável por mais 10 dias mediante justificativa",
           "30 dias, sem prorrogação",
+          "20 dias, prorrogável por mais 10 dias mediante justificativa",
           "60 dias, prorrogável por 30 dias"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "Soma-se 20 + 10 = 30 dias no máximo.",
         "exp": "Art. 11, §§1º e 2º, da LAI: até 20 dias, prorrogáveis por mais 10 dias, com justificativa expressa ao requerente.",
         "src": "autoral"
@@ -950,13 +1424,13 @@ RPG.add("gerais", [
         "id": "gerais-planejamento-transparencia-5",
         "q": "Negado o acesso à informação, a LAI prevê que o interessado pode interpor recurso no prazo de:",
         "options": [
+          "10 dias, contados da ciência da decisão",
           "24 horas",
           "5 dias",
           "20 dias",
-          "60 dias",
-          "10 dias, contados da ciência da decisão"
+          "60 dias"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "É um prazo curto, de dois dígitos.",
         "exp": "Art. 15 da Lei 12.527/2011: recurso à autoridade hierarquicamente superior no prazo de 10 dias.",
         "src": "autoral"
@@ -967,11 +1441,11 @@ RPG.add("gerais", [
         "options": [
           "50 anos, 30 anos e 10 anos",
           "10 anos, 5 anos e 2 anos",
-          "25 anos (ultrassecreta), 15 anos (secreta) e 5 anos (reservada)",
           "30 anos, 20 anos e 10 anos",
+          "25 anos (ultrassecreta), 15 anos (secreta) e 5 anos (reservada)",
           "15 anos, 10 anos e 1 ano"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "Quanto mais sigilosa, mais longo o prazo.",
         "exp": "Art. 24, §1º: ultrassecreta 25 anos, secreta 15 anos e reservada 5 anos.",
         "src": "autoral"
@@ -980,13 +1454,13 @@ RPG.add("gerais", [
         "id": "gerais-planejamento-transparencia-7",
         "q": "A chamada transparência ativa, prevista no art. 8º da LAI, consiste em:",
         "options": [
+          "divulgar informações de interesse coletivo independentemente de requerimento",
           "responder apenas a pedidos individuais",
           "classificar documentos como sigilosos",
           "restringir a consulta a servidores",
-          "cobrar taxa pela divulgação",
-          "divulgar informações de interesse coletivo independentemente de requerimento"
+          "cobrar taxa pela divulgação"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "A administração publica sem ser provocada.",
         "exp": "Art. 8º: é dever dos órgãos e entidades promover, independentemente de requerimentos, a divulgação de informações de interesse coletivo, inclusive em sítios oficiais na internet.",
         "src": "autoral"
@@ -996,12 +1470,12 @@ RPG.add("gerais", [
         "q": "A Lei Complementar nº 131/2009 (Lei da Transparência), que alterou a Lei de Responsabilidade Fiscal, determina a disponibilização, em tempo real, de informações sobre:",
         "options": [
           "os prontuários médicos dos pacientes",
-          "a execução orçamentária e financeira, em meios eletrônicos de acesso público",
           "os dados fiscais de cada contribuinte",
+          "a execução orçamentária e financeira, em meios eletrônicos de acesso público",
           "as atas sigilosas de órgãos de segurança",
           "os processos judiciais em segredo de justiça"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "É a base dos portais de transparência.",
         "exp": "A LC 131/2009 exige liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de informações pormenorizadas sobre a execução orçamentária e financeira.",
         "src": "autoral"
@@ -1013,10 +1487,10 @@ RPG.add("gerais", [
           "um ano",
           "dois anos",
           "seis anos",
-          "quatro anos",
-          "oito anos"
+          "oito anos",
+          "quatro anos"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "As outras duas leis do ciclo são anuais.",
         "exp": "O PPA estabelece diretrizes, objetivos e metas por quatro anos; a LDO e a LOA são anuais. As três leis são de iniciativa do Poder Executivo.",
         "src": "autoral"
@@ -1025,13 +1499,13 @@ RPG.add("gerais", [
         "id": "gerais-planejamento-transparencia-10",
         "q": "Segundo o art. 182, §1º, da Constituição, o plano diretor, aprovado pela Câmara Municipal, é obrigatório para cidades com mais de:",
         "options": [
-          "vinte mil habitantes",
           "dez mil habitantes",
+          "vinte mil habitantes",
           "cinquenta mil habitantes",
           "cem mil habitantes",
           "quinhentos mil habitantes"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "Itapema, com mais de 75 mil habitantes (Censo 2022), está sujeita à obrigação.",
         "exp": "Art. 182, §1º: o plano diretor é obrigatório para cidades com mais de 20 mil habitantes e é o instrumento básico da política de desenvolvimento e de expansão urbana.",
         "src": "autoral"
@@ -1051,10 +1525,10 @@ RPG.add("gerais", [
           "F - F - V",
           "F - F - F",
           "V - V - F",
-          "V - V - V",
-          "F - V - F"
+          "F - V - F",
+          "V - V - V"
         ],
-        "answer": 3,
+        "answer": 4,
         "hint": "Todas as afirmativas descrevem objetivos do programa.",
         "exp": "Gabarito oficial: alternativa B (V-V-V). O programa do Governo Federal (Ministério da Gestão, 2024) destina imóveis da União a políticas públicas.",
         "src": "FURB Bombinhas 2024, questão 11"
@@ -1063,13 +1537,13 @@ RPG.add("gerais", [
         "id": "gerais-atualidades-2",
         "q": "Vencedor do prêmio Jabuti em 2021, o romance de Jeferson Tenório foi indicado ao PNLD e depois censurado por alguns estados em 2024, por tratar de violência policial, racismo estrutural e precariedade da educação. A obra é:",
         "options": [
-          "O Avesso da Pele",
           "Quarto de Despejo",
+          "O Avesso da Pele",
           "Torto Arado",
           "Olhos D'Água",
           "Um Defeito de Cor"
         ],
-        "answer": 0,
+        "answer": 1,
         "hint": "Jeferson Tenório é o autor do livro.",
         "exp": "Gabarito oficial: alternativa D. \"O Avesso da Pele\" é de Jeferson Tenório e venceu o Jabuti de 2021.",
         "src": "FURB Bombinhas 2024, questão 12"
@@ -1080,11 +1554,11 @@ RPG.add("gerais", [
         "options": [
           "II e III, apenas",
           "III, apenas",
-          "I, II e III",
           "II, apenas",
+          "I, II e III",
           "I, apenas"
         ],
-        "answer": 2,
+        "answer": 3,
         "hint": "Todas constam das resoluções citadas pela ministra Cármen Lúcia.",
         "exp": "Gabarito oficial: alternativa D (I, II e III).",
         "src": "FURB Bombinhas 2024, questão 14"
@@ -1093,13 +1567,13 @@ RPG.add("gerais", [
         "id": "gerais-atualidades-4",
         "q": "A Emenda Constitucional nº 132/2023, conhecida como reforma tributária sobre o consumo, criou:",
         "options": [
+          "o IBS (Imposto sobre Bens e Serviços) e a CBS (Contribuição sobre Bens e Serviços)",
           "o Imposto sobre Grandes Fortunas",
           "o Imposto de Renda Negativo",
           "a CPMF, extinta em 2007",
-          "o Imposto Único sobre Propriedades",
-          "o IBS (Imposto sobre Bens e Serviços) e a CBS (Contribuição sobre Bens e Serviços)"
+          "o Imposto Único sobre Propriedades"
         ],
-        "answer": 4,
+        "answer": 0,
         "hint": "Substituirá tributos como ISS e ICMS de forma gradual.",
         "exp": "A EC 132/2023 instituiu o IBS (estadual e municipal) e a CBS (federal), com transição gradual até 2033; o ISS municipal será substituído pelo IBS.",
         "src": "autoral"
@@ -1109,12 +1583,12 @@ RPG.add("gerais", [
         "q": "No segundo turno das eleições presidenciais de 25 de outubro de 2026, foi eleito presidente da República:",
         "options": [
           "Flávio Bolsonaro, contra Luiz Inácio Lula da Silva",
-          "Luiz Inácio Lula da Silva (reeleição), contra Flávio Bolsonaro",
           "Geraldo Alckmin, contra Tarcísio de Freitas",
+          "Luiz Inácio Lula da Silva (reeleição), contra Flávio Bolsonaro",
           "Ciro Gomes, contra Simone Tebet",
           "Jair Bolsonaro, contra Fernando Haddad"
         ],
-        "answer": 1,
+        "answer": 2,
         "hint": "Houve segundo turno, com diferença de poucos pontos percentuais.",
         "exp": "Dados do TSE divulgados pela imprensa: Lula teve cerca de 51,79% dos votos válidos e Flávio Bolsonaro 48,21%.",
         "src": "autoral"
