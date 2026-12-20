@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111725">
+<title>Itapema Arq RPG</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#111725;--panel:#1b2336;--panel2:#232d45;--line:#33405f;--ink:#eef1f7;--mute:#9aa6c0;--gold:#f2c14e;--ok:#4fcf8a;--bad:#f0675f;--r:14px}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:1.5rem}h2{font-size:1.2rem}h3{font-size:1rem}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+a{color:var(--gold)}
+#app{max-width:1180px;margin:0 auto;padding:12px 12px 96px}
+.top{display:flex;gap:12px;align-items:center;padding:6px 4px 12px;position:sticky;top:0;background:linear-gradient(var(--bg) 80%,transparent);z-index:5}
+.top .lvl{flex:1;min-width:0}
+.top .lvl b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:8px;background:var(--panel2);border-radius:9px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--gold);border-radius:9px;transition:width .4s}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.85rem;white-space:nowrap}
+.chip b{color:var(--gold)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.btn{background:var(--gold);color:#1a1405;font-weight:700;border-radius:12px;padding:12px 18px;display:inline-block;text-align:center}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:var(--panel2);color:var(--ink);border:1px solid var(--line);font-weight:600}
+.btn.big{display:block;width:100%;font-size:1.1rem;padding:16px}
+.btn[disabled]{opacity:.45;cursor:default}
+.mute{color:var(--mute)}.small{font-size:.85rem}.gold{color:var(--gold)}.okc{color:var(--ok)}.badc{color:var(--bad)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.grow{flex:1;min-width:0}
+.stack>*+*{margin-top:12px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:#0d1220;border-top:1px solid var(--line);display:flex;justify-content:center;z-index:10;padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs button{flex:1;max-width:160px;padding:10px 4px 9px;font-size:.74rem;color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:3px}
+nav.tabs button.on{color:var(--gold)}
+nav.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* mapa */
+.home{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:980px){.home{grid-template-columns:minmax(0,1fr) 360px;align-items:start}.home .side{position:sticky;top:76px;order:2}}
+.mapwrap{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#16324a}
+.mapwrap svg{display:block;width:100%;height:auto}
+.mapnode{cursor:pointer}
+.mapnode:focus{outline:none}
+.mapnode:hover .disc,.mapnode:focus-visible .disc{stroke:#fff;stroke-width:3}
+.pulse{animation:pulse 1.8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:.9;transform:scale(1)}50%{opacity:.2;transform:scale(1.25)}}
+/* trilha */
+.trail{position:relative;padding:8px 0 8px}
+.tnode{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:8px 6px;position:relative}
+.tnode .dot{width:66px;height:66px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 1.25rem Georgia,serif;background:var(--panel2);border:4px solid var(--line);position:relative;z-index:1}
+.tnode.started .dot{border-color:var(--gold)}
+.tnode.done .dot{background:var(--ok);border-color:#2f9e63;color:#06321b}
+.tnode.gold .dot{background:var(--gold);border-color:#c8962a;color:#2a1d00}
+.tnode.next .dot{box-shadow:0 0 0 6px rgba(242,193,78,.25)}
+.tnode .info{min-width:0}
+.tnode .info b{display:block}
+.trail .rope{position:absolute;top:40px;bottom:40px;width:0;border-left:3px dashed var(--line);z-index:0}
+.pips{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.pip{width:12px;height:12px;border-radius:3px;background:var(--panel2);border:1px solid var(--line)}
+.pip.ok{background:var(--ok);border-color:var(--ok)}.pip.bad{background:var(--bad);border-color:var(--bad)}
+.scroll{background:#262014;border:1px solid #5b4a22;border-radius:var(--r);padding:14px 16px;color:#f3e7c7}
+.mission{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}
+/* quiz */
+.quiz{max-width:760px;margin:0 auto}
+.qhead{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.steps{display:flex;gap:5px;flex:1;flex-wrap:wrap}
+.steps i{flex:1;min-width:6px;height:8px;border-radius:5px;background:var(--panel2)}
+.steps i.ok{background:var(--ok)}.steps i.bad{background:var(--bad)}.steps i.cur{background:var(--gold)}
+.hp{letter-spacing:3px;font-size:1.25rem;color:var(--bad);white-space:nowrap}
+.hp s{color:var(--line);text-decoration:none}
+.qtext{font-size:1.1rem;line-height:1.5;margin:8px 0 14px;overflow-wrap:anywhere}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:13px 14px;border-radius:12px;border:2px solid var(--line);background:var(--panel);margin-bottom:9px;overflow-wrap:anywhere}
+.opt .L{flex:none;width:28px;height:28px;border-radius:8px;background:var(--panel2);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.opt:not([disabled]):hover{border-color:var(--gold)}
+.opt.ok{border-color:var(--ok);background:rgba(79,207,138,.14)}
+.opt.bad{border-color:var(--bad);background:rgba(240,103,95,.14)}
+.opt.sel{border-color:var(--gold);background:rgba(242,193,78,.12)}
+.fb{border-radius:12px;padding:14px;margin:6px 0 12px;border:1px solid var(--line);background:var(--panel2)}
+.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:var(--gold);color:#1a1405;font-weight:700;padding:10px 18px;border-radius:999px;z-index:50;box-shadow:0 6px 24px rgba(0,0,0,.5);animation:pop .3s}
+@keyframes pop{from{transform:translate(-50%,-20px);opacity:0}}
+table{width:100%;border-collapse:collapse}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;font-size:.9rem;vertical-align:middle}
+th{color:var(--mute);font-weight:600;font-size:.78rem}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cal{display:grid;grid-template-columns:auto repeat(7,1fr);gap:4px;align-items:center;font-size:.72rem;color:var(--mute)}
+.cal .d{aspect-ratio:1;border-radius:6px;background:var(--panel2);display:grid;place-items:center;color:var(--mute);min-width:0}
+.cal .d.l1{background:#3d5a36;color:#fff}.cal .d.l2{background:#3f8f4f;color:#fff}.cal .d.l3{background:var(--ok);color:#06321b}
+.cal .d.today{outline:2px solid var(--gold)}.cal .d.exam{background:var(--bad);color:#fff}
+textarea{width:100%;min-height:110px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.4 ui-monospace,Consolas,monospace}
+input[type=text],input[type=number]{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;min-width:0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav class="tabs" id="tabs"></nav>
+<script>window.RPG={nodes:{},add:function(id,nodes){this.nodes[id]=nodes}};</script>
+<script src="data/acess.js" onerror="void 0"></script>
+<script src="data/projeto.js" onerror="void 0"></script>
+<script src="data/constr.js" onerror="void 0"></script>
+<script src="data/conforto.js" onerror="void 0"></script>
+<script src="data/urbano.js" onerror="void 0"></script>
+<script src="data/ambiente.js" onerror="void 0"></script>
+<script src="data/obras.js" onerror="void 0"></script>
+<script src="data/federal.js" onerror="void 0"></script>
+<script src="data/itapema.js" onerror="void 0"></script>
+<script src="data/portugues.js" onerror="void 0"></script>
+<script src="data/logica.js" onerror="void 0"></script>
+<script src="data/informatica.js" onerror="void 0"></script>
+<script src="data/gerais.js" onerror="void 0"></script>
+<script>
+"use strict";
+/* ---------- configuração ---------- */
+const START=new Date(2026,11,20), EXAM=new Date(2027,1,21,8,15);
+const REGIONS=[
+ {id:"acess",name:"Vila da Acessibilidade",disc:"Acessibilidade e desenho universal",g:"esp",weeks:[1],color:"#58b4e8",icon:"M4 19h16L20 8z M4 19V15"},
+ {id:"projeto",name:"Ateliê do Projeto",disc:"Projeto, representação e interiores",g:"esp",weeks:[1],color:"#e8a058",icon:"M5 19L12 5l7 14z M8.5 13h7"},
+ {id:"constr",name:"Canteiro das Estruturas",disc:"Sistemas construtivos, materiais e instalações",g:"esp",weeks:[2],color:"#d9785b",icon:"M4 6h16v12H4z M4 12h16 M10 6v6 M14 12v6"},
+ {id:"conforto",name:"Vale dos Ventos",disc:"Conforto ambiental e eficiência energética",g:"esp",weeks:[2],color:"#f0d058",icon:"M12 8a4 4 0 100 8 4 4 0 000-8z M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M19 5l-2 2 M7 17l-2 2"},
+ {id:"urbano",name:"Metrópole do Traçado",disc:"Planejamento e desenho urbano",g:"esp",weeks:[3],color:"#9d8cf0",icon:"M4 20V9h5v11 M9 20V4h6v16 M15 20v-8h5v8 M3 20h18"},
+ {id:"ambiente",name:"Reserva do Patrimônio",disc:"Patrimônio, meio ambiente e território",g:"esp",weeks:[3],color:"#5fc98a",icon:"M12 3l6 9h-4l5 7H5l5-7H6z M12 19v3"},
+ {id:"obras",name:"Forja das Obras",disc:"Gestão de obras e prática profissional",g:"esp",weeks:[4],color:"#c9a26a",icon:"M4 20h16 M7 20V8h10v12 M7 8l5-4 5 4 M10 12h4 M10 16h4"},
+ {id:"federal",name:"Fortaleza Federal",disc:"Estatuto da Cidade, Lei 6.766 e Lei 14.133",g:"esp",weeks:[4,5],color:"#e06a8a",icon:"M3 9l9-5 9 5z M5 9v9 M9.5 9v9 M14.5 9v9 M19 9v9 M3 20h18"},
+ {id:"itapema",name:"Cidadela de Itapema",disc:"Plano Diretor, Código de Obras e leis locais",g:"esp",weeks:[5,6],color:"#f2c14e",icon:"M6 21V4 M6 5h11l-2.5 3.5L17 12H6"},
+ {id:"portugues",name:"Biblioteca das Letras",disc:"Língua Portuguesa",g:"port",weeks:[6,7],color:"#6fd0d0",icon:"M4 5c3-1 5-1 8 1 3-2 5-2 8-1v14c-3-1-5-1-8 1-3-2-5-2-8-1z M12 6v14"},
+ {id:"logica",name:"Torre da Lógica",disc:"Raciocínio lógico e matemático",g:"log",weeks:[7],color:"#b0e060",icon:"M7 4h10 M9 4v16 M15 4v12c0 3 2 4 4 3"},
+ {id:"informatica",name:"Oficina Digital",disc:"Informática básica",g:"info",weeks:[8],color:"#70a0f0",icon:"M4 5h16v11H4z M9 20h6 M12 16v4"},
+ {id:"gerais",name:"Praça dos Saberes",disc:"Conhecimentos gerais",g:"ger",weeks:[8],color:"#f09a70",icon:"M12 3a9 9 0 100 18 9 9 0 000-18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18"}
+];
+const GROUPS={esp:{name:"Conhecimentos Específicos",n:15,v:0.4},port:{name:"Língua Portuguesa",n:10,v:0.2},log:{name:"Raciocínio Lógico e Matemático",n:5,v:0.2},info:{name:"Informática Básica",n:5,v:0.1},ger:{name:"Conhecimentos Gerais",n:5,v:0.1}};
+const LEVELS=[[0,"Estagiário de Obra"],[100,"Arquiteto Júnior"],[250,"Analista de Projetos"],[450,"Urbanista Sênior"],[700,"Chefe de Planejamento"],[1100,"Diretor de Urbanismo"],[1700,"Secretário de Planejamento"],[2600,"Mestre do Plano Diretor"],[3800,"Guardião da Cidade"],[5500,"Arquiteto Lendário"],[8000,"Aprovado em Itapema"]];
+const LOOT0=[{id:"l1",desc:"Pausa de 15 minutos sem culpa",xp:150},{id:"l2",desc:"1 episódio de série ou partida",xp:300},{id:"l3",desc:"Recompensa especial de fim de semana",xp:500}];
+const XP_OK=20,XP_HINT=10,XP_COMBO=15,XP_REV=10,HP0=3,PER=5;
+
+/* ---------- índices ---------- */
+const RBY={},NODE={},QBY={};
+REGIONS.forEach(r=>{RBY[r.id]=r;r.nodes=RPG.nodes[r.id]||[];r.nodes.forEach(n=>{NODE[n.id]=n;n.region=r;n.questions.forEach(q=>{QBY[q.id]={q,n,r}})})});
+const missionsOf=n=>Math.ceil(n.questions.length/PER);
+
+/* ---------- estado ---------- */
+const KEY="itapemaArqRPG.v2";
+let S=load();
+function def(){return{xp:0,q:{},m:{},marked:{},log:[],loot:JSON.parse(JSON.stringify(LOOT0)),claimed:{},sims:[]}}
+function load(){try{return Object.assign(def(),JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){return def()}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+/* ---------- utilidades ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])).replace(/\n/g,"<br>");
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const dkey=d=>{d=new Date(d);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const fmtD=d=>new Date(d).toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"});
+const pct=(a,b)=>b?Math.round(100*a/b):0;
+const day0=d=>{d=new Date(d);d.setHours(0,0,0,0);return d};
+function weekNow(){const w=Math.floor((day0(new Date())-START)/6048e5)+1;return Math.max(1,Math.min(9,w))}
+function weekRange(w){const a=new Date(START);a.setDate(a.getDate()+7*(w-1));const b=new Date(a);b.setDate(b.getDate()+6);return fmtD(a)+" a "+fmtD(b)}
+function daysLeft(){return Math.max(0,Math.ceil((day0(EXAM)-day0(new Date()))/864e5))}
+function level(xp){let i=0;while(i+1<LEVELS.length&&xp>=LEVELS[i+1][0])i++;const lo=LEVELS[i][0],hi=i+1<LEVELS.length?LEVELS[i+1][0]:null;return{n:i+1,title:LEVELS[i][1],lo,hi,p:hi?pct(xp-lo,hi-lo):100}}
+function streak(){const days=new Set(S.log.map(l=>dkey(l.t)));let d=day0(new Date()),n=0;if(!days.has(dkey(d)))d.setDate(d.getDate()-1);while(days.has(dkey(d))){n++;d.setDate(d.getDate()-1)}return n}
+function toast(t){const e=document.createElement("div");e.className="toast";e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2400)}
+
+/* ---------- progresso derivado ---------- */
+function mState(n,k){return S.m[n.id+"#"+k]||null}
+function nodeStat(n){const tot=missionsOf(n);let passed=0,perfect=0,tried=0;for(let k=0;k<tot;k++){const m=mState(n,k);if(m){tried++;if(m.pass)passed++;if(m.best>=Math.min(PER,n.questions.length-k*PER))perfect++}}
+ let seen=0,ok=0;n.questions.forEach(q=>{const s=S.q[q.id];if(s){seen++;if(s.last)ok++}});
+ return{tot,passed,perfect,tried,seen,ok,total:n.questions.length,cls:perfect===tot?"gold":passed===tot?"done":tried||seen?"started":""}}
+function regionStat(r){let tot=0,passed=0,seen=0,ok=0,total=0,ans=0,hit=0;r.nodes.forEach(n=>{const s=nodeStat(n);tot+=s.tot;passed+=s.passed;seen+=s.seen;ok+=s.ok;total+=s.total;n.questions.forEach(q=>{const x=S.q[q.id];if(x){ans+=x.n;hit+=x.ok}})});return{tot,passed,seen,ok,total,ans,hit,p:pct(passed,tot)}}
+function nextMission(regions){for(const r of regions)for(const n of r.nodes)for(let k=0;k<missionsOf(n);k++){const m=mState(n,k);if(!m||!m.pass)return{n,k}}return null}
+function suggestion(){const w=weekNow();return nextMission(REGIONS.filter(r=>r.weeks.includes(w)))||nextMission(REGIONS)}
+const markedIds=()=>Object.keys(S.marked).filter(id=>QBY[id]);
+
+/* ---------- navegação ---------- */
+const TABS=[["map","Mapa","M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14"],["revanche","Revanche","M5 19L19 5 M14 5h5v5 M5 5l5 5 M14 14l5 5"],["sim","Prova Final","M6 3h9l4 4v14H6z M9 12l2 2 4-4"],["prog","Progresso","M4 20V10 M10 20V4 M16 20v-7 M21 20H3"],["perfil","Perfil","M12 12a4 4 0 100-8 4 4 0 000 8z M4 21c1-5 15-5 16 0"]];
+let Q=null;
+function go(h){if(location.hash==="#/"+h)render();else location.hash="#/"+h}
+window.addEventListener("hashchange",render);
+function route(){const p=location.hash.replace(/^#\/?/,"").split("/");return{v:p[0]||"map",a:decodeURIComponent(p[1]||"")}}
+function render(){const{v,a}=route();const app=$("#app");
+ const inQuiz=v==="quiz"&&Q;
+ $("#tabs").style.display=inQuiz?"none":"flex";
+ $("#tabs").innerHTML=TABS.map(t=>`<button class="${(v===t[0]||(t[0]==="map"&&(v==="region"||v==="node")))?"on":""}" data-go="${t[0]}"><svg viewBox="0 0 24 24"><path d="${t[2]}"/></svg>${t[1]}</button>`).join("");
+ let h;
+ if(inQuiz)h=vQuiz();else if(v==="result"&&Q&&Q.done)h=vResult();
+ else if(v==="region"&&RBY[a])h=header()+vRegion(RBY[a]);else if(v==="node"&&NODE[a])h=header()+vNode(NODE[a]);
+ else if(v==="revanche")h=header()+vRevanche();else if(v==="sim")h=header()+vSim();else if(v==="prog")h=header()+vProg();else if(v==="perfil")h=header()+vPerfil();
+ else h=header()+vMap();
+ app.innerHTML=h;if(!inQuiz||Q.fresh){window.scrollTo(0,0);if(Q)Q.fresh=false}}
+function header(){const L=level(S.xp);return `<div class="top"><div class="lvl"><b>Nível ${L.n} · ${esc(L.title)}</b><div class="bar"><i style="width:${L.p}%"></i></div></div><span class="chip"><b>${S.xp}</b> XP</span><span class="chip"><b>${daysLeft()}</b> dias</span></div>`}
+
+/* ---------- mapa ---------- */
+function vMap(){const w=weekNow(),sug=suggestion(),st=streak(),mk=markedIds().length;
+ const wk=REGIONS.filter(r=>r.weeks.includes(w));
+ let side=`<div class="side stack"><div class="card stack">
+  <div class="row"><h2 class="grow">Semana ${w} de 9</h2><span class="small mute">${weekRange(w)}</span></div>
+  <div class="small mute">${w<9?"Rota da semana: "+wk.map(r=>esc(r.name)).join(" e "):"Semana do chefe final: Prova Final e revanches."}</div>
+  ${sug?`<button class="btn big" data-play="${sug.n.id}#${sug.k}">Jogar agora<br><span class="small" style="font-weight:500">${esc(sug.n.region.name)} · ${esc(sug.n.name)} · missão ${sug.k+1}</span></button>`:`<div class="okc">Todas as missões concluídas. Faça a Prova Final.</div>`}
+  <div class="row small"><span class="chip">Sequência <b>${st}</b> ${st===1?"dia":"dias"}</span><span class="chip">Inimigos marcados <b>${mk}</b></span></div>
+  ${mk?`<button class="btn ghost" data-go="revanche">Modo revanche</button>`:""}
+ </div></div>`;
+ return `<div class="home">${side}<div class="mapwrap">${mapSVG(w)}</div></div>`}
+function mapSVG(w){const narrow=innerWidth<700,W=narrow?480:800,STEP=128,pts=REGIONS.map((r,i)=>[narrow?(i%2?W-125:125):400+230*Math.sin(i*1.18+0.5),150+i*STEP+(i>=9?70:0)]);
+ const boss=[W/2,pts[pts.length-1][1]+STEP+10];const all=pts.concat([boss]);const H=boss[1]+150;
+ const stats=REGIONS.map(regionStat);
+ const yB=pts[9][1]-STEP/2-70,yBoss=boss[1]-STEP/2-6;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa da campanha">
+ <defs><linearGradient id="land" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c5a48"/><stop offset="1" stop-color="#274a52"/></linearGradient>
+ <linearGradient id="land2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4a4470"/><stop offset="1" stop-color="#3b3a68"/></linearGradient>
+ <linearGradient id="land3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6b3a3a"/><stop offset="1" stop-color="#3a2030"/></linearGradient></defs>
+ <rect width="${W}" height="${H}" fill="#17384f"/>`;
+ // costa: terra à esquerda, mar à direita
+ let coast=`M0 0H${W-70}`;for(let y=0;y<=H;y+=60)coast+=` Q${W-55+((y/60)%2?16:-10)} ${y+30} ${W-70} ${y+60}`;coast+=`V${H}H0Z`;
+ s+=`<clipPath id="cp"><path d="${coast}"/></clipPath><g clip-path="url(#cp)"><rect width="${W}" height="${yB}" fill="url(#land)"/><rect y="${yB}" width="${W}" height="${yBoss-yB}" fill="url(#land2)"/><rect y="${yBoss}" width="${W}" height="${H-yBoss}" fill="url(#land3)"/></g>`;
+ for(let y=40;y<H;y+=90)s+=`<path d="M${W-48} ${y}q8 -6 16 0t16 0" fill="none" stroke="#3c6f8f" stroke-width="2"/>`;
+ // decoração determinística
+ let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ for(let i=0;i<70;i++){const x=20+rnd()*(W-110),y=20+rnd()*(H-40);if(all.some(p=>Math.abs(p[0]-x)<95&&Math.abs(p[1]-y)<70))continue;
+  if(y<yB)s+=`<path d="M${x} ${y}l7 14h-14z" fill="#1f4636"/>`;else if(y<yBoss)s+=`<circle cx="${x}" cy="${y}" r="3" fill="#5a548a"/>`;else s+=`<path d="M${x} ${y}l9 12h-18z" fill="#4a2630"/>`}
+ s+=`<text x="24" y="38" fill="#cfe6d6" font-size="19" font-family="Georgia,serif" font-weight="700">TERRAS DOS CONHECIMENTOS ESPECÍFICOS</text><text x="24" y="60" fill="#9cc4ad" font-size="15">15 questões · 60% da nota</text>`;
+ s+=`<text x="24" y="${yB+30}" fill="#dcd8f5" font-size="19" font-family="Georgia,serif" font-weight="700">REINO DAS BÁSICAS</text><text x="24" y="${yB+52}" fill="#aaa6d6" font-size="15">25 questões · 40% da nota</text>`;
+ // caminho
+ for(let i=0;i<all.length-1;i++){const a=all[i],b=all[i+1],m=(a[1]+b[1])/2,walked=stats[i].passed>0;
+  s+=`<path d="M${a[0]} ${a[1]}C${a[0]} ${m} ${b[0]} ${m} ${b[0]} ${b[1]}" fill="none" stroke="${walked?"#f2c14e":"#e8dfc4"}" stroke-opacity="${walked?1:.45}" stroke-width="${walked?7:5}" stroke-dasharray="${walked?"":"3 13"}" stroke-linecap="round"/>`}
+ // regiões
+ REGIONS.forEach((r,i)=>{const[x,y]=pts[i],st=stats[i],R=40,C=2*Math.PI*(R+6),cur=r.weeks.includes(w)&&w<9,done=st.tot&&st.passed===st.tot,left=x>W/2;
+  const tx=left?x-R-18:x+R+18,anchor=left?"end":"start";
+  s+=`<g class="mapnode" data-go="region/${r.id}" tabindex="0" role="button" aria-label="${esc(r.name)}, ${st.p}% concluído">`;
+  if(cur)s+=`<circle class="pulse" cx="${x}" cy="${y}" r="${R+15}" fill="none" stroke="#f2c14e" stroke-width="4"/>`;
+  s+=`<circle cx="${x}" cy="${y}" r="${R+6}" fill="none" stroke="#0e1a24" stroke-opacity=".55" stroke-width="7"/>`;
+  if(st.p)s+=`<circle cx="${x}" cy="${y}" r="${R+6}" fill="none" stroke="${done?"#4fcf8a":"#f2c14e"}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${C*st.p/100} ${C}" transform="rotate(-90 ${x} ${y})"/>`;
+  s+=`<circle class="disc" cx="${x}" cy="${y}" r="${R}" fill="${r.color}" stroke="#0e1a24" stroke-width="2" ${st.seen||!st.total?"":'fill-opacity=".8"'}/>`;
+  s+=`<g transform="translate(${x-22} ${y-22}) scale(1.83)" fill="none" stroke="#10202c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${r.icon}"/></g>`;
+  s+=`<text x="${tx}" y="${y-8}" text-anchor="${anchor}" fill="#fff" font-size="21" font-weight="700" font-family="Georgia,serif" paint-order="stroke" stroke="#0e1a24" stroke-width="4">${esc(r.name)}</text>`;
+  s+=`<text x="${tx}" y="${y+14}" text-anchor="${anchor}" fill="#d5dde8" font-size="15" paint-order="stroke" stroke="#0e1a24" stroke-width="3">${st.total?`${st.passed}/${st.tot} missões · ${st.p}%`:"em preparação"}</text>`;
+  s+=`<text x="${tx}" y="${y+33}" text-anchor="${anchor}" fill="${cur?"#f2c14e":"#a9b6c8"}" font-size="14" paint-order="stroke" stroke="#0e1a24" stroke-width="3">semana ${r.weeks.join(" e ")}${cur?" · agora":""}</text></g>`});
+ const bcur=w===9;
+ s+=`<g class="mapnode" data-go="sim" tabindex="0" role="button" aria-label="Prova Final">${bcur?`<circle class="pulse" cx="${boss[0]}" cy="${boss[1]}" r="66" fill="none" stroke="#f2c14e" stroke-width="4"/>`:""}
+ <path class="disc" d="M${boss[0]} ${boss[1]-52}l46 26v52l-46 26-46-26v-52z" fill="#f0675f" stroke="#0e1a24" stroke-width="3"/>
+ <text x="${boss[0]}" y="${boss[1]-2}" text-anchor="middle" fill="#fff" font-size="17" font-weight="700" font-family="Georgia,serif">PROVA</text><text x="${boss[0]}" y="${boss[1]+19}" text-anchor="middle" fill="#fff" font-size="17" font-weight="700" font-family="Georgia,serif">FINAL</text>
+ <text x="${boss[0]}" y="${boss[1]+84}" text-anchor="middle" fill="#fff" font-size="18" font-family="Georgia,serif" font-weight="700">Chefe final · 21/02/2027</text>
+ <text x="${boss[0]}" y="${boss[1]+106}" text-anchor="middle" fill="#e6c0c0" font-size="14">${S.sims.length?`melhor nota ${Math.max(...S.sims.map(x=>x.nota)).toFixed(2).replace(".",",")}`:"simulado de 40 questões com nota"}</text></g>`;
+ return s+"</svg>"}
+
+/* ---------- região (trilha) ---------- */
+function vRegion(r){const st=regionStat(r),sug=nextMission([r]);
+ let h=`<div class="stack" style="max-width:760px;margin:0 auto"><button class="btn ghost" data-go="map">Voltar ao mapa</button>
+ <div class="card stack"><div class="row"><div class="grow"><h1 style="color:${r.color}">${esc(r.name)}</h1><div class="mute">${esc(r.disc)}</div></div><span class="chip">semana ${r.weeks.join(" e ")}</span></div>
+ <div class="bar"><i style="width:${st.p}%"></i></div>
+ <div class="small mute">${st.passed} de ${st.tot} missões vencidas · ${st.seen} de ${st.total} questões já vistas · acerto geral ${pct(st.hit,st.ans)}%</div>
+ ${sug?`<button class="btn big" data-play="${sug.n.id}#${sug.k}">Continuar trilha<br><span class="small" style="font-weight:500">${esc(sug.n.name)} · missão ${sug.k+1}</span></button>`:st.tot?`<div class="okc">Região conquistada. Refaça missões para ficar com tudo dourado.</div>`:""}</div>`;
+ if(!r.nodes.length)return h+`<div class="card mute">As questões desta região ainda não foram carregadas.</div></div>`;
+ const off=[4,22,40,22];
+ h+=`<div class="trail">`;
+ r.nodes.forEach((n,i)=>{const s=nodeStat(n),isNext=sug&&sug.n===n;
+  h+=`<button class="tnode ${s.cls} ${isNext?"next":""}" style="padding-left:${off[i%4]}%" data-go="node/${n.id}"><span class="dot">${i+1}</span><span class="info"><b>${esc(n.name)}</b><span class="small mute">${esc(n.topic||"")} · ${s.passed}/${s.tot} missões</span>${pips(n)}</span></button>`});
+ return h+`</div><div class="small mute">Legenda: borda dourada = iniciado · verde = todas as missões vencidas · dourado = todas perfeitas. Quadradinhos = cada questão (verde acertou, vermelho errou na última vez).</div></div>`}
+function pips(n,from,to){return `<span class="pips">`+n.questions.slice(from||0,to).map(q=>{const s=S.q[q.id];return `<i class="pip ${s?(s.last?"ok":"bad"):""}"></i>`}).join("")+`</span>`}
+function vNode(n){const r=n.region,s=nodeStat(n);
+ let h=`<div class="stack" style="max-width:760px;margin:0 auto"><button class="btn ghost" data-go="region/${r.id}">Voltar para ${esc(r.name)}</button>
+ <div class="card stack"><div><div class="small" style="color:${r.color}">${esc(n.topic||r.disc)}</div><h1>${esc(n.name)}</h1></div>
+ <div class="small mute">${s.seen} de ${s.total} questões vistas · ${s.ok} certas na última tentativa</div>
+ ${n.resumo?`<div class="scroll"><b>Pergaminho de estudo</b><br>${esc(n.resumo)}</div>`:""}</div><div class="stack">`;
+ for(let k=0;k<s.tot;k++){const m=mState(n,k),len=Math.min(PER,n.questions.length-k*PER);
+  h+=`<div class="mission"><div class="grow"><b>Missão ${k+1}</b> <span class="small mute">${len} questões</span><div class="small ${m?(m.pass?"okc":"badc"):"mute"}">${m?`${m.pass?"Vencida":"Ainda não vencida"} · melhor ${m.best}/${len} · ${m.n} ${m.n===1?"tentativa":"tentativas"} · ${fmtD(m.t)}`:"Nunca jogada"}</div>${pips(n,k*PER,k*PER+PER)}</div><button class="btn" data-play="${n.id}#${k}">${m?"Refazer":"Jogar"}</button></div>`}
+ return h+`</div></div>`}
+
+/* ---------- motor de questões ---------- */
+function prep(q){return{q,order:shuffle(q.options.map((_,i)=>i)),pick:null,hint:false}}
+function startMission(nid,k){const n=NODE[nid];if(!n)return;const qs=n.questions.slice(k*PER,k*PER+PER);
+ Q={type:"mission",node:n,k,items:shuffle(qs).map(prep),i:0,hp:HP0,combo:0,xp:0,ok:0,fresh:true,lvl:level(S.xp).n};go("quiz")}
+function startRevanche(rid){let ids=markedIds();if(rid)ids=ids.filter(id=>QBY[id].r.id===rid);if(!ids.length)return;
+ Q={type:"revanche",items:shuffle(ids).slice(0,PER).map(id=>prep(QBY[id].q)),i:0,hp:99,combo:0,xp:0,ok:0,fresh:true,lvl:level(S.xp).n};go("quiz")}
+function startSim(){const items=[];let missing=false;
+ for(const g in GROUPS){const regs=REGIONS.filter(r=>r.g===g).map(r=>shuffle(r.nodes.flatMap(n=>n.questions)));const pick=[];let i=0;
+  while(pick.length<GROUPS[g].n&&regs.some(a=>a.length)){const a=regs[i++%regs.length];if(a.length)pick.push(a.pop())}
+  if(pick.length<GROUPS[g].n)missing=true;shuffle(pick).forEach(q=>{const p=prep(q);p.g=g;items.push(p)})}
+ if(!items.length)return;Q={type:"sim",items,i:0,hp:99,combo:0,xp:0,ok:0,fresh:true,t0:Date.now(),missing,lvl:level(S.xp).n};go("quiz")}
+function vQuiz(){const it=Q.items[Q.i],q=it.q,meta=QBY[q.id],answered=it.pick!==null,sim=Q.type==="sim";
+ const title=Q.type==="mission"?`${esc(Q.node.name)} · missão ${Q.k+1}`:Q.type==="revanche"?"Modo revanche":`Prova Final · ${esc(GROUPS[it.g].name)}`;
+ let h=`<div class="quiz"><div class="qhead"><button class="btn ghost small" data-quit="1" style="padding:8px 12px">Sair</button><div class="steps">${Q.items.map((x,j)=>`<i class="${j===Q.i?"cur":x.pick===null?"":sim?"cur":x.order[x.pick]===x.q.answer?"ok":"bad"}"></i>`).join("")}</div>${Q.type==="mission"?`<span class="hp" aria-label="${Q.hp} vidas">${"♥".repeat(Q.hp)}<s>${"♥".repeat(HP0-Q.hp)}</s></span>`:`<span class="chip">${Q.i+1}/${Q.items.length}</span>`}</div>
+ <div class="small mute">${title}${meta&&Q.type!=="mission"?" · "+esc(meta.n.name):""}</div>
+ <div class="qtext">${esc(q.q)}</div>`;
+ it.order.forEach((oi,p)=>{let c="";if(answered){if(sim){if(p===it.pick)c="sel"}else if(oi===q.answer)c="ok";else if(p===it.pick)c="bad"}
+  h+=`<button class="opt ${c}" data-ans="${p}" ${answered&&!sim?"disabled":""}><span class="L">${"ABCDE"[p]}</span><span>${esc(q.options[oi])}</span></button>`});
+ if(!answered&&!sim){h+=it.hint?`<div class="fb small"><b class="gold">Dica:</b> ${esc(q.hint)}</div>`:`<button class="btn ghost" data-hint="1">Pedir dica (vale metade do XP)</button>`}
+ if(answered&&!sim){const ok=it.order[it.pick]===q.answer;
+  h+=`<div class="fb"><b class="${ok?"okc":"badc"}">${ok?`Acertou! +${it.gain} XP${it.crit?" (crítico de combo)":""}`:"Errou. "+(Q.type==="mission"?"Perdeu 1 vida e o inimigo foi marcado para revanche.":"O inimigo continua marcado.")}</b><div style="margin-top:6px">${esc(q.exp)}</div>${q.src&&q.src!=="autoral"?`<div class="small mute" style="margin-top:6px">Fonte: ${esc(q.src)}</div>`:""}</div>`}
+ if(answered)h+=`<button class="btn big" data-next="1">${Q.i+1<Q.items.length&&Q.hp>0?"Próxima":"Ver resultado"}</button>`;
+ else if(sim&&Q.i>0)h+=`<button class="btn ghost" data-prev="1">Anterior</button>`;
+ if(sim&&answered&&Q.i>0)h+=` <button class="btn ghost" data-prev="1" style="margin-top:8px">Anterior</button>`;
+ return h+`</div>`}
+function answer(p){const it=Q.items[Q.i];if(Q.type==="sim"){it.pick=p;render();return}
+ if(it.pick!==null)return;it.pick=p;const q=it.q,ok=it.order[p]===q.answer;
+ const s=S.q[q.id]||(S.q[q.id]={n:0,ok:0,last:0,t:0});s.n++;s.t=Date.now();s.last=ok?1:0;
+ if(ok){s.ok++;Q.ok++;Q.combo++;let g=Q.type==="revanche"?XP_REV:it.hint?XP_HINT:XP_OK;if(Q.combo%3===0){g+=XP_COMBO;it.crit=true}it.gain=g;Q.xp+=g;S.xp+=g;if(Q.type==="revanche")delete S.marked[q.id]}
+ else{Q.combo=0;S.marked[q.id]=1;if(Q.type==="mission")Q.hp--}
+ save();render()}
+function next(){if(Q.i+1<Q.items.length&&Q.hp>0){Q.i++;Q.fresh=true;render();return}finish()}
+function finish(){const t=Date.now();
+ if(Q.type==="sim"){const parts={};let nota=0;Q.items.forEach(it=>{const ok=it.pick!==null&&it.order[it.pick]===it.q.answer;const s=S.q[it.q.id]||(S.q[it.q.id]={n:0,ok:0,last:0,t:0});if(it.pick!==null){s.n++;s.t=t;s.last=ok?1:0;if(ok)s.ok++;else S.marked[it.q.id]=1}
+   const g=parts[it.g]||(parts[it.g]={ok:0,n:0});g.n++;if(ok){g.ok++;Q.ok++;nota+=GROUPS[it.g].v}});
+  Q.nota=Math.round(nota*100)/100;Q.parts=parts;Q.xp=Q.ok*5;S.xp+=Q.xp;S.sims.push({t,nota:Q.nota,ok:Q.ok,n:Q.items.length,min:Math.round((t-Q.t0)/6e4)});
+  S.log.push({t,type:"sim",ok:Q.ok,n:Q.items.length,xp:Q.xp,nota:Q.nota})}
+ else if(Q.type==="mission"){const n=Q.node,key=n.id+"#"+Q.k,m=S.m[key]||(S.m[key]={best:0,n:0,pass:false,t:0});Q.pass=Q.hp>0;m.n++;m.t=t;m.best=Math.max(m.best,Q.ok);if(Q.pass)m.pass=true;
+  S.log.push({t,type:"mission",r:n.region.id,node:n.id,k:Q.k,ok:Q.ok,n:Q.items.length,xp:Q.xp,pass:Q.pass})}
+ else S.log.push({t,type:"revanche",ok:Q.ok,n:Q.items.length,xp:Q.xp});
+ Q.done=true;Q.up=level(S.xp).n>Q.lvl;save();go("result")}
+function vResult(){const L=level(S.xp);let h=`<div class="quiz stack">`;
+ if(Q.type==="sim"){const ok=Q.nota>=5;h+=`<div class="card stack" style="text-align:center"><div class="mute">Prova Final</div><h1 style="font-size:3rem" class="${ok?"okc":"badc"}">${Q.nota.toFixed(2).replace(".",",")}</h1><div>${ok?"Acima da nota mínima de 5,00. Aprovado neste simulado.":"Abaixo da nota mínima de 5,00. Os erros foram marcados para revanche."}</div><div class="small mute">${Q.ok} de ${Q.items.length} acertos · +${Q.xp} XP${Q.missing?" · banco ainda incompleto em alguma disciplina":""}</div></div>
+  <div class="card"><table><tr><th>Disciplina</th><th class="n">Acertos</th><th class="n">Pontos</th></tr>${Object.keys(Q.parts).map(g=>`<tr><td>${esc(GROUPS[g].name)}</td><td class="n">${Q.parts[g].ok}/${Q.parts[g].n}</td><td class="n">${(Q.parts[g].ok*GROUPS[g].v).toFixed(2).replace(".",",")}</td></tr>`).join("")}</table></div>
+  <div class="card stack"><h3>Gabarito comentado</h3>${Q.items.map((it,j)=>{const ok=it.pick!==null&&it.order[it.pick]===it.q.answer;return `<div class="small"><b class="${ok?"okc":"badc"}">${j+1}. ${ok?"Certa":it.pick===null?"Em branco":"Errada"}</b> ${esc(it.q.q)}<br><span class="mute">Resposta: ${esc(it.q.options[it.q.answer])}. ${esc(it.q.exp)}</span></div>`}).join("")}</div>`}
+ else{const miss=Q.type==="mission";h+=`<div class="card stack" style="text-align:center"><div class="mute">${miss?esc(Q.node.region.name)+" · "+esc(Q.node.name):"Modo revanche"}</div>
+  <h1 class="${miss&&!Q.pass?"badc":"okc"}">${miss?(Q.pass?(Q.ok===Q.items.length?"Missão perfeita":"Missão vencida"):"Sem vidas. Tente de novo."):"Revanche encerrada"}</h1>
+  <div style="font-size:1.6rem"><b>${Q.ok}</b> de ${Q.items.length} · <span class="gold">+${Q.xp} XP</span></div>
+  <div class="small mute">${markedIds().length} inimigos marcados para revanche</div></div>`}
+ if(Q.up)h+=`<div class="card" style="text-align:center;border-color:var(--gold)"><b class="gold">Subiu de nível!</b><br>Nível ${L.n} · ${esc(L.title)}</div>`;
+ const loot=S.loot.filter(l=>S.xp>=l.xp&&!S.claimed[l.id]);if(loot.length)h+=`<div class="card"><b class="gold">Recompensa liberada:</b> ${loot.map(l=>esc(l.desc)).join(" · ")}<br><span class="small mute">Resgate na aba Perfil.</span></div>`;
+ const sug=suggestion();
+ h+=`<div class="stack">${Q.type==="mission"&&!Q.pass?`<button class="btn big" data-play="${Q.node.id}#${Q.k}">Tentar de novo</button>`:sug?`<button class="btn big" data-play="${sug.n.id}#${sug.k}">Próxima missão<br><span class="small" style="font-weight:500">${esc(sug.n.name)} · missão ${sug.k+1}</span></button>`:""}
+ ${markedIds().length?`<button class="btn ghost big" data-rev="">Revanche (${markedIds().length})</button>`:""}
+ <button class="btn ghost big" data-go="${Q.type==="mission"?"region/"+Q.node.region.id:"map"}">${Q.type==="mission"?"Voltar à trilha":"Voltar ao mapa"}</button></div></div>`;return h}
+
+/* ---------- revanche, prova final, progresso, perfil ---------- */
+function vRevanche(){const ids=markedIds();let h=`<div class="stack" style="max-width:760px;margin:0 auto"><div class="card stack"><h1>Modo revanche</h1><div class="mute">Cada erro vira um inimigo marcado. Acerte na revanche para eliminá-lo (+${XP_REV} XP).</div>${ids.length?`<button class="btn big" data-rev="">Enfrentar ${Math.min(PER,ids.length)} de ${ids.length} inimigos</button>`:`<div class="okc">Nenhum inimigo marcado.</div>`}</div>`;
+ if(ids.length){h+=`<div class="card"><table><tr><th>Região</th><th class="n">Inimigos</th><th></th></tr>`+REGIONS.map(r=>{const c=ids.filter(id=>QBY[id].r===r).length;return c?`<tr><td>${esc(r.name)}<div class="small mute">${esc(r.disc)}</div></td><td class="n">${c}</td><td class="n"><button class="btn ghost small" data-rev="${r.id}" style="padding:7px 12px">Lutar</button></td></tr>`:""}).join("")+`</table></div>`}
+ return h+`</div>`}
+function vSim(){const tot=Object.keys(QBY).length;return `<div class="stack" style="max-width:760px;margin:0 auto"><div class="card stack"><h1>Prova Final</h1><div class="mute">Simulado no formato do Edital 011/2026: 40 questões sorteadas, sem dica e sem correção durante a prova. A nota usa os pesos reais e a mínima para aprovação é 5,00. A prova de verdade dura 3 horas.</div>
+ <table><tr><th>Disciplina</th><th class="n">Questões</th><th class="n">Valor</th></tr>${Object.values(GROUPS).map(g=>`<tr><td>${g.name}</td><td class="n">${g.n}</td><td class="n">${g.v.toFixed(2).replace(".",",")}</td></tr>`).join("")}</table>
+ <button class="btn big" data-sim="1" ${tot?"":"disabled"}>Começar simulado</button></div>
+ ${S.sims.length?`<div class="card"><h3>Histórico</h3><table><tr><th>Data</th><th class="n">Acertos</th><th class="n">Tempo</th><th class="n">Nota</th></tr>${S.sims.slice().reverse().map(x=>`<tr><td>${fmtD(x.t)}</td><td class="n">${x.ok}/${x.n}</td><td class="n">${x.min} min</td><td class="n ${x.nota>=5?"okc":"badc"}"><b>${x.nota.toFixed(2).replace(".",",")}</b></td></tr>`).join("")}</table></div>`:""}</div>`}
+function vProg(){const all=REGIONS.map(r=>[r,regionStat(r)]);const T=all.reduce((a,[,s])=>({seen:a.seen+s.seen,total:a.total+s.total,passed:a.passed+s.passed,tot:a.tot+s.tot,ans:a.ans+s.ans,hit:a.hit+s.hit}),{seen:0,total:0,passed:0,tot:0,ans:0,hit:0});
+ const per={};S.log.forEach(l=>{const k=dkey(l.t);per[k]=(per[k]||0)+1});const today=dkey(new Date());
+ let cal=`<div class="cal"><span></span>${["D","S","T","Q","Q","S","S"].map(d=>`<span style="text-align:center">${d}</span>`).join("")}`;
+ for(let w=0;w<9;w++){cal+=`<span>S${w+1}</span>`;for(let d=0;d<7;d++){const dt=new Date(START);dt.setDate(dt.getDate()+w*7+d);const k=dkey(dt),c=per[k]||0;cal+=`<span class="d ${c>=6?"l3":c>=3?"l2":c?"l1":""} ${k===today?"today":""}" title="${fmtD(dt)}: ${c} sessões">${dt.getDate()}</span>`}}
+ cal+=`<span>Prova</span><span class="d exam" title="21/02/2027">21</span></div>`;
+ const byDay={};S.log.slice().reverse().slice(0,120).forEach(l=>{(byDay[dkey(l.t)]||(byDay[dkey(l.t)]=[])).push(l)});
+ const line=l=>{if(l.type==="sim")return `Prova Final · nota ${l.nota.toFixed(2).replace(".",",")} · ${l.ok}/${l.n}`;if(l.type==="revanche")return `Revanche · ${l.ok}/${l.n} eliminados`;const n=NODE[l.node];return `${n?esc(n.region.name)+" · "+esc(n.name):"Missão"} · missão ${l.k+1} · ${l.ok}/${l.n}${l.pass?"":" (sem vidas)"}`};
+ return `<div class="stack"><div class="card stack"><h1>Por onde já passei</h1>
+ <div class="row"><span class="chip"><b>${T.seen}</b> de ${T.total} questões vistas</span><span class="chip"><b>${T.passed}</b> de ${T.tot} missões vencidas</span><span class="chip">acerto geral <b>${pct(T.hit,T.ans)}%</b></span><span class="chip">sequência <b>${streak()}</b> dias</span></div>
+ <div class="bar"><i style="width:${pct(T.seen,T.total)}%"></i></div></div>
+ <div class="card" style="overflow-x:auto"><table><tr><th>Região</th><th>Trilha percorrida</th><th class="n">Vistas</th><th class="n">Acerto</th></tr>${all.map(([r,s])=>`<tr data-go="region/${r.id}" style="cursor:pointer"><td><b style="color:${r.color}">${esc(r.name)}</b><div class="small mute">${esc(r.disc)}</div></td><td style="min-width:90px"><div class="bar"><i style="width:${s.p}%"></i></div><span class="small mute">${s.passed}/${s.tot} missões</span></td><td class="n">${s.seen}/${s.total}</td><td class="n">${s.ans?pct(s.hit,s.ans)+"%":"—"}</td></tr>`).join("")}</table></div>
+ <div class="card stack"><h3>Calendário da campanha</h3>${cal}<div class="small mute">Cada quadrado é um dia; quanto mais verde, mais sessões. Contorno dourado = hoje.</div></div>
+ <div class="card stack"><h3>Diário de viagem</h3>${Object.keys(byDay).length?Object.keys(byDay).map(k=>`<div><b>${k.split("-").reverse().join("/")}</b> <span class="small mute">+${byDay[k].reduce((a,l)=>a+(l.xp||0),0)} XP</span>${byDay[k].map(l=>`<div class="small mute">${line(l)}</div>`).join("")}</div>`).join(""):`<div class="mute">Nenhuma sessão registrada ainda.</div>`}</div></div>`}
+function vPerfil(){const L=level(S.xp);return `<div class="stack" style="max-width:760px;margin:0 auto"><div class="card stack"><h1>Nível ${L.n} · ${esc(L.title)}</h1><div class="bar"><i style="width:${L.p}%"></i></div><div class="small mute">${S.xp} XP${L.hi?` · faltam ${L.hi-S.xp} XP para ${esc(LEVELS[L.n][1])}`:""}</div>
+ <div class="small mute">Acerto sem dica +${XP_OK} XP · com dica +${XP_HINT} XP · a cada 3 acertos seguidos +${XP_COMBO} XP · 3 vidas por missão.</div></div>
+ <div class="card stack"><h3>Recompensas</h3>${S.loot.slice().sort((a,b)=>a.xp-b.xp).map(l=>{const can=S.xp>=l.xp,cl=S.claimed[l.id];return `<div class="mission"><div class="grow"><b>${esc(l.desc)}</b><div class="small mute">${l.xp} XP${cl?" · resgatada em "+fmtD(cl):""}</div></div>${cl?`<span class="okc small">Resgatada</span>`:`<button class="btn" data-claim="${l.id}" ${can?"":"disabled"}>${can?"Resgatar":"Bloqueada"}</button>`}<button class="btn ghost small" data-delloot="${l.id}" style="padding:7px 10px" aria-label="Remover recompensa">Remover</button></div>`}).join("")}
+ <div class="row"><input type="text" id="ld" placeholder="Nova recompensa" class="grow"><input type="number" id="lx" placeholder="XP" style="width:90px"><button class="btn ghost" data-addloot="1">Adicionar</button></div></div>
+ <div class="card stack"><h3>Levar o progresso para outro aparelho</h3><div class="small mute">O progresso fica salvo neste navegador. Para passar do computador para o Android (ou o contrário), copie o código aqui e cole no outro aparelho.</div>
+ <div class="row"><button class="btn ghost" data-exp="1">Gerar código</button><button class="btn ghost" data-imp="1">Carregar código colado</button></div><textarea id="bk" placeholder="O código de progresso aparece aqui. Para importar, cole o código e toque em Carregar."></textarea></div>
+ <div class="card stack"><h3>Recomeçar</h3><button class="btn ghost" data-reset="1">Apagar todo o progresso deste aparelho</button></div>
+ <div class="small mute">Banco: ${Object.keys(QBY).length} questões em ${Object.keys(NODE).length} nós de trilha. Questões autorais podem conter erro: confira no texto da lei ou da norma quando a explicação parecer estranha.</div></div>`}
+
+/* ---------- eventos ---------- */
+document.addEventListener("click",e=>{const t=e.target.closest("[data-go],[data-play],[data-ans],[data-hint],[data-next],[data-prev],[data-quit],[data-rev],[data-sim],[data-claim],[data-addloot],[data-delloot],[data-exp],[data-imp],[data-reset]");if(!t)return;const d=t.dataset;
+ if(t.disabled)return;
+ if(d.play){const[a,k]=d.play.split("#");startMission(a,+k)}
+ else if(d.go!==undefined)go(d.go);
+ else if(d.ans!==undefined)answer(+d.ans);
+ else if(d.hint){Q.items[Q.i].hint=true;render()}
+ else if(d.next)next();
+ else if(d.prev){Q.i--;render()}
+ else if(d.quit){if(confirm(Q.type==="sim"?"Sair e descartar este simulado?":"Sair da missão? O que você já respondeu fica registrado.")){const back=Q.type==="mission"?"node/"+Q.node.id:"map";Q=null;go(back)}}
+ else if(d.rev!==undefined)startRevanche(d.rev);
+ else if(d.sim)startSim();
+ else if(d.claim){S.claimed[d.claim]=Date.now();save();render();toast("Recompensa resgatada. Aproveite sem culpa.")}
+ else if(d.addloot){const desc=$("#ld").value.trim(),xp=parseInt($("#lx").value,10);if(desc&&xp>0){S.loot.push({id:"c"+Date.now(),desc,xp});save();render()}else toast("Informe a recompensa e o XP")}
+ else if(d.delloot){S.loot=S.loot.filter(l=>l.id!==d.delloot);save();render()}
+ else if(d.exp){const b=$("#bk");b.value=btoa(unescape(encodeURIComponent(JSON.stringify(S))));b.select();if(navigator.clipboard)navigator.clipboard.writeText(b.value).then(()=>toast("Código copiado"),()=>{})}
+ else if(d.imp){try{const o=JSON.parse(decodeURIComponent(escape(atob($("#bk").value.trim()))));if(typeof o.xp!=="number"||!o.q)throw 0;if(confirm("Substituir o progresso deste aparelho pelo código colado?")){S=Object.assign(def(),o);save();render();toast("Progresso carregado")}}catch(x){toast("Código inválido")}}
+ else if(d.reset){if(confirm("Apagar todo o progresso deste aparelho? Não dá para desfazer.")){S=def();save();render()}}
+});
+document.addEventListener("keydown",e=>{const el=e.target.closest&&e.target.closest(".mapnode");if(el&&(e.key==="Enter"||e.key===" ")){e.preventDefault();go(el.dataset.go);return}
+ if(route().v!=="quiz"||!Q||e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA")return;const it=Q.items[Q.i];
+ const k=e.key.toLowerCase(),idx="abcde".indexOf(k)>=0?"abcde".indexOf(k):"12345".indexOf(k);
+ if(idx>=0&&idx<it.order.length&&(it.pick===null||Q.type==="sim"))answer(idx);
+ else if(e.key==="Enter"&&it.pick!==null){e.preventDefault();next()}});
+if(route().v==="quiz"||route().v==="result")history.replaceState(null,"","#/map");
+render();
+let wasNarrow=innerWidth<700;addEventListener("resize",()=>{const n=innerWidth<700;if(n!==wasNarrow){wasNarrow=n;if(route().v==="map")render()}});
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
