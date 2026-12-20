@@ -978,5 +978,88 @@ RPG.add("federal", [
         src: "autoral"
       }
     ]
+  },
+  {
+    id: "federal-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais da prova FURB de 2026 (Edital 001/2026) sobre legislação federal urbanística. A banca cobra, em afirmativas V ou F, o Estatuto da Cidade (instrumentos compulsórios, preempção, EIV), a Lei 6.766/1979 (competência dos Estados) e a Lei 13.465/2017 (Reurb).",
+    questions: [
+      {
+        id: "federal-provas-furb-1",
+        q: "Imóveis urbanos não edificados, subutilizados ou não utilizados, situados em áreas dotadas de infraestrutura, podem ser alvo de três instrumentos do Estatuto da Cidade (Lei n.º 10.257/2001): parcelamento, edificação ou utilização compulsórios; IPTU progressivo no tempo; e desapropriação com pagamento em títulos da dívida pública. Registre V, para verdadeira, e F, para falsa: I. A aplicação do parcelamento, edificação ou utilização compulsórios depende de lei municipal específica, a qual deve fixar as condições e os prazos para implementação da obrigação. II. Considera-se subutilizado o imóvel cujo aproveitamento seja inferior ao mínimo definido no plano diretor ou em legislação dele decorrente. III. A aplicação do IPTU progressivo no tempo ocorre mediante elevação da alíquota pelo prazo de dez anos consecutivos, tendo como limite máximo 20% do valor venal do imóvel. IV. Decorrido o prazo mínimo de dez anos de cobrança do IPTU progressivo no tempo, sem que o proprietário tenha cumprido a obrigação, o poder público municipal deve proceder à desapropriação do imóvel, com pagamento em títulos da dívida pública. Assinale a sequência correta:",
+        options: [
+          "V − V − F − F.",
+          "V − F − V − F.",
+          "F − V − F − V.",
+          "V − V − V − V.",
+          "F − F − F − F."
+        ],
+        answer: 0,
+        hint: "Confira o prazo e a alíquota máxima do IPTU progressivo e o momento em que a desapropriação é facultada.",
+        exp: "I e II estão corretas (arts. 5º e 5º, §1º). III é falsa: a alíquota progressiva é aplicada por cinco anos consecutivos, com limite de 15%. IV é falsa: após cinco anos de cobrança sem cumprimento, o Município mantém a cobrança pela alíquota máxima até que a obrigação seja atendida (art. 7º, § 2º) e pode desapropriar com pagamento em títulos (art. 8º), sem prazo de dez anos.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 22 (resposta marcada na prova)"
+      },
+      {
+        id: "federal-provas-furb-2",
+        q: "A Lei Federal n.º 6.766/1979 dispõe que a aprovação de projetos de loteamento e desmembramento compete ao Município ou ao Distrito Federal, salvo em determinadas condições em que cabe aos Estados disciplinar a aprovação pelos Municípios. Analise as assertivas: I. Quando localizados em áreas de interesse especial, tais como as de proteção aos mananciais ou ao patrimônio cultural, histórico, paisagístico e arqueológico, assim definidas por legislação estadual ou federal. II. Quando o loteamento abranger área superior a 500.000 m². III. Quando localizados em área limítrofe do município, ou que pertença a mais de um município, nas regiões metropolitanas ou em aglomerações urbanas, definidas em lei estadual ou federal. É condição em que cabe aos Estados disciplinar a aprovação pelos Municípios o que se apresenta em:",
+        options: [
+          "II, apenas.",
+          "I e III, apenas.",
+          "I, II e III.",
+          "I, apenas.",
+          "II e III, apenas."
+        ],
+        answer: 1,
+        hint: "Um dos números da lei é maior do que o citado na assertiva II.",
+        exp: "Art. 13 da Lei 6.766/1979: cabe aos Estados disciplinar a aprovação quando houver interesse especial (I), área limítrofe ou de mais de um município em região metropolitana ou aglomeração urbana (III) ou loteamento com área superior a 1.000.000 m² (e não 500.000 m², como diz a II).",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 24 (resposta marcada na prova)"
+      },
+      {
+        id: "federal-provas-furb-3",
+        q: "Com base no Estatuto da Cidade (Lei Federal n.º 10.257/2001), analise as assertivas sobre o Estudo de Impacto de Vizinhança (EIV): I. Uma lei municipal específica deve definir os empreendimentos e atividades, públicos e privados, em área urbana sujeitos à elaboração de EIV, competindo ao poder público municipal conceder as licenças ou autorizações para construção, ampliação ou funcionamento de empreendimentos e atividades privadas, e ao poder público estadual conceder as licenças ou autorizações para empreendimentos e atividades públicas. II. O EIV deve avaliar os impactos negativos dos empreendimentos sobre a qualidade de vida da população, contemplando, no mínimo, quatro aspectos: uso e ocupação do solo; mobilidade urbana, geração de tráfego e demanda por transporte público; ventilação e iluminação; e paisagem urbana e patrimônio natural e cultural. III. A elaboração do EIV não substitui a realização e a aprovação do Estudo Prévio de Impacto Ambiental (EIA), requeridas nos termos da legislação ambiental, devendo o EIV permanecer disponível para consulta por qualquer interessado no órgão competente do Poder Público municipal. É correto o que se afirma em:",
+        options: [
+          "I e II, apenas.",
+          "I, apenas.",
+          "I, II e III.",
+          "III, apenas.",
+          "II e III, apenas."
+        ],
+        answer: 3,
+        hint: "O EIV é municipal: quem concede as licenças é o Município, e o rol de aspectos mínimos é maior que quatro.",
+        exp: "III é verdadeira (art. 37, parágrafo único, e art. 38). I é falsa: as licenças de empreendimentos sujeitos a EIV são concedidas pelo poder público municipal. II é falsa: o EIV deve contemplar, no mínimo, mais aspectos (adensamento populacional, equipamentos urbanos e comunitários, uso e ocupação do solo, valorização imobiliária, geração de tráfego, ventilação e iluminação, paisagem e patrimônio).",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 28 (resposta marcada na prova)"
+      },
+      {
+        id: "federal-provas-furb-4",
+        q: "Em determinado município, uma lei municipal, baseada no plano diretor, delimitou uma área urbana destinada à execução de projetos habitacionais de interesse social. O proprietário de um imóvel localizado nessa área notificou o Município acerca de sua intenção de aliená-lo, anexando proposta de compra assinada por terceiro interessado, na qual constam o preço, as condições de pagamento e o prazo de validade. No prazo legal, o poder público manifestou interesse em comprar o imóvel, exercendo preferência na sua aquisição. Nos termos do Estatuto da Cidade (Lei Federal n.º 10.257/2001), assinale o instrumento urbanístico que assegura, ao poder público, essa prerrogativa:",
+        options: [
+          "Direito de superfície.",
+          "Transferência do direito de construir.",
+          "Zonas especiais de interesse social.",
+          "Direito de preempção.",
+          "Desapropriação por interesse social, com pagamento em títulos da dívida pública."
+        ],
+        answer: 3,
+        hint: "O Município tem preferência na compra, em igualdade de condições com o terceiro.",
+        exp: "O direito de preempção (arts. 25 a 27 do Estatuto da Cidade) confere ao Município preferência para aquisição de imóvel urbano objeto de alienação onerosa entre particulares, em áreas delimitadas por lei municipal baseada no plano diretor.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 31 (resposta marcada na prova)"
+      },
+      {
+        id: "federal-provas-furb-5",
+        q: "A Regularização Fundiária Urbana (Reurb), de acordo com a Lei n.º 13.465/2017, abrange um conjunto de medidas jurídicas, urbanísticas, ambientais e sociais destinadas à incorporação de núcleos urbanos informais ao ordenamento territorial urbano e à titulação de seus ocupantes. Com base nas disposições dessa lei, assinale a alternativa correta:",
+        options: [
+          "Considera-se núcleo urbano informal aquele cuja ocupação seja irreversível, considerando critérios como tempo de ocupação, natureza das edificações, localização das vias de circulação e presença de equipamentos públicos.",
+          "A Reurb promovida mediante legitimação fundiária somente poderá ser aplicada a núcleos urbanos informais comprovadamente existentes até 22 de dezembro de 2016, desde que localizados em áreas públicas e condicionada à prévia regularização urbanística e ambiental integral do núcleo.",
+          "O projeto urbanístico de regularização fundiária deve conter, obrigatoriamente, a indicação das áreas ocupadas, do sistema viário e das unidades imobiliárias, e das obras de infraestrutura essencial, quando necessárias, sendo dispensada a identificação de áreas já usucapidas existentes.",
+          "Consideram-se obras de infraestrutura essencial três equipamentos: sistema de abastecimento de água potável, coletivo ou individual; sistema de coleta e tratamento do esgotamento sanitário, coletivo ou individual; e rede de energia elétrica domiciliar, os quais devem ser implantados antes da conclusão da Reurb.",
+          "A Reurb compreende duas modalidades: Reurb de Interesse Social (Reurb-S) e Reurb de Interesse Específico (Reurb-E), sendo a Reurb-S aplicável aos núcleos urbanos informais ocupados predominantemente por população de baixa renda, assim declarados em ato do Poder Executivo municipal."
+        ],
+        answer: 4,
+        hint: "São duas modalidades: uma para população de baixa renda e outra para os demais casos.",
+        exp: "A Reurb tem duas modalidades: Reurb-S (interesse social, população de baixa renda declarada em ato do Poder Executivo municipal) e Reurb-E (interesse específico). As demais alternativas trazem erros: núcleo informal não é o de ocupação irreversível (esse é o núcleo consolidado), a legitimação fundiária não se restringe a áreas públicas nem exige regularização integral prévia, o projeto deve identificar áreas já usucapidas e a infraestrutura essencial pode ser implantada após a Reurb.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 42 (resposta marcada na prova)"
+      }
+    ]
   }
 ]);

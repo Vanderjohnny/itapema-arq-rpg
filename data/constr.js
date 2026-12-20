@@ -1428,5 +1428,103 @@ RPG.add("constr", [
         src: "autoral"
       }
     ]
+  },
+  {
+    id: "constr-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais de construção das provas FURB de Bombinhas 2024, Blumenau 2021 e Edital 005/2023. A banca cobra sistemas construtivos (alvenaria estrutural, light steel frame), regras do canteiro de obras (NR-18 e NR-24) e noções de saneamento.",
+    questions: [
+      {
+        id: "constr-provas-furb-1",
+        q: "Marque a alternativa que corresponde ao sistema construtivo em que os elementos estruturais, geralmente blocos de concreto, também servem de vedação. Ou seja, as próprias paredes suportam as cargas da edificação e fazem seu fechamento:",
+        options: [
+          "Steel frame.",
+          "Alvenaria estrutural.",
+          "Wood frame.",
+          "Alvenaria convencional.",
+          "Concreto pré-moldado."
+        ],
+        answer: 1,
+        hint: "Paredes que fazem as duas funções: carregar e vedar.",
+        exp: "Na alvenaria estrutural, as paredes (em geral de blocos de concreto ou cerâmicos) dispensam pilares e vigas e funcionam ao mesmo tempo como estrutura e vedação.",
+        src: "FURB Bombinhas 2024, questão 34 (gabarito oficial)"
+      },
+      {
+        id: "constr-provas-furb-2",
+        q: "Analise as afirmações acerca das áreas de vivência em um canteiro de obras: I. Em canteiros de obras, deve existir um ambulatório quando se tratar de frentes de trabalho com 50 (cinquenta) ou mais trabalhadores. II. As instalações sanitárias em canteiros de obras devem ter paredes de material resistente e lavável, podendo ser de madeira. III. Os lavatórios em canteiros de obras devem ser individuais ou coletivos, tipo calha. Entre as afirmativas anteriores, quais estão CORRETAS?",
+        options: [
+          "Apenas II e III.",
+          "Apenas I e III.",
+          "Apenas I e II.",
+          "I, II e III.",
+          "Apenas III."
+        ],
+        answer: 1,
+        hint: "Uma das três foi considerada incorreta pela banca: a que trata das paredes.",
+        exp: "Gabarito da banca: I e III corretas (ambulatório com 50 ou mais trabalhadores; lavatórios individuais ou coletivos tipo calha). A banca considerou a afirmação II incorreta.",
+        src: "FURB Blumenau 2021, questão 27 (gabarito oficial)"
+      },
+      {
+        id: "constr-provas-furb-3",
+        q: "O sistema construtivo em Light Steel Frame (LSF) tem crescido nos últimos anos no Brasil. Analise as afirmações: I. Na face de fora, paredes externas do LSF, costuma-se adotar uma camada de chapas OSB seguidas de uma camada de placa de gesso. II. A fundação do tipo radier não deve ser adotada em casas térreas de LSF devido às cargas altas que o sistema possui. III. O LSF tem uma velocidade de construção superior a métodos tradicionais como alvenaria e concreto. IV. Geralmente os isolamentos térmicos em paredes de LSF são executados com lãs de vidro ou rocha. Quais estão CORRETAS?",
+        options: [
+          "IV, apenas.",
+          "I e II, apenas.",
+          "II e III, apenas.",
+          "III e IV, apenas.",
+          "I, II, III e IV."
+        ],
+        answer: 3,
+        hint: "O LSF é leve: o radier é adequado, e a obra é rápida e a seco.",
+        exp: "III e IV são corretas: o LSF é industrializado e rápido, e o isolamento das paredes é feito com lã de vidro ou de rocha. II é falsa porque o sistema é leve e o radier é solução comum. I é falsa porque, na face externa, o OSB recebe membrana e placa cimentícia, e não placa de gesso.",
+        src: "FURB Blumenau 2021, questão 43 (gabarito oficial)"
+      },
+      {
+        id: "constr-provas-furb-4",
+        q: "Sobre o sistema de saneamento residencial que possui, em sua composição, fossa séptica para tratamento de esgoto doméstico, analise as asserções: I. Em fossas sépticas, o período de detenção dos despejos não deve ser superior a 5 anos. PORQUE II. Acima deste período, torna-se impossível remover o lodo, independentemente da técnica adotada. A respeito das asserções I e II, assinale a alternativa CORRETA:",
+        options: [
+          "A asserção I é uma proposição verdadeira, e a II, falsa.",
+          "As asserções I e II são proposições falsas.",
+          "A asserção I é uma proposição falsa, e a II, verdadeira.",
+          "As asserções I e II são proposições verdadeiras, e a II justifica a I.",
+          "As asserções I e II são proposições verdadeiras, mas a II não justifica a I."
+        ],
+        answer: 1,
+        hint: "Anos é a escala do lodo acumulado, não do tempo que o despejo fica na fossa.",
+        exp: "Gabarito da banca: as duas asserções são falsas. O despejo permanece na fossa por horas ou dias; o intervalo de anos se refere à limpeza do lodo acumulado, e o lodo pode ser removido por limpeza periódica.",
+        src: "FURB Blumenau 2021, questão 44 (gabarito oficial)"
+      },
+      {
+        id: "constr-provas-furb-5",
+        q: "Entre as alternativas a seguir, assinale a CORRETA no que se refere ao sistema construtivo em alvenaria estrutural:",
+        options: [
+          "Além dos blocos padrão, o sistema de alvenaria estrutural cerâmica possui blocos especiais como, por exemplo, canaletas U.",
+          "As paredes em alvenaria estrutural têm função de vedação, apoiando-se na estrutura principal de concreto armado.",
+          "Em alvenaria estrutural, os blocos utilizados devem ser de concreto e sílico-calcáreos.",
+          "Os blocos de alvenaria estrutural possuem dimensões não padronizadas por norma.",
+          "O sistema construtivo de alvenaria estrutural pode ser implantado em qualquer projeto arquitetônico sem necessitar de nenhuma alteração na modulação dos cômodos."
+        ],
+        answer: 0,
+        hint: "Existem peças complementares ao bloco comum, como as canaletas.",
+        exp: "A alvenaria estrutural trabalha com blocos padrão e blocos especiais (canaleta U, compensadores etc.). As demais alternativas erram: a parede é estrutural, os blocos podem ser cerâmicos também, as dimensões são normalizadas e o projeto exige modulação.",
+        src: "FURB Blumenau 2021, questão 47 (gabarito oficial)"
+      },
+      {
+        id: "constr-provas-furb-6",
+        q: "Em relação à NR 24 sobre chuveiros, será exigido, para cada grupo de trabalhadores ou fração, 1 (um) chuveiro para cada: I. ______ trabalhadores, nas atividades laborais em que haja exposição e manuseio de material infectante, substâncias tóxicas, irritantes ou aerodispersóides que impregnem a pele e as roupas do trabalhador. II. ______ trabalhadores, nas atividades laborais em que haja contato com substâncias que provoquem deposição de poeiras que impregnem a pele e as roupas do trabalhador, que exijam esforço físico ou em que os trabalhadores sejam submetidos a condições ambientais de calor intenso. Assinale a alternativa que preenche corretamente as lacunas:",
+        options: [
+          "I = 15 e II = 25.",
+          "I = 5 e II = 20.",
+          "I = 5 e II = 10.",
+          "I = 10 e II = 20.",
+          "I = 15 e II = 30."
+        ],
+        answer: 3,
+        hint: "A atividade mais insalubre (infectante, tóxica) tem proporção menor de trabalhadores por chuveiro.",
+        exp: "Gabarito da banca: 1 chuveiro para cada 10 trabalhadores nas atividades com material infectante, tóxico ou irritante (I) e 1 para cada 20 nas demais atividades listadas (II).",
+        src: "FURB Edital 005/2023, questão 12 (gabarito oficial)"
+      }
+    ]
   }
 ]);

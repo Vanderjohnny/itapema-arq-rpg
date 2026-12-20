@@ -986,5 +986,73 @@ RPG.add("portugues", [
         src: "autoral"
       }
     ]
+  },
+  {
+    id: "portugues-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais de Língua Portuguesa das provas FURB de 2026 (Edital 001/2026), Blumenau 2021 e Edital 005/2023. A banca cobra concordância, ortografia e hífen, crase e classificação de tipo e gênero textual, quase sempre com excertos curtos e afirmativas para julgar.",
+    questions: [
+      {
+        id: "portugues-provas-furb-1",
+        q: "Analise as sentenças quanto à concordância dos verbos destacados: I. Tanto o malabarismo quanto a palhaçaria SÃO práticas da arte circense. II. FAZ parte da cultura brasileira não só o cinema como o circo. III. O circo, com seus artistas, LUTOU para que a arte fosse reconhecida como manifestação da cultura brasileira. IV. Nem o circo nem o grafite DEVERIAM ser excluídos do reconhecimento como arte popular no Brasil. Está correta a concordância dos verbos destacados em:",
+        options: [
+          "I e II, apenas.",
+          "IV, apenas.",
+          "I, II e III, apenas.",
+          "I, II, III e IV.",
+          "III e IV, apenas."
+        ],
+        answer: 3,
+        hint: "Verifique cada sujeito: composto, correlação e sujeito simples.",
+        exp: "Gabarito da banca: as quatro concordâncias estão corretas. Em I, a correlação \"tanto... quanto\" forma sujeito composto (plural). Em II, o verbo, anteposto ao sujeito composto, pode concordar com o termo mais próximo. Em III, o sujeito é \"O circo\" (singular). Em IV, \"nem... nem\" com sujeito anteposto admite o plural.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 5 (resposta marcada na prova)"
+      },
+      {
+        id: "portugues-provas-furb-2",
+        q: "Complete as lacunas com a grafia correta quanto à ortografia e ao uso do hífen: \"Autora de obras diversas em gênero, em forma, que vão da crônica ao ensaio, passando pela dramaturgia e por livros ______ [...]. Entre as publicações recentes, destacam-se Vamos falar de relações raciais?: Crônicas para debater o ______ [...] e a autora acaba de lançar a ______ Quando borboletas furiosas se tornam mulheres negras: Nós e os livros [...] situações frequentes de exploração e ______ das escritoras negras.\" Assinale a alternativa que completa, correta e respectivamente, as lacunas:",
+        options: [
+          "Infanto-juvenis − anti-racismo − não-ficção − sub-alternização.",
+          "Infanto juvenis − anti racismo − não ficção − subalternização.",
+          "Infantojuvenis − anti-racismo − não ficção − su-balternização.",
+          "Infantojuvenis − antirracismo − não ficção − subalternização.",
+          "Infanto-juvenis − antirracismo − não-ficção − subalternização."
+        ],
+        answer: 3,
+        hint: "Prefixo terminado em vogal diante de r: não há hífen e o r dobra.",
+        exp: "Infantojuvenil e subalternização se escrevem sem hífen; antirracismo (anti + r) junta e dobra o r; \"não ficção\" é escrito sem hífen. Logo: infantojuvenis, antirracismo, não ficção, subalternização.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 8 (resposta marcada na prova)"
+      },
+      {
+        id: "portugues-provas-furb-3",
+        q: "Analise as afirmações sobre o trecho: \"Nas primeiras décadas da Colônia Blumenau, as construções tinham características comuns às encontradas em determinadas regiões da atual Alemanha.\" I. A vírgula após \"Nas primeiras décadas da Colônia Blumenau\" marca a antecipação de um adjunto adverbial de lugar. II. A palavra \"décadas\" pode ter como sinônimo \"decênios\". III. É obrigatório o uso do sinal indicativo de crase em \"às encontradas\". É correto o que se afirma em:",
+        options: [
+          "III, apenas.",
+          "I, apenas.",
+          "I e II, apenas.",
+          "II e III, apenas.",
+          "I e III, apenas."
+        ],
+        answer: 3,
+        hint: "\"Nas primeiras décadas\" indica quando, e não onde.",
+        exp: "I é falsa: \"Nas primeiras décadas...\" é adjunto adverbial de tempo. II é verdadeira: década e decênio equivalem a dez anos. III é verdadeira: \"comuns\" rege a preposição a, que se funde com o artigo de \"as encontradas\" (às [aquelas] encontradas).",
+        src: "FURB Blumenau 2021, questão 8 (gabarito oficial)"
+      },
+      {
+        id: "portugues-provas-furb-4",
+        q: "O texto \"Transição demográfica\" explica, com dados e argumentos, como a redução das taxas de mortalidade e de fecundidade ampliou a expectativa de vida e mudou o comportamento das populações. Considerando essas características, analise as asserções e a relação proposta entre elas: I. O texto pertence ao gênero notícia, pois tem a função de informar sobre um fato relevante acontecido na sociedade. PORQUE II. O tipo textual predominante no texto é o descritivo, pois há uma forte descrição do fenômeno da transição demográfica. Assinale a opção correta:",
+        options: [
+          "A asserção I é uma proposição verdadeira e a II é uma proposição falsa.",
+          "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+          "A asserção I é uma proposição falsa e a II é uma proposição verdadeira.",
+          "As asserções I e II são proposições verdadeiras e a II é uma justificativa correta da I.",
+          "As asserções I e II são proposições falsas."
+        ],
+        answer: 4,
+        hint: "Pense no que o texto faz: expõe e defende uma ideia com argumentos.",
+        exp: "Gabarito da banca: as duas asserções são falsas. O texto é um artigo de divulgação que expõe e argumenta (predomínio expositivo-argumentativo), e não uma notícia nem um texto predominantemente descritivo.",
+        src: "FURB Edital 005/2023, questão 2 (gabarito oficial)"
+      }
+    ]
   }
 ]);

@@ -1262,5 +1262,178 @@ RPG.add("acess", [
         "src": "autoral"
       }
     ]
+  },
+  {
+    id: "acess-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais sobre acessibilidade das provas FURB de 2026, Bombinhas 2024, Blumenau 2021 e Edital 005/2023. A banca cobra números da NBR 9050 (larguras, alturas, módulo de referência, corrimãos, percentuais de sanitários e assentos) e os princípios do desenho universal.",
+    questions: [
+      {
+        id: "acess-provas-furb-1",
+        q: "Ao projetar um posto de saúde, o arquiteto consultou a ABNT NBR 9050:2021 e verificou que, nos estabelecimentos de saúde, deve haver, no mínimo, ______ de sanitários acessíveis. Verificou também que, quando houver áreas de espera com assentos fixos, deve ser garantida a reserva de ______ desses assentos para pessoas obesas (P.O.), assegurando-se, no mínimo, ______ assento(s) com essas características. Assinale a alternativa que preenche corretamente as lacunas:",
+        options: [
+          "5% − 5% − um.",
+          "10% − 5% − dois.",
+          "10% − 10% − um.",
+          "5% − 10% − dois.",
+          "10% − 5% − um."
+        ],
+        answer: 4,
+        hint: "Os dois percentuais são diferentes entre si; o número mínimo de assentos é o menor possível.",
+        exp: "Gabarito da banca: 10% de sanitários acessíveis em estabelecimentos de saúde, 5% dos assentos fixos reservados a pessoas obesas e, no mínimo, um assento com essa característica.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 26 (resposta marcada na prova)"
+      },
+      {
+        id: "acess-provas-furb-2",
+        q: "Associe os princípios do Desenho Universal (ABNT NBR 9050:2021) às descrições, na ordem em que as descrições aparecem. Princípios: 1. Tolerância ao erro; 2. Uso simples e intuitivo; 3. Uso flexível; 4. Uso equitativo. Descrições: (a) atende a uma grande parte das preferências e habilidades das pessoas; (b) minimiza os riscos e as consequências adversas de ações acidentais ou não intencionais; (c) uso de fácil compreensão, dispensando experiência, conhecimento, habilidades linguísticas ou elevado nível de concentração; (d) permite o uso por diversas pessoas, independentemente de idade ou habilidade. Assinale a associação correta (a, b, c, d):",
+        options: [
+          "3 − 2 − 1 − 4.",
+          "4 − 2 − 1 − 3.",
+          "2 − 3 − 4 − 1.",
+          "4 − 1 − 2 − 3.",
+          "3 − 1 − 2 − 4."
+        ],
+        answer: 4,
+        hint: "Associe cada descrição ao nome do princípio: flexível, erro, simples, equitativo.",
+        exp: "(a) atender a muitas preferências e habilidades = uso flexível (3); (b) minimizar riscos de ações acidentais = tolerância ao erro (1); (c) fácil compreensão = uso simples e intuitivo (2); (d) uso por pessoas diversas = uso equitativo (4). Sequência: 3 − 1 − 2 − 4.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 27 (resposta marcada na prova)"
+      },
+      {
+        id: "acess-provas-furb-3",
+        q: "Segundo a ABNT NBR 9050:2021, quais são as larguras recomendadas para o deslocamento em linha reta de (A) um pedestre e uma pessoa em cadeira de rodas lado a lado e (B) duas pessoas em cadeiras de rodas lado a lado, respectivamente?",
+        options: [
+          "A: 1,20 m a 1,60 m − B: 1,60 m a 2,00 m.",
+          "A: 1,40 m a 1,50 m − B: 1,50 m a 1,60 m.",
+          "A: 1,40 m a 1,60 m − B: 1,60 m a 1,80 m.",
+          "A: 1,50 m a 1,80 m − B: 1,80 m a 2,00 m.",
+          "A: 1,20 m a 1,50 m − B: 1,50 m a 1,80 m."
+        ],
+        answer: 4,
+        hint: "Um pedestre ao lado de um cadeirante ocupa menos largura que dois cadeirantes.",
+        exp: "Pela norma, pedestre e pessoa em cadeira de rodas: 1,20 m a 1,50 m; duas pessoas em cadeiras de rodas: 1,50 m a 1,80 m.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 29 (resposta marcada na prova)"
+      },
+      {
+        id: "acess-provas-furb-4",
+        q: "Segundo a norma vigente de acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos (ABNT NBR 9050), qual alternativa corresponde à largura para deslocamento em linha reta de uma pessoa em cadeira de rodas?",
+        options: [
+          "0,60 m.",
+          "0,90 m.",
+          "1,50 m.",
+          "2,10 m.",
+          "1,20 m."
+        ],
+        answer: 1,
+        hint: "É a largura de uma única cadeira de rodas em linha reta, com folga.",
+        exp: "Para o deslocamento em linha reta de uma pessoa em cadeira de rodas, a ABNT NBR 9050 indica 0,90 m de largura.",
+        src: "FURB Bombinhas 2024, questão 29 (gabarito oficial)"
+      },
+      {
+        id: "acess-provas-furb-5",
+        q: "Em cinemas, teatros, auditórios e similares, o espaço destinado a pessoas em cadeira de rodas (P.C.R.) deve possuir as dimensões mínimas de:",
+        options: [
+          "1,20 m x 1,20 m.",
+          "0,80 m x 1,20 m.",
+          "0,80 m x 1,10 m.",
+          "1,00 m x 1,20 m.",
+          "0,90 m x 1,10 m."
+        ],
+        answer: 1,
+        hint: "É o módulo de referência (M.R.) da norma.",
+        exp: "O espaço para P.C.R. em locais de assento fixo corresponde ao módulo de referência da ABNT NBR 9050: 0,80 m x 1,20 m.",
+        src: "FURB Blumenau 2021, questão 23 (gabarito oficial)"
+      },
+      {
+        id: "acess-provas-furb-6",
+        q: "As mesas ou superfícies de trabalho, para serem consideradas acessíveis às pessoas em cadeira de rodas (P.C.R.), entre outros aspectos, devem possuir, assinale a alternativa CORRETA:",
+        options: [
+          "Ser localizadas em locais discretos e afastados de rotas acessíveis a fim de facilitar o acesso da P.C.R.",
+          "Tampo com altura máxima de 0,65 m e largura mínima de 0,50 m.",
+          "Profundidade livre mínima de 0,50 m, de modo que a P.C.R. tenha a possibilidade de avançar sob a mesa ou superfície.",
+          "Altura livre sob o tampo de, no mínimo, 0,80 m, exceto em situações em que o tampo possa ser removido.",
+          "Tampo com largura mínima de 1,20 m e altura entre 0,80 m e 1,00 m do piso acabado."
+        ],
+        answer: 2,
+        hint: "A pessoa precisa conseguir avançar com as pernas sob o tampo.",
+        exp: "Gabarito da banca: a alternativa correta é a que exige profundidade livre mínima sob a mesa (0,50 m), para que a pessoa em cadeira de rodas possa avançar sob a superfície de trabalho.",
+        src: "FURB Blumenau 2021, questão 28 (gabarito oficial)"
+      },
+      {
+        id: "acess-provas-furb-7",
+        q: "Na elaboração de um projeto de acessibilidade, para cadeiras de rodas, a largura mínima para a transposição de um obstáculo isolado com extensão acima de 0,40 m deve ser de:",
+        options: [
+          "1,10 m.",
+          "0,90 m.",
+          "0,80 m.",
+          "1,00 m.",
+          "0,95 m."
+        ],
+        answer: 1,
+        hint: "Até 0,40 m a largura é 0,80 m; acima disso, um pouco mais.",
+        exp: "Pela ABNT NBR 9050, obstáculos isolados de até 0,40 m de extensão admitem 0,80 m de largura; acima de 0,40 m, a largura mínima é 0,90 m.",
+        src: "FURB Blumenau 2021, questão 31 (gabarito oficial)"
+      },
+      {
+        id: "acess-provas-furb-8",
+        q: "Sob a ótica da acessibilidade dos semáforos de pedestres, os dispositivos de acionamento manual para travessia de pedestres devem situar-se entre:",
+        options: [
+          "0,80 m e 1,40 m de altura do piso acabado.",
+          "1,00 m e 1,20 m de altura do piso acabado.",
+          "1,10 m e 1,40 m de altura do piso acabado.",
+          "0,90 m e 1,40 m de altura do piso acabado.",
+          "0,80 m e 1,20 m de altura do piso acabado."
+        ],
+        answer: 4,
+        hint: "É a faixa de alcance manual confortável, a mesma de comandos em geral.",
+        exp: "A ABNT NBR 9050 indica altura entre 0,80 m e 1,20 m do piso acabado para o acionamento manual de travessia de pedestres.",
+        src: "FURB Blumenau 2021, questão 32 (gabarito oficial)"
+      },
+      {
+        id: "acess-provas-furb-9",
+        q: "Em um projeto de acessibilidade, as dimensões mínimas (largura e comprimento) da área para manobra de cadeiras de rodas com deslocamento de 180° devem ser:",
+        options: [
+          "1,50 m x 1,80 m.",
+          "1,60 m x 1,80 m.",
+          "1,60 m x 2,00 m.",
+          "1,50 m x 1,70 m.",
+          "1,50 m x 1,90 m."
+        ],
+        answer: 4,
+        hint: "A largura é 1,50 m; o comprimento é um pouco menor que 2,00 m.",
+        exp: "Para a rotação de 180° da cadeira de rodas, a ABNT NBR 9050 prevê área de 1,50 m x 1,90 m.",
+        src: "FURB Blumenau 2021, questão 41 (gabarito oficial)"
+      },
+      {
+        id: "acess-provas-furb-10",
+        q: "Analise as afirmações sobre mobiliários urbanos: I. O mobiliário urbano deve proporcionar ao usuário segurança e autonomia de uso. II. Deve-se projetar o mobiliário urbano de modo a não se constituir em obstáculo suspenso. III. O mobiliário urbano não deve possuir cantos vivos, arestas ou quaisquer outras saliências. Quais estão CORRETAS em termos de mobiliários urbanos acessíveis?",
+        options: [
+          "I, II e III.",
+          "Apenas III.",
+          "Apenas II e III.",
+          "Apenas I e II.",
+          "Apenas I e III."
+        ],
+        answer: 0,
+        hint: "Todas descrevem cuidados de segurança e de uso autônomo.",
+        exp: "As três afirmações correspondem às diretrizes da ABNT NBR 9050 para mobiliário urbano: segurança e autonomia, ausência de obstáculos suspensos e ausência de cantos vivos e arestas.",
+        src: "FURB Blumenau 2021, questão 42 (gabarito oficial)"
+      },
+      {
+        id: "acess-provas-furb-11",
+        q: "Segundo a NBR 9050, em escadas e rampas com largura igual ou superior a 2,40 m, a instalação de corrimãos deve atender, no mínimo, uma das condições a seguir, salvo escadas e rampas em rotas de fuga: I. Corrimãos laterais contínuos, em ambos os lados, com duas alturas de ______ e ______ do piso. II. Corrimão intermediário, duplo e com duas alturas, de ______ e ______ do piso, garantindo a largura mínima de passagem de 1,20 m. Assinale a alternativa que preenche corretamente as lacunas:",
+        options: [
+          "0,90 m − 1,10 m.",
+          "0,70 m − 1,10 m.",
+          "0,90 m − 1,00 m.",
+          "0,80 m − 1,00 m.",
+          "0,70 m − 0,92 m."
+        ],
+        answer: 4,
+        hint: "Uma altura para adultos em pé e outra mais baixa, para crianças e pessoas de baixa estatura.",
+        exp: "A ABNT NBR 9050 prevê corrimãos em duas alturas: 0,92 m e 0,70 m do piso.",
+        src: "FURB Edital 005/2023, questão 7 (gabarito oficial)"
+      }
+    ]
   }
 ]);

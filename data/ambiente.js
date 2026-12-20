@@ -1428,5 +1428,208 @@ RPG.add("ambiente", [
         "src": "autoral"
       }
     ]
+  },
+  {
+    id: "ambiente-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais das provas FURB de 2026, Bombinhas 2024 e Edital 005/2023 sobre meio ambiente, patrimônio e geoprocessamento. A banca cobra Mata Atlântica, cartas patrimoniais, tombamento, licenciamento (CONAMA 237), soluções baseadas na natureza, SIG, cadastro territorial e topografia.",
+    questions: [
+      {
+        id: "ambiente-provas-furb-1",
+        q: "No caso da Lei n.º 11.428/2006 (Mata Atlântica), com base em seus artigos 30 e 31 sobre áreas urbanas e regiões metropolitanas, analise as assertivas: I. É vedada a supressão de vegetação primária do Bioma Mata Atlântica para fins de loteamento ou edificação em regiões metropolitanas e em áreas urbanas assim definidas em lei específica. II. Nos perímetros urbanos aprovados até a data de início de vigência da Lei, a supressão de vegetação secundária em estágio médio de regeneração, para fins de loteamento ou edificação, somente será admitida quando o empreendimento assegurar a preservação de, no mínimo, 30% da área total coberta por essa vegetação. III. Nos perímetros urbanos delimitados após a data de início de vigência da Lei, a supressão de vegetação secundária em estágio médio de regeneração fica condicionada à manutenção de, no mínimo, 50% da área total coberta por essa vegetação. É correto o que se afirma em:",
+        options: [
+          "I, apenas.",
+          "I, II e III.",
+          "II e III, apenas.",
+          "III, apenas.",
+          "I e II, apenas."
+        ],
+        answer: 1,
+        hint: "Médio estágio: 30% para perímetros antigos e 50% para perímetros posteriores à lei.",
+        exp: "As três estão de acordo com os arts. 30 e 31 da Lei 11.428/2006: vedação de supressão de vegetação primária para loteamento ou edificação; em estágio médio, 30% de preservação nos perímetros urbanos aprovados até a vigência da lei e 50% nos delimitados depois.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 21 (resposta marcada na prova)"
+      },
+      {
+        id: "ambiente-provas-furb-2",
+        q: "Sobre as Cartas Patrimoniais, registre V, para verdadeira, e F, para falsa: I. A Carta de Florença (1981) é um documento voltado à proteção de jardins históricos. II. A Carta de Washington (1987) é um documento direcionado à proteção e à gestão do patrimônio arqueológico. III. A Carta de Veneza (1964) é um documento voltado à conservação e restauração de monumentos e sítios. IV. A Carta de Lausanne (1990) é um documento voltado à salvaguarda das cidades históricas. Assinale a sequência correta:",
+        options: [
+          "F − V − F − V.",
+          "V − V − V − V.",
+          "F − F − F − F.",
+          "F − F − V − V.",
+          "V − F − V − F."
+        ],
+        answer: 4,
+        hint: "Washington trata de cidades históricas; Lausanne trata do patrimônio arqueológico.",
+        exp: "I e III são verdadeiras. A Carta de Washington (1987) trata da salvaguarda das cidades históricas, e a Carta de Lausanne (1990) trata da proteção e gestão do patrimônio arqueológico: as afirmações II e IV trocam os temas. Sequência: V − F − V − F.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 32 (resposta marcada na prova)"
+      },
+      {
+        id: "ambiente-provas-furb-3",
+        q: "Analise as asserções e a relação proposta entre elas, segundo o Manual prático: aplicabilidade de soluções baseadas na natureza nos municípios brasileiros (2025): I. No Brasil, o enfrentamento dos riscos de desastres tem sido historicamente baseado em soluções de infraestrutura cinza, como a canalização de rios e obras emergenciais de contenção, as quais, embora respondam a situações imediatas, não evitam, de forma efetiva, os impactos humanos e econômicos decorrentes de eventos climáticos extremos, razão pela qual se reconhece a necessidade de incorporação de estratégias complementares, como as Soluções Baseadas na Natureza (SBN). PORQUE II. As SBN, a exemplo de parques lineares, jardins de chuva, biovaletas, pavimentos permeáveis e grades vivas, configuram-se como alternativas capazes de substituir as infraestruturas cinza, dispensando sua utilização em contextos de alto risco, nos quais a urgência e a gravidade das ameaças exigem obras de contenção, drenagem ou esforços estruturais. Assinale a alternativa correta:",
+        options: [
+          "A asserção I é uma proposição falsa e a II é uma proposição verdadeira.",
+          "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+          "As asserções I e II são proposições falsas.",
+          "A asserção I é uma proposição verdadeira e a II é uma proposição falsa.",
+          "As asserções I e II são proposições verdadeiras e a II é uma justificativa correta da I."
+        ],
+        answer: 3,
+        hint: "As SBN complementam a infraestrutura cinza; não a substituem em áreas de alto risco.",
+        exp: "I é verdadeira: a infraestrutura cinza resolve o imediato, mas precisa ser complementada. II é falsa: as SBN são estratégias complementares e não dispensam obras de contenção ou drenagem em contextos de alto risco.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 34 (resposta marcada na prova)"
+      },
+      {
+        id: "ambiente-provas-furb-4",
+        q: "O licenciamento ambiental é regido, entre outras normas, pela Resolução CONAMA n.º 237/1997. Analise as assertivas e registre V, para verdadeira, e F, para falsa: I. Compete aos órgãos ambientais estaduais ou municipais o licenciamento ambiental de empreendimentos e atividades cujos impactos ambientais diretos ultrapassem os limites territoriais de um ou mais municípios. II. A Licença Prévia (LP) autoriza a instalação do empreendimento ou atividade de acordo com as especificações constantes dos planos, programas e projetos aprovados, incluindo as medidas de controle ambiental e demais condicionantes. III. O prazo de validade da Licença de Operação (LO) deve considerar os planos de controle ambiental, não podendo ser superior a 6 (seis) anos. IV. Devem ser estabelecidos critérios para agilizar e simplificar os procedimentos de licenciamento ambiental de empreendimentos e atividades que implementem planos e programas voluntários de gestão ambiental, com vistas à melhoria contínua e ao aprimoramento do desempenho ambiental. Assinale a sequência correta:",
+        options: [
+          "V − V − F − V.",
+          "V − V − V − F.",
+          "F − F − V − V.",
+          "F − F − F − V.",
+          "V − F − F − F."
+        ],
+        answer: 3,
+        hint: "Quem autoriza a instalação é a Licença de Instalação; a LO vale até 10 anos.",
+        exp: "I é falsa: impactos que ultrapassam limites municipais são licenciados pelo órgão estadual, e não pelo municipal. II é falsa: a descrição é da Licença de Instalação, e a LP aprova localização e concepção. III é falsa: o prazo máximo da LO é de 10 anos. IV é verdadeira.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 37 (resposta marcada na prova)"
+      },
+      {
+        id: "ambiente-provas-furb-5",
+        q: "Sobre os Sistemas de Informações Geográficas (SIG), analise as afirmativas: I. O SIG integra dois tipos de dados: gráficos e não gráficos, sendo os dados gráficos responsáveis por caracterizar quantitativa e qualitativamente as entidades presentes na base cartográfica digital. II. Os dados gráficos podem ser representados pelos modelos vetorial e raster, sendo o modelo raster composto por uma grade regular de linhas e colunas, em que cada posição corresponde a um pixel ou célula. III. Uma das vantagens do modelo raster é a facilidade de implementação de operações de superposição de camadas de informação. É correto o que se afirma em:",
+        options: [
+          "I, II e III.",
+          "II e III, apenas.",
+          "III, apenas.",
+          "I, apenas.",
+          "I e II, apenas."
+        ],
+        answer: 1,
+        hint: "Quem descreve quantitativa e qualitativamente as entidades são os dados não gráficos (atributos).",
+        exp: "I é falsa: caracterizar as entidades quantitativa e qualitativamente é papel dos dados não gráficos (atributos); os gráficos dão a posição e a forma. II e III são verdadeiras: raster é uma grade de células e facilita a sobreposição de camadas.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 40 (resposta marcada na prova)"
+      },
+      {
+        id: "ambiente-provas-furb-6",
+        q: "\"Procedimento administrativo pelo qual o órgão ambiental competente licencia a localização, instalação, ampliação e a operação de empreendimentos e atividades utilizadoras de recursos ambientais, consideradas efetiva ou potencialmente poluidoras ou daquelas que, sob qualquer forma, possam causar degradação ambiental, considerando as disposições legais e regulamentares e as normas técnicas aplicáveis ao caso\" (Resolução CONAMA n.º 237/1997). A definição se refere a:",
+        options: [
+          "Impacto Ambiental Regional.",
+          "Estudos Ambientais.",
+          "Impacto Ambiental Federal.",
+          "Estudos de Impacto.",
+          "Licenciamento Ambiental."
+        ],
+        answer: 4,
+        hint: "Fala em licenciar a localização, a instalação, a ampliação e a operação.",
+        exp: "Essa é a definição de licenciamento ambiental dada pela Resolução CONAMA 237/1997.",
+        src: "FURB Bombinhas 2024, questão 26 (gabarito oficial)"
+      },
+      {
+        id: "ambiente-provas-furb-7",
+        q: "Sobre o Cadastro Territorial Multifinalitário (CTM), registre V, para verdadeira, e F, para falsa: I. Os Cadastros Territoriais Multifinalitários são um sistema de informações espaciais que representa a estrutura do território local, constituído por uma componente geométrica e outra descritiva. II. Os governos municipais que possuem um cadastro imobiliário atualizado terão um aprimoramento em suas receitas próprias. III. Os Cadastros Territoriais Multifinalitários conferem agilidade e diversidade no fornecimento de dados para atender diferentes funções fiscais, jurídicas e de gestão, sendo constituídos pelos dados do cadastro territorial associados aos dados dos cadastros temáticos. Assinale a alternativa com a sequência correta:",
+        options: [
+          "F − F − V.",
+          "F − V − F.",
+          "V − F − V.",
+          "V − V − F.",
+          "V − V − V."
+        ],
+        answer: 4,
+        hint: "O CTM une cadastro territorial e cadastros temáticos e serve a várias funções.",
+        exp: "Gabarito da banca: as três afirmações são verdadeiras. O CTM tem componente geométrica e descritiva, e um cadastro atualizado melhora a arrecadação própria e atende funções fiscais, jurídicas e de gestão.",
+        src: "FURB Bombinhas 2024, questão 28 (gabarito oficial)"
+      },
+      {
+        id: "ambiente-provas-furb-8",
+        q: "À luz da Resolução CONAMA n.º 237/1997, registre V, para verdadeira, e F, para falsa: I. A licença ambiental para empreendimentos e atividades consideradas efetiva ou potencialmente causadoras de significativa degradação do meio dependerá de prévio estudo de impacto ambiental e respectivo relatório de impacto sobre o meio ambiente. II. O órgão ambiental competente, verificando que a atividade ou empreendimento não é potencialmente causador de significativa degradação do meio ambiente, definirá os estudos ambientais pertinentes ao respectivo processo de licenciamento. III. Os estudos necessários ao processo de licenciamento deverão ser realizados por profissionais legalmente habilitados, às expensas do empreendedor. Assinale a alternativa com a sequência correta:",
+        options: [
+          "V − F − V.",
+          "F − F − V.",
+          "V − V − V.",
+          "V − V − F.",
+          "F − V − F."
+        ],
+        answer: 2,
+        hint: "As três reproduzem a lógica da resolução: EIA/RIMA quando há significativa degradação.",
+        exp: "As três afirmações estão de acordo com a Resolução CONAMA 237/1997 (EIA/RIMA para atividades de significativa degradação; estudos definidos pelo órgão nos demais casos; estudos por profissionais habilitados, às expensas do empreendedor).",
+        src: "FURB Bombinhas 2024, questão 30 (gabarito oficial)"
+      },
+      {
+        id: "ambiente-provas-furb-9",
+        q: "Sobre Patrimônio Histórico Cultural e Artístico (Decreto-Lei n.º 25/1937), analise as assertivas: I. A coisa tombada não poderá sair do país, senão por curto prazo, sem transferência de domínio e para fim de intercâmbio cultural, a juízo do Conselho Consultivo do Serviço do Patrimônio Histórico e Artístico Nacional. II. O proprietário de coisa tombada que não dispuser de recursos para proceder às obras de conservação e reparação que a coisa requerer levará ao conhecimento do Serviço do Patrimônio Histórico e Artístico Nacional a necessidade das obras, sob pena de multa correspondente ao dobro da importância em que for avaliado o dano sofrido pela coisa. III. Sem prévia autorização do Serviço do Patrimônio Histórico e Artístico Nacional, não se poderá, na vizinhança da coisa tombada, fazer construção que lhe impeça ou reduza a visibilidade, nem nela colocar anúncios ou cartazes, sob pena de ser mandada destruir a obra ou retirar o objeto, impondo-se, nesse caso, a multa de cinquenta por cento do valor do mesmo objeto. É correto o que se afirma em:",
+        options: [
+          "I, II e III.",
+          "II, apenas.",
+          "III, apenas.",
+          "I, apenas.",
+          "I e III, apenas."
+        ],
+        answer: 0,
+        hint: "Cobre saída do país, obrigação de conservar e vizinhança do bem.",
+        exp: "As três reproduzem o Decreto-Lei 25/1937: proibição de saída do país (art. 14), dever de comunicar a necessidade de obras sob pena de multa do dobro do dano (art. 19) e proteção da visibilidade da vizinhança com multa de 50% do valor do objeto (art. 18).",
+        src: "FURB Bombinhas 2024, questão 31 (gabarito oficial)"
+      },
+      {
+        id: "ambiente-provas-furb-10",
+        q: "Nos termos da Lei n.º 6.938/1981, associe os conceitos (1 - Meio ambiente; 2 - Degradação da qualidade ambiental; 3 - Poluição) às descrições, na ordem em que aparecem: (a) a degradação da qualidade ambiental resultante de atividades que direta ou indiretamente prejudiquem a saúde, a segurança e o bem-estar da população; (b) o conjunto de condições, leis, influências e interações de ordem física, química e biológica, que permite, abriga e rege a vida em todas as suas formas; (c) a alteração adversa das características do meio ambiente. Assinale a associação correta (a, b, c):",
+        options: [
+          "3 − 1 − 2.",
+          "2 − 3 − 1.",
+          "2 − 1 − 3.",
+          "3 − 2 − 1.",
+          "1 − 2 − 3."
+        ],
+        answer: 0,
+        hint: "A poluição é uma degradação qualificada: prejudica saúde, segurança e bem-estar.",
+        exp: "Art. 3º da Lei 6.938/1981: (a) é poluição (3); (b) é meio ambiente (1); (c) é degradação da qualidade ambiental (2).",
+        src: "FURB Bombinhas 2024, questão 32 (gabarito oficial)"
+      },
+      {
+        id: "ambiente-provas-furb-11",
+        q: "Sobre o Sistema de Informação Geográfica (SIG), associe o tipo de dado espacial (1 - Dado vetorial; 2 - Dado raster) às características, na ordem em que aparecem: (a) apresentam aspectos da superfície terrestre convertidos em gráficos simples e determinam a sua posição ou localização de forma bastante precisa no mapa; (b) são associados à descrição de uma imagem inserida no sistema e constituem-se de uma matriz que representa cada um dos pixels dessa imagem; (c) os elementos a serem representados são convertidos em pontos, linhas ou polígonos, e esses dados são gerados e armazenados no formato shapefile (.shp). Assinale a associação correta (a, b, c):",
+        options: [
+          "2 − 1 − 1.",
+          "1 − 2 − 2.",
+          "1 − 2 − 1.",
+          "2 − 1 − 2.",
+          "2 − 2 − 1."
+        ],
+        answer: 2,
+        hint: "Pixel e matriz são raster; ponto, linha, polígono e shapefile são vetor.",
+        exp: "(a) gráficos simples com posição precisa e (c) pontos, linhas, polígonos e shapefile são dados vetoriais (1); (b) matriz de pixels é dado raster (2). Sequência: 1 − 2 − 1.",
+        src: "FURB Bombinhas 2024, questão 35 (gabarito oficial)"
+      },
+      {
+        id: "ambiente-provas-furb-12",
+        q: "Em relação à NBR 13133 (Execução de Levantamento Topográfico), leia a descrição: \"Levantamento exploratório do terreno com a finalidade específica de seu reconhecimento, sem prevalecerem os critérios de exatidão.\" Essa descrição refere-se ao:",
+        options: [
+          "Levantamento topográfico expedito.",
+          "Levantamento topográfico.",
+          "Levantamento topográfico planimétrico.",
+          "Levantamento topográfico planialtimétrico.",
+          "Levantamento topográfico altimétrico."
+        ],
+        answer: 0,
+        hint: "Sem exigência de exatidão: é feito para reconhecer o terreno.",
+        exp: "O levantamento topográfico expedito é o exploratório, feito para reconhecimento do terreno sem rigor de exatidão, conforme a NBR 13133.",
+        src: "FURB Edital 005/2023, questão 10 (gabarito oficial)"
+      },
+      {
+        id: "ambiente-provas-furb-13",
+        q: "O Estudo de Impacto Ambiental deverá conter as seguintes fases: diagnóstico ambiental, análise de impactos ambientais do projeto, medidas mitigadoras e programas de acompanhamento e monitoramento. Leia a descrição: \"______ do projeto e de suas alternativas, por meio de identificação, previsão da magnitude e interpretação da importância dos prováveis impactos relevantes (diretos e indiretos; imediatos e a médio e longo prazos; temporários e permanentes; seu grau de reversibilidade; a distribuição dos ônus e benefícios sociais).\" Podemos afirmar que essa descrição se refere à:",
+        options: [
+          "Relação dos Impactos Ambientais.",
+          "Avaliação dos Impactos Ambientais.",
+          "Análise dos impactos ambientais.",
+          "Estudos de Impacto Ambiental.",
+          "Levantamento dos Impactos ambientais."
+        ],
+        answer: 2,
+        hint: "É a segunda fase do EIA: depois do diagnóstico e antes das medidas mitigadoras.",
+        exp: "Gabarito da banca: a descrição corresponde à fase de análise dos impactos ambientais do projeto, que identifica, prevê a magnitude e interpreta a importância dos prováveis impactos.",
+        src: "FURB Edital 005/2023, questão 19 (gabarito oficial)"
+      }
+    ]
   }
 ]);

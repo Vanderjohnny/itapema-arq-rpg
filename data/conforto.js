@@ -692,5 +692,58 @@ RPG.add("conforto", [
         src: "autoral"
       }
     ]
+  },
+  {
+    id: "conforto-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais de conforto ambiental das provas FURB de 2026 e Blumenau 2021. A banca cobra iluminação zenital (domos e claraboias), estratégias por zona bioclimática em guias recentes do governo federal e elementos do conforto ambiental urbano.",
+    questions: [
+      {
+        id: "conforto-provas-furb-1",
+        q: "O Guia de Referência Unidades de Saúde Resilientes a Eventos Extremos (2025), do Ministério da Saúde, estabelece diretrizes para a construção e a adaptação de estabelecimentos assistenciais de saúde, considerando as Zonas Bioclimáticas Brasileiras. Para a Zona Bioclimática 2M (fria, com inverno moderado), na qual se insere o município de Governador Celso Ramos/SC e cujos riscos predominantes são tornados de menor intensidade, tempestades e variações térmicas, analise as estratégias e registre V, para verdadeira, e F, para falsa: I. Estrutura com detalhamento especial para cargas de vento. II. Ventilação unilateral controlada. III. Coberturas metálicas ancoradas \"antiarrancamento\". IV. Espelhos d'água ou pátios sombreados para microclima. Assinale a sequência correta (I, II, III, IV):",
+        options: [
+          "V − V − F − V.",
+          "F − V − F − V.",
+          "F − F − V − F.",
+          "V − F − V − F.",
+          "V − V − F − F."
+        ],
+        answer: 3,
+        hint: "Pense no risco principal da zona: vento forte e tempestades.",
+        exp: "Gabarito da banca: são indicadas as estratégias ligadas ao risco de vento (estrutura detalhada para cargas de vento e coberturas ancoradas contra arrancamento). Ventilação unilateral controlada e espelhos d'água ou pátios sombreados não constam como estratégias indicadas para essa zona.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 30 (resposta marcada na prova)"
+      },
+      {
+        id: "conforto-provas-furb-2",
+        q: "Analise as asserções e a relação proposta entre elas: I. Os domos são fontes de iluminação zenital construídas por aberturas envidraçadas no telhado. Um problema comum a todos os domos é a maior incidência de luz e calor no verão e a menor incidência no inverno, em função da geometria solar. Dessa forma, claraboias devem ser utilizadas no lugar de domos sempre que possível. PORQUE II. As claraboias cumprem a mesma função dos domos, porém são mais facilmente sombreadas quando necessário e permitem melhor distribuição da luz ao longo do ano, pois podem ser orientadas de forma a aproveitar melhor a luz no inverno e evitá-la no verão. Assinale a alternativa correta:",
+        options: [
+          "As asserções I e II são proposições verdadeiras e a II é uma justificativa correta da I.",
+          "A asserção I é uma proposição falsa e a II é uma proposição verdadeira.",
+          "As asserções I e II são proposições falsas.",
+          "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+          "A asserção I é uma proposição verdadeira e a II é uma proposição falsa."
+        ],
+        answer: 0,
+        hint: "A segunda asserção explica por que a primeira recomendação faz sentido.",
+        exp: "Gabarito da banca: as duas são verdadeiras e a II justifica a I. Domos recebem mais sol no verão e menos no inverno; as claraboias podem ser orientadas e sombreadas, distribuindo melhor a luz ao longo do ano, e por isso são preferíveis.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 36 (resposta marcada na prova)"
+      },
+      {
+        id: "conforto-provas-furb-3",
+        q: "Os projetos arquitetônicos têm grande importância para a minimização dos impactos ambientais que podem ser ocasionados por uma edificação. Nesse sentido, assinale a alternativa que apresenta elementos mínimos presentes em um Sistema de Conforto Ambiental Urbano (SCAU):",
+        options: [
+          "Elementos de infraestrutura verde (resiliência e permeabilidade), elementos vinculados ao desempenho acústico, térmico e visual, entre outros.",
+          "Elementos vinculados à preservação do patrimônio cultural arquitetônico e elementos de prevenção em áreas de risco.",
+          "Elementos de sinalização e acessibilidade, elementos de apoio ao mobiliário urbano, entre outros.",
+          "Elementos vinculados à preservação de áreas de conservação e à preservação do patrimônio cultural arquitetônico.",
+          "Elementos de infraestrutura verde (resiliência e permeabilidade) e elementos de prevenção em áreas de risco."
+        ],
+        answer: 0,
+        hint: "O nome do sistema já diz: conforto ambiental (acústico, térmico, visual).",
+        exp: "Gabarito da banca: um sistema de conforto ambiental urbano reúne infraestrutura verde (resiliência e permeabilidade) e elementos ligados ao desempenho acústico, térmico e visual.",
+        src: "FURB Blumenau 2021, questão 46 (gabarito oficial)"
+      }
+    ]
   }
 ]);

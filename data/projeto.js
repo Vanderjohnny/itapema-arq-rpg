@@ -790,5 +790,73 @@ RPG.add("projeto", [
         src: "autoral"
       }
     ]
+  },
+  {
+    id: "projeto-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais de projeto das provas FURB de 2026, Bombinhas 2024 e Blumenau 2021. A banca cobra as fases e etapas da NBR 16636-2, a representação gráfica da NBR 6492 (tipos de linha) e comandos básicos do AutoCAD.",
+    questions: [
+      {
+        id: "projeto-provas-furb-1",
+        q: "De acordo com a ABNT NBR 16636-2:2017, associe as etapas do projeto arquitetônico às fases do processo de projeto: 1 - Fase de preparação; 2 - Fase de elaboração e desenvolvimento de projetos técnicos. Etapas, na ordem: (a) levantamento de dados para arquitetura; (b) programa geral de necessidades; (c) estudo preliminar arquitetônico; (d) estudo de viabilidade do empreendimento. Assinale a sequência correta (a, b, c, d):",
+        options: [
+          "1 − 1 − 1 − 2.",
+          "2 − 1 − 2 − 1.",
+          "2 − 1 − 1 − 2.",
+          "1 − 2 − 2 − 1.",
+          "2 − 2 − 2 − 1."
+        ],
+        answer: 1,
+        hint: "Programa de necessidades e viabilidade vêm antes de qualquer desenho de projeto.",
+        exp: "Gabarito da banca: o programa geral de necessidades e o estudo de viabilidade pertencem à fase de preparação (1); o levantamento de dados para arquitetura e o estudo preliminar pertencem à fase de elaboração e desenvolvimento de projetos técnicos (2). Sequência: 2 − 1 − 2 − 1.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 35 (resposta marcada na prova)"
+      },
+      {
+        id: "projeto-provas-furb-2",
+        q: "Ao revisar no AutoCAD um estudo preliminar de praça pública recebido em formato .dwg, o arquiteto quer arredondar os vértices dos canteiros e dos caminhos, substituindo encontros retos por transições em arco. Qual comando deve utilizar?",
+        options: [
+          "Trim.",
+          "Chamfer.",
+          "Align.",
+          "Fillet.",
+          "Array."
+        ],
+        answer: 3,
+        hint: "Concordância com raio entre duas linhas.",
+        exp: "O comando Fillet cria a concordância (arredondamento) por arco entre dois objetos. Chamfer faz chanfro reto, Trim apara, Align alinha e Array multiplica objetos.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 41 (resposta marcada na prova)"
+      },
+      {
+        id: "projeto-provas-furb-3",
+        q: "Sobre as ferramentas de desenho no AutoCAD, qual alternativa corresponde à ferramenta que é uma versão avançada da ferramenta linha, permitindo criar segmentos de linha conectados e curvas em uma única entidade, o que facilita a edição de formas complexas?",
+        options: [
+          "Hachura (Hatch).",
+          "Shline.",
+          "Polilinha (Polyline).",
+          "Arco (Arc).",
+          "Círculo (Circle)."
+        ],
+        answer: 2,
+        hint: "Vários segmentos formam um único objeto.",
+        exp: "A polilinha (Polyline) une segmentos retos e curvos em uma única entidade, facilitando a edição de formas complexas.",
+        src: "FURB Bombinhas 2024, questão 38 (gabarito oficial)"
+      },
+      {
+        id: "projeto-provas-furb-4",
+        q: "Assinale a alternativa que apresenta uma aplicação geral, em um projeto arquitetônico, da linha do tipo TRAÇO E PONTO EXTRALARGA:",
+        options: [
+          "Diagonais para indicações de furos, aberturas e rebaixos.",
+          "Linhas de extremidades e na mudança de direção na marcação dos planos de corte.",
+          "Contornos visíveis de elementos em corte e seções, quando são utilizadas hachuras.",
+          "Linhas de cotas e dimensões de elementos estruturais.",
+          "Detalhes situados antes do plano de corte."
+        ],
+        answer: 1,
+        hint: "É a linha usada para indicar por onde passa o plano de corte.",
+        exp: "Gabarito da banca: a linha traço e ponto extralarga é aplicada nas extremidades e nas mudanças de direção dos planos de corte.",
+        src: "FURB Blumenau 2021, questão 26 (gabarito oficial)"
+      }
+    ]
   }
 ]);

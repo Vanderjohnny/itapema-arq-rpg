@@ -888,5 +888,133 @@ RPG.add("urbano", [
         src: "autoral"
       }
     ]
+  },
+  {
+    id: "urbano-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais de urbanismo das provas FURB de 2026, Blumenau 2021 e Edital 005/2023. A banca cobra densidade urbana, habitação de interesse social, urbanismo tático, Estatuto da Metrópole, arborização de calçadas e o plano diretor como instrumento do planejamento.",
+    questions: [
+      {
+        id: "urbano-provas-furb-1",
+        q: "A densidade urbana constitui importante instrumento de planejamento e gestão das cidades. Analise as asserções e a relação proposta entre elas: I. Para além da menor poluição e maior silêncio e tranquilidade, um dos principais argumentos para o incentivo às baixas densidades urbanas está associado à redução dos custos de oferta e manutenção dos serviços urbanos. PORQUE II. Altas densidades urbanas demandam redes de infraestrutura mais extensas para atender a um mesmo número de usuários, o que resulta em maiores custos de investimento e operação por habitante. Assinale a alternativa correta:",
+        options: [
+          "As asserções I e II são proposições verdadeiras e a II é uma justificativa correta da I.",
+          "A asserção I é uma proposição verdadeira e a II é uma proposição falsa.",
+          "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+          "A asserção I é uma proposição falsa e a II é uma proposição verdadeira.",
+          "As asserções I e II são proposições falsas."
+        ],
+        answer: 4,
+        hint: "Baixa densidade espalha as redes: o custo por habitante sobe, não desce.",
+        exp: "As duas são falsas. Em baixas densidades as redes são mais extensas por habitante e os custos de implantação e manutenção são maiores; em altas densidades as redes atendem mais usuários por metro e o custo por habitante tende a cair.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 23 (resposta marcada na prova)"
+      },
+      {
+        id: "urbano-provas-furb-2",
+        q: "O Programa Minha Casa, Minha Vida, reformulado pela Lei n.º 14.620/2023, dá prioridade no recebimento de novas unidades habitacionais aos Estados, ao Distrito Federal e aos Municípios que dispuserem de lei que assegure condições especiais para a viabilização de Habitação de Interesse Social (HIS) destinada às famílias da Faixa Urbano 1, devendo incentivar, no mínimo, duas das cinco condições previstas na lei. Registre V, para verdadeira, e F, para falsa, quanto a estas serem condições previstas: I. aumento do direito de construir sobre o terreno em que se produzirá a HIS, por meio de Coeficiente de Aproveitamento (CA) específico; II. diminuição da exigência de vagas de estacionamento, dentro dos condomínios, sobre a quantidade de HIS que será produzida; III. doação de terrenos públicos; IV. flexibilização da legislação urbanística municipal. Assinale a sequência correta:",
+        options: [
+          "F − V − V − F.",
+          "F − F − F − V.",
+          "V − F − F − V.",
+          "V − F − V − F.",
+          "V − V − F − V."
+        ],
+        answer: 4,
+        hint: "Das quatro, uma não é condição prevista: a que trata de terrenos públicos.",
+        exp: "Gabarito da banca: são condições previstas o CA específico, a diminuição da exigência de vagas e a flexibilização da legislação urbanística; a doação de terrenos públicos foi dada como não prevista. Sequência: V − V − F − V.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 25 (resposta marcada na prova)"
+      },
+      {
+        id: "urbano-provas-furb-3",
+        q: "Segundo a ABNT NBR 16636-4:2023, que orienta o planejamento e o desenvolvimento de projetos de arquitetura paisagística, as calçadas urbanas apresentam três faixas de uso claramente definidas: (1) faixa de acesso, (2) faixa livre e (3) faixa para arborização. Com base nos parâmetros recomendados pela norma, a largura mínima da faixa destinada à arborização é de:",
+        options: [
+          "1,50 m.",
+          "0,80 m.",
+          "0,90 m.",
+          "1,20 m.",
+          "1,00 m."
+        ],
+        answer: 4,
+        hint: "O espaço precisa permitir o crescimento da árvore até a fase adulta.",
+        exp: "Gabarito da banca: a largura mínima da faixa para arborização indicada pela ABNT NBR 16636-4:2023 é de 1,00 m.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 39 (resposta marcada na prova)"
+      },
+      {
+        id: "urbano-provas-furb-4",
+        q: "Analise as assertivas sobre o urbanismo tático: I. As intervenções de urbanismo tático podem ser iniciadas ou geridas tanto oficialmente (de cima para baixo) quanto informalmente (de baixo para cima), sendo comumente descritas como abordagens top-down e bottom-up. II. Uma das características do urbanismo tático é seu potencial de multiplicação, por meio de intervenções permanentes que partem do poder público e que podem se converter em programas ou políticas públicas. III. O urbanismo tático utiliza intervenções e políticas de curto prazo e baixo custo, que permitem a imediata recuperação, o redesenho ou a reprogramação do espaço público, visando verificações e futuras transformações. É correto o que se afirma em:",
+        options: [
+          "I e III, apenas.",
+          "II, apenas.",
+          "I e II, apenas.",
+          "I, II e III.",
+          "III, apenas."
+        ],
+        answer: 0,
+        hint: "O urbanismo tático é de ação rápida, barata e temporária (testa antes de consolidar).",
+        exp: "I e III descrevem o urbanismo tático (top-down e bottom-up; curto prazo, baixo custo). II é falsa porque as intervenções são tipicamente temporárias e de baixo custo, e não permanentes.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 44 (resposta marcada na prova)"
+      },
+      {
+        id: "urbano-provas-furb-5",
+        q: "A Lei Federal n.º 13.089/2015 (Estatuto da Metrópole) estabelece diretrizes gerais para o planejamento, a gestão e a execução das funções públicas de interesse comum em regiões metropolitanas e aglomerações urbanas. Analise as assertivas: I. A governança interfederativa das regiões metropolitanas e das aglomerações urbanas deve respeitar, entre outros princípios, a prevalência do interesse comum sobre os interesses locais. II. Os planos diretores municipais constituem um dos cinco instrumentos de desenvolvimento urbano integrado, devendo ser revistos, pelo menos, a cada 10 (dez) anos. III. O Plano de Desenvolvimento Urbano Integrado (PDUI) deverá considerar o conjunto de municípios que compõem a unidade territorial urbana, restringindo-se às áreas urbanas municipais. É correto o que se afirma em:",
+        options: [
+          "I, apenas.",
+          "I e II, apenas.",
+          "II e III, apenas.",
+          "III, apenas.",
+          "I, II e III."
+        ],
+        answer: 0,
+        hint: "O PDUI abrange áreas urbanas e rurais; e o instrumento revisto a cada 10 anos é o próprio PDUI.",
+        exp: "I é verdadeira (prevalência do interesse comum sobre o local). II é falsa: o instrumento de desenvolvimento urbano integrado revisto a cada 10 anos é o PDUI, e não os planos diretores municipais. III é falsa: o PDUI abrange áreas urbanas e rurais do conjunto de municípios.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 46 (resposta marcada na prova)"
+      },
+      {
+        id: "urbano-provas-furb-6",
+        q: "Em arquitetura é possível entender as formas urbanas através de diferentes níveis, os quais se caracterizam por sua concepção e unidade de leitura. Nesse sentido, assinale a alternativa que apresenta as três dimensões espaciais na morfologia urbana.",
+        options: [
+          "Dimensão setorial, dimensão urbana e dimensão territorial.",
+          "Dimensão local, dimensão urbana e dimensão sensorial.",
+          "Dimensão física, dimensão setorial e dimensão sensorial.",
+          "Dimensão física, dimensão urbana e dimensão local.",
+          "Dimensão setorial, dimensão física e dimensão local."
+        ],
+        answer: 0,
+        hint: "Vai da escala do bairro à escala do conjunto da cidade e do território.",
+        exp: "Gabarito da banca: as três dimensões espaciais da morfologia urbana são a setorial, a urbana e a territorial.",
+        src: "FURB Blumenau 2021, questão 38 (gabarito oficial)"
+      },
+      {
+        id: "urbano-provas-furb-7",
+        q: "O instrumento legal utilizado pelos municípios para definir as principais diretrizes do seu planejamento urbano é o:",
+        options: [
+          "Código de Obras.",
+          "Código Arquitetônico.",
+          "Plano de Análise de Riscos.",
+          "Estatuto das Cidades.",
+          "Plano Diretor."
+        ],
+        answer: 4,
+        hint: "É o instrumento básico da política de desenvolvimento e expansão urbana (CF, art. 182).",
+        exp: "O Plano Diretor, aprovado por lei municipal, é o instrumento básico da política de desenvolvimento e de expansão urbana e define as diretrizes do planejamento urbano do município. O Estatuto da Cidade é lei federal.",
+        src: "FURB Blumenau 2021, questão 48 (gabarito oficial)"
+      },
+      {
+        id: "urbano-provas-furb-8",
+        q: "Os Cadastros Territoriais Multifinalitários (CTMs), segundo a estratégia nacional da Carta Brasileira para Cidades Inteligentes, são um sistema de informações espaciais que representam a estrutura do território local, constituído por uma componente geométrica e outra descritiva. No que diz respeito ao Objetivo Estratégico número 2: Prover acesso equitativo à internet de qualidade para todas as pessoas, o município pode: I. Implementar redes físicas, interligando equipamentos públicos ou áreas da cidade com menor oferta de conectividade. II. Implementar conexões de rádio para interligar regiões próximas que não podem ser ligadas por cabos. III. Implementar pontos de acesso comunitário via rede celular em locais em que não for possível nem a ligação física e nem a de rádio, porém nos quais há sinal de celular. É correto o que se afirma em:",
+        options: [
+          "I, apenas.",
+          "II, apenas.",
+          "III, apenas.",
+          "I e III, apenas.",
+          "I, II e III."
+        ],
+        answer: 4,
+        hint: "As três são soluções escalonadas: cabo, rádio e celular.",
+        exp: "Gabarito da banca: as três medidas são ações possíveis para prover acesso equitativo à internet (rede física, conexão por rádio e pontos comunitários via rede celular).",
+        src: "FURB Edital 005/2023, questão 17 (gabarito oficial)"
+      }
+    ]
   }
 ]);

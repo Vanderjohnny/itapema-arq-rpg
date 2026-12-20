@@ -1353,5 +1353,223 @@ RPG.add("obras", [
         "src": "autoral"
       }
     ]
+  },
+  {
+    id: "obras-provas-furb",
+    name: "Provas reais da FURB",
+    topic: "Questões de provas anteriores",
+    resumo: "Questões reais das provas FURB de 2026, Bombinhas 2024, Blumenau 2021 e Edital 005/2023 sobre ética, responsabilidade técnica e gestão. A banca cobra o Código de Ética do CAU/BR, os tipos de RRT, relações interpessoais no trabalho, ética no serviço público, gestão de riscos e PERT.",
+    questions: [
+      {
+        id: "obras-provas-furb-1",
+        q: "O Código de Ética e Disciplina do CAU/BR estrutura suas normas em uma hierarquia de subordinação entre três classes: princípios, regras e recomendações. Associe as classes (1 - Princípio; 2 - Regra; 3 - Recomendação) às disposições, na ordem em que aparecem: (a) o arquiteto e urbanista deve considerar e interpretar as necessidades das pessoas, da coletividade e dos grupos sociais, relativas ao ordenamento do espaço, à concepção e execução das construções, à preservação e valorização do patrimônio arquitetônico, urbanístico, paisagístico e natural; (b) o arquiteto e urbanista deve defender o direito à Arquitetura e Urbanismo, às políticas urbanas e ao desenvolvimento urbano, à promoção da justiça e inclusão social nas cidades, à solução de conflitos fundiários, à moradia, à mobilidade, à paisagem, ao ambiente sadio, à memória arquitetônica e urbanística e à identidade cultural; (c) o arquiteto e urbanista deve prescindir de utilizar o saber profissional para emitir opiniões que deturpem conscientemente a verdade, persuadindo leigos, a fim de obter resultados que convenham a si ou a grupos para os quais preste serviço ou os quais represente. Assinale a associação correta (a, b, c):",
+        options: [
+          "2 − 3 − 1.",
+          "3 − 1 − 2.",
+          "2 − 1 − 3.",
+          "3 − 2 − 1.",
+          "1 − 2 − 3."
+        ],
+        answer: 1,
+        hint: "Princípio é geral e amplo; regra é mais específica; recomendação é a mais flexível.",
+        exp: "Gabarito da banca: (a) recomendação (3); (b) princípio (1); (c) regra (2). Sequência: 3 − 1 − 2.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 43 (resposta marcada na prova)"
+      },
+      {
+        id: "obras-provas-furb-2",
+        q: "De acordo com o Código de Ética e Disciplina do CAU/BR (Resolução CAU/BR n.º 52/2013), na emissão de parecer técnico, nomeadamente no caso de litígio entre projetista, dono de obra, construtor ou entidade pública, o arquiteto e urbanista deve agir sempre com ______, interpretando com rigor técnico as condições contratuais, os fatos e os documentos normativos existentes. Ao desempenhar atividades em órgãos técnicos dos poderes públicos, o profissional deve restringir suas decisões e pareceres ao cumprimento das leis e regulamentos vigentes, com isenção e em tempo útil, sendo ______ ser parte nos processos em que atue como agente público. Além disso, ao ser convidado a emitir parecer ou a reformular serviços profissionais de outro arquiteto e urbanista, ______ informá-lo previamente sobre o fato. Assinale a alternativa que preenche, correta e respectivamente, as lacunas:",
+        options: [
+          "Objetividade − permitido − não poderá.",
+          "Moralidade − ilícito − deverá.",
+          "Neutralidade − proibido − não deve.",
+          "Imparcialidade − vedado − deve.",
+          "Isenção − facultado − poderá."
+        ],
+        answer: 3,
+        hint: "Quem julga um litígio precisa ser imparcial, não pode ser parte e deve avisar o colega.",
+        exp: "Gabarito da banca: imparcialidade; é vedado ser parte nos processos em que atue como agente público; deve informar previamente o outro profissional.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 45 (resposta marcada na prova)"
+      },
+      {
+        id: "obras-provas-furb-3",
+        q: "Sobre o Registro de Responsabilidade Técnica (RRT), conforme a Resolução CAU/BR n.º 91/2014, registre V, para verdadeira, e F, para falsa: I. O RRT cuja atividade técnica seja realizada por um ou mais arquitetos e urbanistas deve ser efetuado segundo uma das seguintes formas de participação: RRT Individual ou RRT de Equipe, sendo o RRT de Equipe efetuado quando mais de um arquiteto e urbanista realiza a mesma atividade técnica, devendo apenas um dos profissionais efetuar o registro e assumir a responsabilidade técnica pela atividade considerada. II. Existem três modalidades de RRT: RRT Simples, RRT Derivado e RRT Social. III. O RRT Simples deve ser realizado quando constituir-se de uma ou mais atividades técnicas realizadas no mesmo mês, vinculadas a um único contratante, sendo permitido incluir até 100 endereços distintos de obras ou serviços na mesma Unidade da Federação. IV. O RRT Social deve ser realizado quando constituir-se de atividades técnicas de projeto vinculadas a programa de Habitação de Interesse Social (HIS), associadas a um único contratante, pessoa física ou jurídica, limitado a 50 endereços de edificações residenciais unifamiliares ou a um único endereço de conjunto habitacional ou de edificação residencial multifamiliar, dentro de um ou mais municípios. Assinale a sequência correta:",
+        options: [
+          "F − F − F − F.",
+          "F − V − F − V.",
+          "F − F − V − V.",
+          "V − V − V − V.",
+          "V − F − V − F."
+        ],
+        answer: 0,
+        hint: "A banca considerou todas as afirmações incorretas; há mais de três modalidades de RRT.",
+        exp: "Gabarito da banca: as quatro afirmações são falsas. Entre outros pontos, existem mais de três modalidades de RRT (Simples, Múltiplo Mensal, Mínimo, Derivado, Social, como cobrado também na prova FURB 2023), e a afirmação sobre o RRT Simples mistura características do RRT Múltiplo Mensal (mesmo mês, até 100 endereços).",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 47 (resposta marcada na prova)"
+      },
+      {
+        id: "obras-provas-furb-4",
+        q: "Uma prefeitura implanta teletrabalho parcial para equipes administrativas. Após três meses, surgem queixas de mensagens interpretadas como ríspidas, reuniões substituídas por cobranças em aplicativos, sensação de isolamento, metas incompatíveis com a equipe reduzida e perda de cooperação entre setores. A gestão pretende revisar o modelo. Registre V, para verdadeira, e F, para falsa: I. O teletrabalho exige pactuação explícita de canais, horários e espaços de fala, pois a comunicação virtual amplia risco de interpretação equivocada e enfraquecimento dos vínculos. II. A perda de cooperação no trabalho remoto deve ser tratada como falha individual do servidor que relata sofrimento, sem revisão do modo de organizar o trabalho. III. Metas de produtividade podem orientar a gestão quando compatibilizadas com carga real de trabalho, recursos disponíveis e saúde psicossocial da equipe. IV. Reconhecimento, pertencimento e cooperação têm dimensão organizacional; tratá-los como gentileza pessoal esvazia sua função na saúde do coletivo. Assinale a sequência correta:",
+        options: [
+          "F − V − V − F.",
+          "F − F − V − F.",
+          "V − F − F − V.",
+          "V − V − F − F.",
+          "V − F − V − V."
+        ],
+        answer: 4,
+        hint: "Só uma afirmação responsabiliza o indivíduo, ignorando a organização do trabalho.",
+        exp: "I, III e IV tratam a organização do trabalho e a saúde psicossocial como responsabilidade da gestão. II é falsa porque culpa o servidor individualmente em vez de revisar o modo de organizar o trabalho.",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 49 (resposta marcada na prova)"
+      },
+      {
+        id: "obras-provas-furb-5",
+        q: "Uma prefeitura pretende instituir um sistema municipal de gestão da ética. A minuta inicial prevê comissão subordinada ao gabinete do prefeito, atuação voltada à punição rápida, divulgação nominal de investigados durante a apuração e ausência de formação dos servidores. A procuradoria recomenda redesenhar o modelo para que a gestão da ética seja normativa, preventiva, consultiva, formativa, apuratória e monitorável. Considere as etapas institucionais: 1. Definir normativo próprio e código de conduta, com princípios, deveres, vedações e vínculo com a finalidade pública. 2. Estabelecer fluxo de triagem e apuração com decisão fundamentada, contraditório, reserva durante a apuração e encaminhamento a órgãos competentes quando cabível. 3. Monitorar a gestão da ética, avaliar resultados, propor aprimoramentos e preservar a transparência sem exposição indevida de pessoas. 4. Instituir comissão com composição, mandato, apoio técnico e garantias de funcionamento independente do gabinete. 5. Prever função consultiva, orientação a dirigentes e servidores, capacitação e canais regulares de encaminhamento de dúvidas e relatos. Assinale a sequência institucional correta:",
+        options: [
+          "1 − 5 − 4 − 3 − 2.",
+          "4 − 1 − 2 − 5 − 3.",
+          "5 − 1 − 3 − 4 − 2.",
+          "1 − 4 − 5 − 2 − 3.",
+          "2 − 4 − 1 − 5 − 3."
+        ],
+        answer: 3,
+        hint: "Primeiro as regras, depois quem aplica, depois prevenção, depois apuração e por fim monitoramento.",
+        exp: "Gabarito da banca: normativo e código (1), comissão independente (4), função consultiva e formativa (5), fluxo de apuração (2) e monitoramento (3).",
+        src: "FURB Edital 001/2026 (31/05/2026), questão 50 (resposta marcada na prova)"
+      },
+      {
+        id: "obras-provas-furb-6",
+        q: "Segundo o Código de Ética e Disciplina para Arquitetos e Urbanistas, marque a alternativa que corresponde a um princípio a ser seguido na obrigação para com os Colegas:",
+        options: [
+          "O arquiteto e urbanista deve exigir dos contratantes ou empregadores uma conduta recíproca, conforme a que lhe é imposta pelo Código.",
+          "O respeito e a defesa da profissão devem ser compreendidos como relevante promoção da justiça social e importante contribuição para a cultura da humanidade.",
+          "O arquiteto e urbanista deve construir sua reputação tão somente com base na qualidade dos serviços profissionais que prestar.",
+          "O arquiteto e urbanista deve assumir serviços profissionais somente quando estiver de posse das habilidades e dos conhecimentos artísticos, técnicos e científicos necessários à satisfação dos compromissos específicos a firmar com o contratante.",
+          "O arquiteto e urbanista deve considerar a profissão como uma contribuição para o desenvolvimento da sociedade."
+        ],
+        answer: 2,
+        hint: "Reputação construída pelo mérito evita a concorrência desleal entre colegas.",
+        exp: "Gabarito da banca: construir a reputação apenas pela qualidade dos serviços é o princípio ligado à obrigação para com os colegas. As demais alternativas pertencem a outras obrigações do código (para com o contratante, a profissão e a sociedade).",
+        src: "FURB Bombinhas 2024, questão 37 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-7",
+        q: "Analise as afirmativas e registre V, para verdadeira, e F, para falsa: I. A ética é um ramo da filosofia que estuda o que é bom ou mau. II. Na base etimológica, as palavras ética e moral possuem o mesmo significado. III. A ética como expressão do pensamento filosófico nos conduz à ideia de uma forma universal do comportamento humano, que é expresso em princípios válidos para todo o pensamento moral e sadio. IV. A ética é um ramo do ideal libertário que estuda o que é certo ou errado. Assinale a alternativa que apresenta a sequência correta:",
+        options: [
+          "V − V − V − F.",
+          "V − V − F − V.",
+          "V − F − V − F.",
+          "F − F − F − F.",
+          "F − V − V − V."
+        ],
+        answer: 0,
+        hint: "Ética é ramo da filosofia, não de um ideal político.",
+        exp: "Ética é ramo da filosofia; etimologicamente, ética (do grego ethos) e moral (do latim mos) significam costume; a ética expressa princípios universais. A quarta é falsa: ética não é ramo de um ideal libertário.",
+        src: "FURB Bombinhas 2024, questão 39 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-8",
+        q: "Analise as afirmativas e registre V, para verdadeira, e F, para falsa: I. As relações interpessoais interferem de forma positiva no desenvolvimento e resultado dos trabalhos, de modo consuetudinário. II. As relações interpessoais manifestam-se em consequência do processo de interação. III. As relações interpessoais são uma vertente exígua à administração participativa. Assinale a alternativa que apresenta a sequência correta:",
+        options: [
+          "F − F − V.",
+          "F − V − F.",
+          "V − V − F.",
+          "V − V − V.",
+          "F − F − F."
+        ],
+        answer: 1,
+        hint: "Relações interpessoais nascem da interação e são essenciais, e não secundárias, à gestão participativa.",
+        exp: "Gabarito da banca: só a II é verdadeira. As relações interpessoais surgem da interação entre as pessoas; não são uma vertente \"exígua\" (escassa) da administração participativa, e a afirmação I generaliza ao dizer que interferem sempre de forma positiva.",
+        src: "FURB Bombinhas 2024, questão 40 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-9",
+        q: "As relações humanas no trabalho influenciam o resultado final do serviço de toda a equipe. Uma equipe alinhada e bem relacionada trará um ambiente de trabalho agradável e mais produtivo. Nesse sentido, assinale a alternativa CORRETA em relação ao bom desenvolvimento de toda a equipe:",
+        options: [
+          "As opiniões deverão ser ignoradas.",
+          "A equipe deve respeitar as divergências e diversidades.",
+          "As críticas devem ser evitadas.",
+          "O líder deve ser arbitrário em suas decisões.",
+          "As responsabilidades devem ser delegadas."
+        ],
+        answer: 1,
+        hint: "Pense em convivência saudável: diferenças são aceitas e discutidas.",
+        exp: "Gabarito da banca: respeitar divergências e diversidades favorece o bom relacionamento. Ignorar opiniões, evitar críticas e ser arbitrário prejudicam a equipe.",
+        src: "FURB Blumenau 2021, questão 21 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-10",
+        q: "Considere as afirmativas relacionadas à ética profissional e no serviço público. Registre V, para verdadeira, e F, para falsa: I. A função pública deve ser tida como exercício profissional e, portanto, se integra na vida particular de cada servidor público. Assim, os fatos e atos verificados na conduta do dia a dia em sua vida privada poderão acrescer ou diminuir o seu bom conceito na vida funcional. II. Toda pessoa tem direito à verdade, porém o servidor pode omiti-la ou falseá-la, ainda que contrária aos interesses da própria pessoa interessada ou da Administração Pública. III. O servidor deve prestar toda a sua atenção às ordens legais de seus superiores, velando atentamente por seu cumprimento, e, assim, evitando a conduta negligente. Os repetidos erros, o descaso e o acúmulo de desvios tornam-se, às vezes, difíceis de corrigir e caracterizam até mesmo imprudência no desempenho da função pública. Assinale a alternativa com a sequência CORRETA:",
+        options: [
+          "V, F, F.",
+          "V, F, V.",
+          "V, V, V.",
+          "F, F, V.",
+          "V, V, F."
+        ],
+        answer: 1,
+        hint: "O servidor não pode omitir nem falsear a verdade.",
+        exp: "I e III reproduzem regras do Código de Ética do Servidor Público. II é falsa: o servidor não pode omitir ou falsear a verdade, ainda que contrária aos interesses da pessoa interessada ou da Administração.",
+        src: "FURB Blumenau 2021, questão 22 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-11",
+        q: "Em um projeto é importante gerenciar os riscos envolvidos. Sobre este tema, assinale a alternativa que NÃO apresenta um dos processos do Gerenciamento de Riscos em Projetos.",
+        options: [
+          "Monitorar os riscos.",
+          "Realizar a análise qualitativa dos riscos.",
+          "Medir os riscos intangíveis.",
+          "Identificar os riscos.",
+          "Implementar respostas a riscos."
+        ],
+        answer: 2,
+        hint: "Procure o processo que não existe na lista padrão do gerenciamento de riscos.",
+        exp: "Os processos de gerenciamento de riscos incluem planejar, identificar, analisar qualitativa e quantitativamente, planejar e implementar respostas e monitorar os riscos. \"Medir os riscos intangíveis\" não é um processo.",
+        src: "FURB Blumenau 2021, questão 24 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-12",
+        q: "Leia as descrições sobre os tipos de Registro de Responsabilidade Técnica (RRT): I. Quando se constituir de uma ou mais atividades técnicas, realizadas dentro do mesmo mês, vinculadas a um único contratante, sendo permitido incluir até 100 (cem) endereços de obra ou serviço no âmbito da mesma Unidade da Federação (UF). II. Quando se constituir de uma ou mais atividades técnicas pertencentes a um mesmo item (grupo de atividades) do art. 3º da Resolução CAU/BR n.º 21/2012, vinculadas a um contratante e a um endereço de obra ou serviço. III. Quando se constituir de atividades técnicas pertencentes aos itens 1-Projeto, 2-Execução e 5-Atividades Especiais do art. 3º da Resolução CAU/BR n.º 21/2012, referentes a edificação com área útil ou área total de intervenção de até 70 m². IV. Quando se constituir de atividade técnica objeto de Anotação de Responsabilidade Técnica (ART) efetuada até 15 de dezembro de 2011, junto aos então Conselhos de Engenharia, Arquitetura e Agronomia (CREA). Assinale a alternativa que descreve correta e respectivamente os tipos de RRT:",
+        options: [
+          "I. RRT Múltiplo Mensal; II. RRT Simples; III. RRT Mínimo; IV. RRT Derivado.",
+          "I. RRT Social; II. RRT Simples; III. RRT Mínimo; IV. RRT Derivado.",
+          "I. RRT Simples; II. RRT Múltiplo Mensal; III. RRT Mínimo; IV. RRT Derivado.",
+          "I. RRT Derivado; II. RRT Simples; III. RRT Mínimo; IV. RRT Múltiplo Mensal.",
+          "I. RRT Mínimo; II. RRT Simples; III. RRT Múltiplo Mensal; IV. RRT Derivado."
+        ],
+        answer: 0,
+        hint: "Vários endereços no mesmo mês = múltiplo; um único endereço = simples.",
+        exp: "Segundo o gabarito: I é o RRT Múltiplo Mensal (vários endereços no mesmo mês); II é o RRT Simples (um contratante e um endereço); III é o RRT Mínimo (até 70 m²); IV é o RRT Derivado (vinculado a ART anterior do CREA).",
+        src: "FURB Edital 005/2023, questão 8 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-13",
+        q: "A NBR 14.645 (2001), que trata da elaboração do \"como construído\" para edificações, é também conhecida como:",
+        options: [
+          "As built.",
+          "As builtin.",
+          "As build.",
+          "As bild.",
+          "As building."
+        ],
+        answer: 0,
+        hint: "Expressão em inglês que significa \"como construído\".",
+        exp: "A elaboração do \"como construído\" é conhecida pelo termo inglês \"as built\": o registro do que foi efetivamente executado, com as alterações feitas em obra.",
+        src: "FURB Edital 005/2023, questão 18 (gabarito oficial)"
+      },
+      {
+        id: "obras-provas-furb-14",
+        q: "O PERT (Técnica de Avaliação e Revisão de Programa) é uma ferramenta probabilística desenvolvida para estimar a duração de uma atividade por meio do cálculo de média ponderada do tempo previsto para três cenários: otimista, pessimista e mais provável. Pode parecer lógico que, em um programa com múltiplas atividades, o PERT seja aplicado a cada uma delas e que se somem os tempos de todas as atividades para chegar ao tempo total da obra. No entanto, essa premissa desconsidera que:",
+        options: [
+          "Existem variações de custos considerando o atual cenário de inflação.",
+          "Existem atividades que podem ser realizadas concomitantemente.",
+          "Existem limitações em relação ao número de profissionais envolvidos, que determinam um limite máximo de produtividade.",
+          "Existem variações climáticas que interferem na programação de datas.",
+          "O conceito de \"tempo\" não existe para a climatologia, que utiliza apenas o termo \"clima\"."
+        ],
+        answer: 1,
+        hint: "Somar tudo só vale se as atividades forem feitas uma após a outra.",
+        exp: "Somar as durações de todas as atividades ignora o paralelismo: atividades concomitantes não se somam, e o prazo total é dado pelo caminho crítico.",
+        src: "FURB Edital 005/2023, questão 20 (gabarito oficial)"
+      }
+    ]
   }
 ]);
